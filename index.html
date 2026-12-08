@@ -120,6 +120,10 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .vmode{margin-left:auto;display:flex;gap:8px}
 .vmode button{font-family:var(--disp);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line2);padding:8px 14px;cursor:pointer;transition:color .2s,border-color .2s}
 .vmode button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
+.collection-switch{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.collection-switch button{font-family:var(--disp);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line2);padding:7px 12px;cursor:pointer;transition:color .2s,border-color .2s}
+.collection-switch button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
+.collection-switch button:hover{color:var(--red3);border-color:rgba(255,59,92,.35)}
 /* CARDS / PAGES: грид = 100% .wrap; стрелки SVG вне потока */
 .pages-wrap{position:relative}
 .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -270,7 +274,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:64px 0 40p
   </div>
 </header>
 
-<div class="wrap"><div id="err">Не удалось загрузить данные. Портфолио: <a href="https://tinyurl.com/Portfolio-SarvasGD">tinyurl.com/Portfolio-SarvasGD</a></div></div>
+<div class="wrap"><div id="err" role="status" aria-live="polite"></div></div>
 
 <main id="top">
   <section class="hero reveal" id="hero" aria-labelledby="hName">
@@ -303,6 +307,10 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:64px 0 40p
         </div>
       </div>
       <div class="show-wrap reveal" id="gallery">
+        <div class="collection-switch" role="group" aria-label="Коллекция проектов">
+          <button id="trackProfessional" class="active" type="button" aria-pressed="true">Профессиональные проекты</button>
+          <button id="trackIndependent" type="button" aria-pressed="false">Собственные разработки</button>
+        </div>
         <div class="pages-wrap">
           <div class="pages" id="pages"></div>
           <button class="sl-btn prev" id="slPrev" aria-label="Предыдущая страница проектов"><svg viewBox="0 0 24 24"><polyline points="16 5 9 12 16 19"/><polyline points="11 8 7.5 12 11 16"/></svg></button>
@@ -373,7 +381,7 @@ var KEYMAP={
  'metrics':'metrics','project showcase order':'order','projects':'projects','projects-results':'results','images':'images','skills and cases':'skills','experience':'exp','education':'edu','contacts':'contacts','statuses':'statuses','footer':'footer'
 };
 var KEYFIX={
- projects:{'project':'проект','genre':'жанр','platform':'платформа','monetization':'монетизация','status':'статус','company':'компания','period':'период','duration':'срок','engagement':'занятость','position':'должность','company link':'ссылка на компанию','project link':'ссылка на проект'},
+ projects:{'project':'проект','genre':'тип / жанр','type / genre':'тип / жанр','collection':'коллекция','platform':'платформа','monetization':'монетизация','status':'статус','company':'компания','period':'период','duration':'срок','engagement':'занятость','position':'должность','company link':'ссылка на компанию','project link':'ссылка на проект'},
  results:{'project':'проект','product management':'продакт-менеджмент','game systems':'игровые системы','meta-game':'мета-игра','balance':'баланс','ux/ui design':'ux/ui-дизайн','result':'результат'},
  images:{'project':'проект','image':'изображение','source':'источник'},
  exp:{'duration':'срок'},
@@ -440,11 +448,11 @@ function splitCell(cell){
   return lines;
 }
 var CHROME={
- ru:{show:'Витрина',table:'Результаты',onRequest:'по запросу',sk:'Навык',lv:'Уровень',ex:'Опыт',cs:'Кейсы',proj:'Проект',period:'Период · Роль',res:'Результат',prof:'Профессиональные',tools:'Инструменты',err:'Не удалось загрузить данные. Портфолио: '},
- en:{show:'Gallery',table:'Results',onRequest:'on request',sk:'Skill',lv:'Level',ex:'Experience',cs:'Cases',proj:'Project',period:'Period · Role',res:'Result',prof:'Professional',tools:'Tools',err:'Failed to load data. Portfolio: '}
+ ru:{show:'Витрина',table:'Результаты',onRequest:'по запросу',sk:'Навык',lv:'Уровень',ex:'Опыт',cs:'Кейсы',proj:'Проект',period:'Период · Роль',res:'Результат',prof:'Профессиональные',tools:'Инструменты',profProjects:'Профессиональные проекты',indProjects:'Собственные разработки',err:'Не удалось загрузить данные. Обновите страницу или проверьте доступность content.md.'},
+ en:{show:'Gallery',table:'Results',onRequest:'on request',sk:'Skill',lv:'Level',ex:'Experience',cs:'Cases',proj:'Project',period:'Period · Role',res:'Result',prof:'Professional',tools:'Tools',profProjects:'Professional projects',indProjects:'Independent projects',err:'Could not load portfolio data. Refresh the page or check content.md availability.'}
 };
 var ALIAS={'space troopers td':'hero defence'};
-var STATUS={}, DATA={projects:[],images:[]}, RES={};
+var STATUS={}, DATA={projects:[],images:[]}, RES={}, ACTIVE_TRACK='professional';
 function statusColor(st){
   var s=String(st||'');
   if(STATUS[s]) return STATUS[s];
@@ -554,7 +562,7 @@ function render(){
   statuses.forEach(function(s){ if(s['статус']&&s['цвет']) STATUS[s['статус']]=s['цвет']; });
 
   var e=$('#err');
-  if(e) e.innerHTML=esc(T.err)+'<a href="https://tinyurl.com/Portfolio-SarvasGD">tinyurl.com/Portfolio-SarvasGD</a>';
+  if(e) e.textContent=T.err;
 
   var logoPath=hero['logo']||'covers/logo.png';
   var photoPath=hero['photo']||'covers/photo.jpg';
@@ -562,6 +570,9 @@ function render(){
   $$('img[data-role="photo"]').forEach(function(img){ img.src=photoPath; });
 
   document.title=hero['title']||'SARVAS';
+  var md=hero['description']||hero['tagline']||'';
+  function meta(id,val){var el=document.getElementById(id);if(el)el.setAttribute('content',val);}
+  meta('metaDescription',md);meta('ogTitle',hero['title']||'SARVAS');meta('ogDescription',md);meta('twitterTitle',hero['title']||'SARVAS');meta('twitterDescription',md);meta('ogLocale',LANG==='en'?'en_US':'ru_RU');
   $('#hName').textContent=hero['nameview']||hero['name']||'';
   $('#hTag').textContent=hero['tagline']||'';
 
@@ -584,39 +595,36 @@ function render(){
   $('#nav').innerHTML=[['#projects',names.projects],['#skills',names.skills],['#exp',names.exp],['#edu',names.edu],['#contacts',names.contacts]]
     .map(function(n){ return '<a href="'+n[0]+'">'+esc(n[1])+'</a>'; }).join('');
   $('#langBtn').textContent= LANG==='ru'?'EN':'RU';
+  $('#langBtn').setAttribute('aria-label',LANG==='ru'?'Переключить язык':'Switch language');
+  $('#nav').setAttribute('aria-label',LANG==='en'?'Main navigation':'Основная навигация');
+  $('#trackProfessional').textContent=T.profProjects;$('#trackIndependent').textContent=T.indProjects;
   $('#vShow').textContent=T.show;
   $('#vTable').textContent=T.table;
 
   var items=skills.filter(function(s){return s['skill'];}).map(function(s){ return '<a href="#skill-'+slug(s['skill'])+'">'+esc(s['skill'])+' <b>◆</b></a>'; }).join('');
   $('#ticker').innerHTML=items+items;
 
-  /* витрина */
-  var orderText=((orderSec&&orderSec.lines)||[]).join(' ');
-  var orderNums=orderText.match(/\d+/g)||[];
-  var ordered=[];
-  orderNums.forEach(function(n){
-    var p=projects.filter(function(x){ return (+x['№'])===+n; })[0];
-    if(p&&ordered.indexOf(p)<0) ordered.push(p);
-  });
-  projects.forEach(function(p){ if(ordered.indexOf(p)<0) ordered.push(p); });
-
-  function cardHTML(p){
-    var img=imgFor(images,p['проект']);
-    var link=p['ссылка на проект']&&p['ссылка на проект']!=='–'?p['ссылка на проект']:null;
-    var inner=img? '<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">' : '';
-    var res=cardResult(p['проект']);
-    var cl=link? '<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>' : '<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>';
-    return '<article class="card"><div class="cover"><div class="cover-ph"><span>'+esc(p['жанр']||'')+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+
-      '<span class="genre">'+esc(p['жанр']||'')+'</span>'+
-      '<span class="st" style="color:'+statusColor(p['статус'])+';border-color:'+statusColor(p['статус'])+'80">'+esc(p['статус']||'')+'</span></div>'+
-      '<div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+
-      (res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
+  /* витрина: две коллекции, общий компонент, независимый порядок */
+  function renderGallery(){
+    var scope=projects.filter(function(p){var c=norm(p['коллекция']||'');return ACTIVE_TRACK==='independent'?(c.indexOf('собствен')===0||c==='independent'):!(c.indexOf('собствен')===0||c==='independent');});
+    var prefix=ACTIVE_TRACK==='independent'?(LANG==='en'?'Independent:':'Собственные:'):(LANG==='en'?'Professional:':'Профессиональные:');
+    var lines=(orderSec&&orderSec.lines)||[],ol=lines.filter(function(x){return norm(x).indexOf(norm(prefix))===0;})[0]||'';
+    var nums=ol.match(/\d+/g)||[],ordered=[];
+    nums.forEach(function(n){var p=scope.filter(function(x){return (+x['№'])===+n;})[0];if(p&&ordered.indexOf(p)<0)ordered.push(p);});
+    scope.forEach(function(p){if(ordered.indexOf(p)<0)ordered.push(p);});
+    function cardHTML(p){
+      var img=imgFor(images,p['проект']),link=p['ссылка на проект']&&p['ссылка на проект']!=='–'?p['ссылка на проект']:null;
+      var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async">':'';
+      var res=cardResult(p['проект']),cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>',kind=p['тип / жанр']||p['жанр']||'';
+      return '<article class="card"><div class="cover"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span><span class="st" style="color:'+statusColor(p['статус'])+';border-color:'+statusColor(p['статус'])+'80">'+esc(p['статус']||'')+'</span></div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
+    }
+    var pages=[];for(var i=0;i<ordered.length;i+=6)pages.push('<div class="page">'+ordered.slice(i,i+6).map(cardHTML).join('')+'</div>');
+    buildPages(pages);
+    var a=$('#trackProfessional'),b=$('#trackIndependent');
+    a.classList.toggle('active',ACTIVE_TRACK==='professional');a.setAttribute('aria-pressed',ACTIVE_TRACK==='professional'?'true':'false');
+    b.classList.toggle('active',ACTIVE_TRACK==='independent');b.setAttribute('aria-pressed',ACTIVE_TRACK==='independent'?'true':'false');
   }
-  var pageArr=[];
-  for(var i=0;i<ordered.length;i+=6){
-    pageArr.push('<div class="page">'+ordered.slice(i,i+6).map(cardHTML).join('')+'</div>');
-  }
-  buildPages(pageArr);
+  renderGallery();
 
   renderTable('id',-1);
 
@@ -700,9 +708,11 @@ function pageW(){ return $('#pages').clientWidth; }
 function buildPages(arr){
   var el=$('#pages');
   PG_N=arr.length;
+  $('.sl-btn').forEach(function(b){b.style.display=PG_N>1?'grid':'none';});
   if(PG_N>1){ el.innerHTML=arr[arr.length-1]+arr.join('')+arr[0]; el.scrollLeft=pageW(); }
   else { el.innerHTML=arr.join(''); el.scrollLeft=0; }
 }
+function initTracks(){var a=$('#trackProfessional'),b=$('#trackIndependent');if(a)a.addEventListener('click',function(){ACTIVE_TRACK='professional';render();});if(b)b.addEventListener('click',function(){ACTIVE_TRACK='independent';render();});}
 function initPages(){
   var el=$('#pages'); if(!el) return;
   var t;
@@ -778,7 +788,7 @@ function renderTable(key,dir){
       resCell='<td class="res-cell res-final">'+head+richLines(rlines,true,heads?heads[heads.length-1]:T.res)+'</td>';
     }
     return '<tr>'+
-      '<td class="proj"><span class="pn">'+plink+'</span>'+comp+'<span class="meta">'+esc(p['жанр']||'')+' · '+esc(p['платформа']||'')+' · '+esc(p['монетизация']||'')+'</span>'+badge(p['статус']||'')+'</td>'+
+      '<td class="proj"><span class="pn">'+plink+'</span>'+comp+'<span class="meta">'+esc(p['тип / жанр']||p['жанр']||'')+' · '+esc(p['платформа']||'')+' · '+esc(p['монетизация']||'')+'</span>'+badge(p['статус']||'')+'</td>'+
       '<td class="td-period"><span class="td-role"><span class="g">'+esc(gradeOf(p))+'</span> <span class="r">'+esc(roleOf(p))+'</span></span><span class="p-line">'+esc(p['период']||'')+'</span><span class="dim">'+esc(term2)+'</span></td>'+
       resCols+resCell+'</tr>';
   }).join('');
@@ -880,7 +890,7 @@ function initAnim(){
 var BOOTED=false;
 function boot(){
   if(BOOTED) return; BOOTED=true;
-  initPages(); initViews(); initAnim(); initFlash(); initSort(); initTop(); initLang();
+  initPages(); initTracks(); initViews(); initAnim(); initFlash(); initSort(); initTop(); initLang();
   window.addEventListener('hashchange',applyHash);
   applyHash();
 }
