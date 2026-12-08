@@ -710,7 +710,7 @@ function pageW(){ return $('#pages').clientWidth; }
 function buildPages(arr){
   var el=$('#pages');
   PG_N=arr.length;
-  $('.sl-btn').forEach(function(b){b.style.display=PG_N>1?'grid':'none';});
+  var arrows=$('.sl-btn'); arrows.forEach(function(b){b.style.display=PG_N>1?'grid':'none';});
   if(PG_N>1){ el.innerHTML=arr[arr.length-1]+arr.join('')+arr[0]; el.scrollLeft=pageW(); }
   else { el.innerHTML=arr.join(''); el.scrollLeft=0; }
 }
