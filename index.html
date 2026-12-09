@@ -629,7 +629,7 @@ function render(){
     b.classList.toggle('active',ACTIVE_TRACK==='independent');b.setAttribute('aria-pressed',ACTIVE_TRACK==='independent'?'true':'false');
   }
   renderTable('id',-1);
-  try { renderGallery(); } catch(galleryError) { if(window.console) console.error('Gallery render failed:',galleryError); }
+  try { renderGallery(); } catch(galleryError) { var ge=$('#err'); if(ge){ge.style.display='block';ge.textContent=(LANG==='en'?'Gallery display error: ':'Ошибка отображения витрины: ')+galleryError.message;} if(window.console) console.error('Gallery render failed:',galleryError); }
 
   /* навыки: 2 раздела (Профессиональные / Инструменты), авто-скрытие пустых */
   function isEmptySkill(s){
