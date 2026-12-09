@@ -25,7 +25,7 @@
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Собственные: 18, 16, 21, 17, 20, 19, 22, 23
+Собственные: 18, 16, 21, 19, 17, 22, 20, 23
 
 # Проекты
 
@@ -39,9 +39,6 @@
 | 18 | HDMS | Deck Matchup Sim | Web | — | MVP | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Собственные |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
 | 16 | Roach Rush | Аркада | Web | — | Полноценный игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
-| 21 | Jumble | Word Puzzle / Anagram | Web · Mobile-first | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
-| 22 | Communication Module | AAC-коммуникационная панель | Web | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Communication_module | Собственные |
-| 23 | Pixel Wars | Strategy UX Flow | Design artifact | — | UX-концепт | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Гейм-дизайнер / Разработчик | — | https://github.com/SarvasGD/Pixel-Wars | Собственные |
 | 15 | Throne of Midgard | Баттлер | Кроссплатформа | F2P | Софт-ланч, в разработке | RixGames | апр 2025 – дек 2025 | 9 мес. | Полная | Миддл, Гейм-дизайнер | – | https://ok.ru/game/dragonthrone | Коммерческие |
 | 5 | Stellar Wind Idle | Баттлер | Мобильная | F2P | Вышла | Entropy Games | июн 2021 – фев 2022 | 9 мес. | Полная | Джуниор, Гейм-дизайнер, Продюсер | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Коммерческие |
 | 6 | Encased | cRPG | PC | Premium | Вышла | Dark Crystal Games | апр 2022 – май 2022 | 2 мес. | Полная | Джуниор, Гейм-дизайнер | https://darkcrystalgames.com | https://encasedgame.com | Коммерческие |
@@ -62,17 +59,14 @@
 
 | Проект                    | Продакт-менеджмент                                                                                                                                                                                                                                                                                                                                     | Игровые системы                                                                                                                                                                                                                        | Мета-игра                                                                                                                                                              | Баланс                                                                                                                                                                                                                           | UX/UI-Дизайн                                                                                                                                                                                                                                                                                                                                                    | Результат                                                                                                                                                                                                                                            |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Jumble | – | – | – | – | – | HTML5-прототип словесной головоломки: пять промежуточных анаграмм, сбор обведённых букв и финальный каламбур по карикатуре. 10 уровней и система подсказок. |
-| Communication Module | – | – | – | – | – | Функциональное ядро AAC-коммуникатора: 17 основных плиток, вложенные категории, 28 пиктограмм и озвучка. |
-| Pixel Wars | – | – | – | – | – | UX-схема игрового цикла: выбор режима, последовательность экранов, бой и рост игрока. Игровая реализация в репозитории отсутствует. |
+| Jumble | – | – | – | – | – | HTML5-прототип словесной головоломки: 10 уровней, анаграммы, сбор выделенных букв в финальную фразу, подсказки и сохранение прогресса. |
+| Communication Module | – | – | – | – | – | Функциональное ядро AAC-коммуникатора: 17 основных плиток, вложенные категории, 28 пиктограмм и локальная озвучка. |
+| Pixel Wars | – | – | – | – | – | UX-схема стратегии: режимы, кампания, боевой цикл, игровые экраны и прогрессия. Игровой сборки в репозитории нет. |
 | ChessKeep | – | – | – | – | – | Закрытый проект. Детали не публикуются. |
 | Roach Rush | – | – | – | – | – | Игровой прототип аркады-survival: режимы, мутации, угрозы, хищники, босс и система гнезда. QA основного прототипа пройден; браузерная приёмка текущей сборки ожидается. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | Side-scroll Survivor с платформингом и автострельбой: прыжки, джетпак и волны врагов. |
 | HDMS | – | – | – | – | – | Локальный Hearthstone deck simulator: A/B-прогоны, сводные метрики и матчап-матрица для 2–8 колод. Модельная оценка, не реальные матчи. |
 | Google Search AI Chat Organizer | – | – | – | – | – | Расширение для организации истории Google AI Mode: вложенные папки, drag-and-drop, поиск и резервное копирование. |
-| Jumble | – | – | – | – | – | Мобильная словесная головоломка: 10 уровней с анаграммами, сбором букв в финальную фразу, подсказками и сохранением прогресса. |
-| Communication Module | – | – | – | – | – | Функциональная коммуникационная панель: сетка 6×3, вложенные категории, 28 пиктограмм и локальная озвучка. |
-| Pixel Wars | – | – | – | – | – | UX-схема стратегии: карта режимов, кампании, боевого цикла и прогрессии. В репозитории дизайн-артефакт, не игровая сборка. |
 | Stellar Wind Idle         | 70%<br>[Проектная документация](https://docs.google.com/spreadsheets/d/1s6gPGmC7SlGyWr5_lWBNCElyhCp-n1cQIQIsyte0jRc)<br>Подготовил проектную документацию:<br>• Road Map<br>• Бенчмаркинг рынка<br>• Референсная база<br>• Деконструкция референсов<br>• GDD и ТЗ для команды                                                                          | 100%<br>[Игровые системы](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Разработал игровые системы:<br>• Скиллы<br>• Прокачка и мощь<br>• Обмен                                                                                         | 100%<br>[Игровой цикл](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Сформировал новую мета-игру:<br>• Игровой цикл с потоком ресурсов<br>• Игровые режимы и дэйлики    | 100%<br>[ТБ экономики](https://docs.google.com/spreadsheets/d/1kZrqMvpWRvIr1O7gqy8HTFdLVk96R7GqLNkB1iiw-Kk/edit?gid=1373348878#gid=1373348878)<br>Рассчитал и настроил баланс:<br>• Экономики<br>• Монетизации                   | 90%<br>[Карта экранов](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Сформировал UX/UI-дизайн:<br>• Референсная база интерфейсов<br>• Мокапы и макеты<br>• UX-схемы<br>• Карта экранов<br>• ТЗ дизайнерам и художникам                                                             | 92%<br>Инициировал и реализовал расширенную версию игры:<br>• 20 новых кораблей, новая система скиллов<br>• 9 игровых режимов и дэйликов, 20+ ресурсов<br>• 20+ новых экранов интерфейса<br>• Рост Retention, Lifetime, LTV и углубление монетизации |
 | Throne of Midgard             | 80%<br>[Проектная документация](https://docs.google.com/spreadsheets/d/1s6gPGmC7SlGyWr5_lWBNCElyhCp-n1cQIQIsyte0jRc)<br>Составил проектную документацию:<br>• Vision<br>• Референсная база<br>• Деконструкция референсов<br>• ГДД и ТЗ для команды                                                                                                     | 100%<br>[Игровые системы](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Разработал игровые системы:<br>• Характеристики<br>• Архетипизация<br>• Скиллы<br>• Прокачка и мощь<br>• Обмен<br>• Бой                                         | 100%<br>[Игровой цикл](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Сформировал новую мета-игру:<br>• Игровой цикл с потоком ресурсов<br>• Игровые режимы и дэйлики    | 100%<br>[ТБ боёвки баттлера](https://docs.google.com/spreadsheets/d/1TDaeLwWF_zTeBqmLzl_BixGIUNL6d7mShKdQSEJP4OY/edit?gid=1174329650#gid=1174329650)<br>Рассчитал и настроил баланс:<br>• Боёвки<br>• Экономики<br>• Монетизации | 40%<br>[UX/UI-портфолио](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Скорректировал визуал UI-элементов и окон                                                                                                                                                                   | 84%<br>Модернизировал вижн и разработал геймдизайн MVP:<br>• 36 героев и 6 боссов, 150+ скиллов<br>• 5 игровых режимов и дэйликов, 20+ ресурсов                                                                                                      |
 | Hero Defence              | 80%<br>[ГДД](https://docs.google.com/document/d/1yWQF3UXA4GwlzC89uNJYm0MPlUIEgfpidxTbSzqJlo0/edit?usp=sharing)<br>Подготовил проектную документацию:<br>• Road Map<br>• План разработки<br>• Vision-документ<br>• Бенчмаркинг рынка<br>• Референсная база<br>• Деконструкция референсов<br>• Концепт<br>• ГДД                                          | 100%<br>[Игровые системы](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Спроектировал игровые системы:<br>• Параметры<br>• Навыки<br>• Прокачка<br>• Боёвка                                                                             | 50%<br>[Игровой цикл](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Сформировал первичную мета-игру                                                                     | 0%                                                                                                                                                                                                                               | 80%<br>[UX/UI-портфолио](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Сформировал UX/UI-дизайн:<br>• Референсная база интерфейсов<br>• Мокапы<br>• UX-схемы<br>• Карта экранов<br>• Управление                                                                                    | 62%<br>Разработал геймдизайн для прототипирования:<br>• Вся проектная документация<br>• Игровые системы и мета-игра<br>• Карта интерфейсов                                                                                                           |
@@ -103,9 +97,6 @@
 | HDMS | covers/hdms.svg | custom A/B simulator illustration |
 | Google Search AI Chat Organizer | covers/chat-organizer.svg | original privacy-safe illustration |
 | ChessKeep | covers/chesskeep-private.svg | custom tactical setup illustration |
-| Jumble | covers/jumble.svg | custom puzzle illustration |
-| Communication Module | covers/communication-module.svg | custom AAC board illustration |
-| Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | existing UX flow image |
 | Throne of Midgard             | covers/tron.jpg                                                                                                                                                                                              |                                   |
 | Iron Frontier             | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131290/641b3448ea73ff0aab925f96406391e2f2ab7b6d/header.jpg?t=1782156651                                                                  | Steam CDN                         |
 | Echoes of the Silver Wind | covers/echoes.png                                                                                                                                                                                            | сгенерировано в чате              |
@@ -151,7 +142,7 @@
 
 | company            | period              | срок          | grade   | role                     | project                            | result                                                                                                                                                 |
 | ------------------ | ------------------- | ------------- | ------- | ------------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 8 продуктов | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
+| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 7 продуктов / 1 UX-концепт | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
 | RixGames           | апр 2025 – дек 2025 | 9 мес.        | миддл   | Гейм-дизайнер            | Throne of Midgard                      | Софт-ланч; игровые системы и мета-игра спроектированы с нуля.                                                                                          |
 | Фриланс            | мар 2023 – окт 2025 | 2 года 8 мес. | миддл   | Геймдизайнер-консультант | 5 проектов                         | Боевые системы и баланс для 3 проектов; экономика и монетизация для 2 f2p; пакет документации для привлечения финансирования; прототип для инвестиций. |
 | L2L Games          | сен 2022 – дек 2022 | 4 мес.        | миддл   | Гейм-дизайнер            | Girand: in lost city               | Мета-игра и боевая система, начальный баланс, мокапы, монетизация и токеномика.                                                                        |
@@ -178,26 +169,20 @@
 
 # Статусы
 
-| статус                  | цвет    | описание       |
-| ----------------------- | ------- | -------------- |
-| Вышла                   | #45d08a | зелёный        |
-| 2D-прототип | #b8e6c4 | проверяемая 2D-сборка и игровое ядро |
-| Технический прототип | #b8e6c4 | рабочий технический контур и автоматизированные тесты |
-| MVP | #45d08a | функциональный минимум продукта |
-| Игровой прототип | #b8e6c4 | играбельный основной цикл |
-| Полноценный игровой прототип | #8ee0a0 | несколько связанных игровых систем и завершённый цикл |
-| Функциональный прототип | #b8e6c4 | работающая основная пользовательская функция |
-| UX-концепт | #8a8090 | схема пользовательского опыта без игровой сборки |
+| статус | цвет | описание |
+| Вышла | #45d08a | зелёный |
 | Софт-ланч, в разработке | #8ee0a0 | светло-зелёный |
-| В разработке, Демо      | #8ee0a0 | светло-зелёный |
-| В разработке            | #8ee0a0 | светло-зелёный |
-| MVP                     | #45d08a | зелёный        |
-| Игровой прототип        | #b8e6c4 | бледно-зелёный |
-| Технический прототип    | #8bb9d6 | голубой        |
-| Функциональный прототип | #8ee0a0 | светло-зелёный |
-| UX-концепт              | #b3a3d5 | сиреневый      |
-| Прототип, закрыто       | #ff8a4a | оранжевый      |
-| Закрыто                 | #8a8090 | серый          |
+| В разработке, Демо | #8ee0a0 | светло-зелёный |
+| В разработке | #8ee0a0 | светло-зелёный |
+| MVP | #45d08a | готовый минимальный продукт |
+| Игровой прототип | #b8e6c4 | играбельный основной цикл |
+| Полноценный игровой прототип | #8ee0a0 | несколько связанных систем и завершённый цикл |
+| 2D-прототип | #b8e6c4 | работающая 2D-сборка и игровое ядро |
+| Технический прототип | #8bb9d6 | работающий технический контур и тесты |
+| Функциональный прототип | #8ee0a0 | работает основная пользовательская функция |
+| UX-концепт | #b3a3d5 | схема UX без игровой сборки |
+| Прототип, закрыто | #ff8a4a | оранжевый |
+| Закрыто | #8a8090 | серый |
 
 # Футер
 
@@ -233,7 +218,7 @@
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Personal: 18, 16, 21, 17, 20, 19, 22, 23
+Personal: 18, 16, 21, 19, 17, 22, 20, 23
 
 # Projects EN
 
@@ -247,9 +232,6 @@ Personal: 18, 16, 21, 17, 20, 19, 22, 23
 | 18 | HDMS | Deck Matchup Sim | Web | – | MVP | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Personal |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Personal |
 | 16 | Roach Rush | Arcade | Web | – | Full Gameplay Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
-| 21 | Jumble | Word Puzzle / Anagram | Web · Mobile-first | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
-| 22 | Communication Module | AAC Communication Board | Web | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Communication_module | Personal |
-| 23 | Pixel Wars | Strategy UX Flow | Design artifact | – | UX Concept | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game Designer / Developer | – | https://github.com/SarvasGD/Pixel-Wars | Personal |
 | 15 | Throne of Midgard | Battler | Cross-platform | F2P | Soft-launch, in development | RixGames | Apr 2025 – Dec 2025 | 9 mo. | Full-time | Middle, Game Designer | – | https://ok.ru/game/dragonthrone | Commercial |
 | 5 | Stellar Wind Idle | Battler | Mobile | F2P | Released | Entropy Games | Jun 2021 – Feb 2022 | 9 mo. | Full-time | Junior, Game Designer, Producer | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Commercial |
 | 6 | Encased | cRPG | PC | Premium | Released | Dark Crystal Games | Apr 2022 – May 2022 | 2 mo. | Full-time | Junior, Game Designer | https://darkcrystalgames.com | https://encasedgame.com | Commercial |
@@ -270,17 +252,14 @@ Personal: 18, 16, 21, 17, 20, 19, 22, 23
 
 | Project                   | Product Management                                                                                                                                                                                                                                                                                                                                  | Game Systems                                                                                                                                                                                                                    | Meta-Game                                                                                                                                                   | Balance                                                                                                                                                                                                                 | UX/UI Design                                                                                                                                                                                                                                                                                                                                      | Result                                                                                                                                                                                                                    |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Jumble | – | – | – | – | – | HTML5 word-puzzle prototype: five intermediate anagrams, circled-letter collection and a final cartoon-based pun. 10 levels and a hint system. |
-| Communication Module | – | – | – | – | – | Functional AAC communication-board core: 17 main tiles, nested categories, 28 pictograms and voice playback. |
-| Pixel Wars | – | – | – | – | – | Game-loop UX flow: mode selection, screen sequence, combat and player progression. No playable implementation is present in the repository. |
+| Jumble | – | – | – | – | – | HTML5 word-puzzle prototype with 10 levels, anagrams, selected-letter collection, hints and saved progress. |
+| Communication Module | – | – | – | – | – | Functional AAC communication-board core with 17 main tiles, nested categories, 28 pictograms and local speech audio. |
+| Pixel Wars | – | – | – | – | – | Strategy UX map covering modes, campaign, combat loop, screens and progression. No playable build is present in the repository. |
 | ChessKeep | – | – | – | – | – | Private project. Details are withheld. |
 | Roach Rush | – | – | – | – | – | Arcade-survival game prototype with modes, mutations, threats, predators, boss and nest systems. Core prototype QA passed; browser acceptance of the current build is pending. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | A side-scrolling survivor auto-shooter with platforming, jetpack movement and enemy waves. |
 | HDMS | – | – | – | – | – | A local Hearthstone deck simulator with A/B runs, summary metrics and matchup matrix for 2–8 decks. Model-based estimates, not real-match statistics. |
 | Google Search AI Chat Organizer | – | – | – | – | – | A browser extension for organizing Google AI Mode history with nested folders, drag-and-drop, search and backups. |
-| Jumble | – | – | – | – | – | A mobile-first word puzzle with 10 anagram levels, a final phrase assembled from selected letters, hints and saved progress. |
-| Communication Module | – | – | – | – | – | A functional communication board with a 6×3 tile grid, nested categories, 28 pictograms and local speech audio. |
-| Pixel Wars | – | – | – | – | – | A strategy UX map covering modes, campaign flow, combat loop and progression. The repository contains a design artifact, not a playable build. |
 | Stellar Wind Idle         | 70%<br>[Project documentation](https://docs.google.com/spreadsheets/d/1s6gPGmC7SlGyWr5_lWBNCElyhCp-n1cQIQIsyte0jRc)<br>Prepared project documentation:<br>• Road Map<br>• Market benchmarking<br>• Reference base<br>• Reference deconstruction<br>• GDD and specs for the team                                                                     | 100%<br>[Game systems](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Developed game systems:<br>• Skills<br>• Progression and power<br>• Trading                                                                                 | 100%<br>[Game loop](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Shaped the new meta-game:<br>• Game loop with resource flow<br>• Game modes and dailies    | 100%<br>[Economy TB](https://docs.google.com/spreadsheets/d/1kZrqMvpWRvIr1O7gqy8HTFdLVk96R7GqLNkB1iiw-Kk/edit?gid=1373348878#gid=1373348878)<br>Calculated and tuned balance:<br>• Economy<br>• Monetization            | 90%<br>[Screen map](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Shaped UX/UI design:<br>• Reference base of interfaces<br>• Mockups and layouts<br>• UX schemes<br>• Screen map<br>• Specs for designers and artists                                               | 92%<br>Initiated and shipped the extended version:<br>• 20 new ships, new skills system<br>• 9 game modes and dailies, 20+ resources<br>• 20+ new UI screens<br>• Retention, Lifetime, LTV growth and deeper monetization |
 | Throne of Midgard         | 80%<br>[Project documentation](https://docs.google.com/spreadsheets/d/1s6gPGmC7SlGyWr5_lWBNCElyhCp-n1cQIQIsyte0jRc)<br>Compiled project documentation:<br>• Vision<br>• Reference base<br>• Reference deconstruction<br>• GDD and specs for the team                                                                                                | 100%<br>[Game systems](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Developed game systems:<br>• Stats<br>• Archetyping<br>• Skills<br>• Progression and power<br>• Trading<br>• Combat                                         | 100%<br>[Game loop](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Shaped the new meta-game:<br>• Game loop with resource flow<br>• Game modes and dailies    | 100%<br>[Combat TB](https://docs.google.com/spreadsheets/d/1TDaeLwWF_zTeBqmLzl_BixGIUNL6d7mShKdQSEJP4OY/edit?gid=1174329650#gid=1174329650)<br>Calculated and tuned balance:<br>• Combat<br>• Economy<br>• Monetization | 40%<br>[UX/UI portfolio](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Corrected the visual of UI elements and windows                                                                                                                                               | 84%<br>Modernized the vision and developed the MVP game design:<br>• 36 heroes and 6 bosses, 150+ skills<br>• 5 game modes and dailies, 20+ resources                                                                     |
 | Hero Defence              | 80%<br>[GDD](https://docs.google.com/document/d/1yWQF3UXA4GwlzC89uNJYm0MPlUIEgfpidxTbSzqJlo0/edit?usp=sharing)<br>Prepared project documentation:<br>• Road Map<br>• Development plan<br>• Vision doc<br>• Market benchmarking<br>• Reference base<br>• Reference deconstruction<br>• Concept<br>• GDD                                              | 100%<br>[Game systems](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Designed game systems:<br>• Stats<br>• Skills<br>• Progression<br>• Combat                                                                                  | 50%<br>[Game loop](https://miro.com/app/board/uXjVOFgE9Xo=/)<br>Shaped the initial meta-game                                                                | 0%                                                                                                                                                                                                                      | 80%<br>[UX/UI portfolio](https://www.figma.com/file/wFV5xlcf2VG2R50TWFyihZ/Portfolio-UX%252FUI-Design---Sarmanaev-Vasil?type=design&node-id=0-1)<br>Shaped UX/UI design:<br>• Reference base of interfaces<br>• Mockups<br>• UX schemes<br>• Screen map<br>• Controls                                                                             | 62%<br>Developed game design for prototyping:<br>• Full project documentation<br>• Game systems and meta-game<br>• Interface map                                                                                          |
@@ -311,9 +290,6 @@ Personal: 18, 16, 21, 17, 20, 19, 22, 23
 | HDMS | covers/hdms.svg | custom A/B simulator illustration |
 | Google Search AI Chat Organizer | covers/chat-organizer.svg | original privacy-safe illustration |
 | ChessKeep | covers/chesskeep-private.svg | custom tactical setup illustration |
-| Jumble | covers/jumble.svg | custom puzzle illustration |
-| Communication Module | covers/communication-module.svg | custom AAC board illustration |
-| Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | existing UX flow image |
 | Throne of Midgard         | covers/tron.jpg                                                                                                                                                                                              |                             |
 | Iron Frontier             | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131290/641b3448ea73ff0aab925f96406391e2f2ab7b6d/header.jpg?t=1782156651                                                                  | Steam CDN                   |
 | Echoes of the Silver Wind | covers/echoes.png                                                                                                                                                                                            | generated in chat           |
@@ -359,7 +335,7 @@ Personal: 18, 16, 21, 17, 20, 19, 22, 23
 
 | company            | period              | duration    | grade  | role                   | project                       | result                                                                                                                                         |
 | ------------------ | ------------------- | ----------- | ------ | ---------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 8 products | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
+| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 7 products / 1 UX concept | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
 | RixGames           | Apr 2025 – Dec 2025 | 9 mo.       | middle | Game Designer          | Throne of Midgard             | Soft-launch; game systems and meta-game designed from scratch.                                                                                 |
 | Freelance          | Mar 2023 – Oct 2025 | 2 yrs 8 mo. | middle | Game Design Consultant | 5 projects                    | Combat systems and balance for 3 projects; economy and monetization for 2 f2p; documentation package for fundraising; prototype for investors. |
 | L2L Games          | Sep 2022 – Dec 2022 | 4 mo.       | middle | Game Designer          | Girand: in lost city          | Meta-game and combat system, initial balance, mockups, monetization and tokenomics.                                                            |
@@ -386,26 +362,20 @@ Personal: 18, 16, 21, 17, 20, 19, 22, 23
 
 # Statuses EN
 
-| status                      | color   | description |
-| --------------------------- | ------- | ----------- |
-| Released                    | #45d08a | green       |
-| 2D Prototype | #b8e6c4 | validated 2D build and game core |
-| Technical Prototype | #b8e6c4 | working technical flow and automated tests |
-| MVP | #45d08a | functional minimum product scope |
-| Playable Prototype | #b8e6c4 | playable core loop |
-| Full Gameplay Prototype | #8ee0a0 | multiple connected gameplay systems and a complete loop |
-| Functional Prototype | #b8e6c4 | working core user function |
-| UX Concept | #8a8090 | user-flow design without a playable build |
+| status | color | description |
+| Released | #45d08a | green |
 | Soft-launch, in development | #8ee0a0 | light green |
-| In development, Demo        | #8ee0a0 | light green |
-| In development              | #8ee0a0 | light green |
-| MVP                          | #45d08a | green       |
-| Game Prototype               | #b8e6c4 | pale green  |
-| Technical Prototype          | #8bb9d6 | blue        |
-| Functional Prototype         | #8ee0a0 | light green |
-| UX Concept                   | #b3a3d5 | lilac       |
-| Prototype, closed            | #ff8a4a | orange      |
-| Closed                      | #8a8090 | grey        |
+| In development, Demo | #8ee0a0 | light green |
+| In development | #8ee0a0 | light green |
+| MVP | #45d08a | minimum functional product |
+| Playable Prototype | #b8e6c4 | playable core loop |
+| Full Gameplay Prototype | #8ee0a0 | connected gameplay systems and complete loop |
+| 2D Prototype | #b8e6c4 | working 2D build and game core |
+| Technical Prototype | #8bb9d6 | working technical flow and tests |
+| Functional Prototype | #8ee0a0 | working core user function |
+| UX Concept | #b3a3d5 | UX design without a playable build |
+| Prototype, closed | #ff8a4a | orange |
+| Closed | #8a8090 | grey |
 
 # Footer EN
 
