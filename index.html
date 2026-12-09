@@ -9,10 +9,14 @@
 <meta name="description" id="metaDescription" content="Портфолио гейм-дизайнера и независимого разработчика игр и цифровых продуктов.">
 <meta property="og:title" id="ogTitle" content="SARVAS – Game & Digital Product Developer">
 <meta property="og:description" id="ogDescription" content="Game design and independent game and digital product development portfolio.">
-<meta property="og:url" content="https://sarvasgd.github.io/CV/">
+<meta property="og:url" id="ogUrl" content="https://sarvasgd.github.io/CV/">
+<link rel="canonical" id="canonicalUrl" href="https://sarvasgd.github.io/CV/">
+<link rel="alternate" hreflang="ru" href="https://sarvasgd.github.io/CV/">
+<link rel="alternate" hreflang="en" href="https://sarvasgd.github.io/CV/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sarvasgd.github.io/CV/">
 <meta property="og:type" content="website">
 <meta property="og:locale" id="ogLocale" content="ru_RU">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" id="ogLocaleAlternate" content="en_US">
 <meta property="og:image" content="https://sarvasgd.github.io/CV/covers/logo2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -595,7 +599,18 @@ function render(){
   document.title=hero['title']||'SARVAS';
   var md=hero['description']||hero['tagline']||'';
   function meta(id,val){var el=document.getElementById(id);if(el)el.setAttribute('content',val);}
-  meta('metaDescription',md);meta('ogTitle',hero['title']||'SARVAS');meta('ogDescription',md);meta('twitterTitle',hero['title']||'SARVAS');meta('twitterDescription',md);meta('ogLocale',LANG==='en'?'en_US':'ru_RU');
+  meta('metaDescription',md);
+  meta('ogTitle',hero['title']||'SARVAS');
+  meta('ogDescription',md);
+  meta('twitterTitle',hero['title']||'SARVAS');
+  meta('twitterDescription',md);
+  meta('ogLocale',LANG==='en'?'en_US':'ru_RU');
+  meta('ogLocaleAlternate',LANG==='en'?'ru_RU':'en_US');
+  document.documentElement.lang=LANG;
+  var pageUrl='https://sarvasgd.github.io/CV/'+(LANG==='en'?'?lang=en':'');
+  var canonicalEl=document.getElementById('canonicalUrl');
+  if(canonicalEl) canonicalEl.setAttribute('href',pageUrl);
+  meta('ogUrl',pageUrl);
   $('#hName').textContent=hero['nameview']||hero['name']||'';
   $('#hTag').textContent=hero['tagline']||'';
 
