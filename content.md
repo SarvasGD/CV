@@ -21,11 +21,11 @@
 | Опыт в геймдеве      | 4+    | года | 5   |
 | Выпущенных проектов | 4     |      | 6   |
 | Проектов в портфолио | 23 |  | 23 |
-| Прототипов | 8 |  | 15 |
+| Собственных проектов | 8 |  | 8 |
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Собственные: 18, 16, 21, 19, 17, 22, 20, 23
+Собственные: 18, 16, 19, 21, 17, 22, 20, 23
 
 # Проекты
 
@@ -215,11 +215,11 @@
 | Years in gamedev   | 4+    | years | 5   |
 | Shipped projects   | 4     |       | 6   |
 | Portfolio projects | 23 |  | 23 |
-| Prototypes | 8 |  | 15 |
+| Independent projects | 8 |  | 8 |
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Personal: 18, 16, 21, 19, 17, 22, 20, 23
+Personal: 18, 16, 19, 21, 17, 22, 20, 23
 
 # Projects EN
 
@@ -227,7 +227,7 @@ Personal: 18, 16, 21, 19, 17, 22, 20, 23
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23 | Pixel Wars | Game UX Flow | UX/UI | – | UX Concept | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game Designer | – | https://github.com/SarvasGD/Pixel-Wars | Personal |
 | 22 | Communication Module | AAC Communication Board | Web | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Communication_module | Personal |
-| 21 | Jumble | Anagram Puzzle | Web (HTML5) | – | Game Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
+| 21 | Jumble | Anagram Puzzle | Web (HTML5) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
 | 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | 2D Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
 | 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
 | 18 | HDMS | Deck Matchup Sim | Web | – | MVP | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Personal |
