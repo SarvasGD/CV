@@ -66,6 +66,19 @@
   <use href="#queen" transform="translate(699 386)"/>
   <use href="#pawn" transform="translate(638 421)"/>
  </g>
+ <!-- Standard blind setup: opponent's half is hidden until board reveal. -->
+ <g>
+  <rect x="230" y="116" width="500" height="158" fill="#07131f" opacity=".82"/>
+  <rect x="230" y="116" width="500" height="158" fill="#0b1c2a" opacity=".5"/>
+  <path d="M230 116H730M230 154H730M230 194H730M230 234H730" stroke="#88a8b7" stroke-opacity=".12" stroke-dasharray="3 7"/>
+  <g fill="#9eb5bf" opacity=".12" stroke="#9eb5bf" stroke-width="1">
+   <path d="M350 174l10-17 10 17v22h-20z"/>
+   <path d="M470 174l12-20 12 20-4 17h-16z"/>
+   <path d="M590 174l11-19 11 19v22h-22z"/>
+  </g>
+  <text x="480" y="198" text-anchor="middle" fill="#c5d5dc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">FOG OF WAR</text>
+  <text x="480" y="218" text-anchor="middle" fill="#8da5b3" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">OPPONENT'S POSITION HIDDEN</text>
+ </g>
  <!-- Meeting line between the two separately planned halves -->
  <ellipse cx="480" cy="274" rx="130" ry="48" fill="url(#seam)" filter="url(#blur)"/>
  <path d="M230 274H730" stroke="#f4cb86" stroke-width="3.5"/>
