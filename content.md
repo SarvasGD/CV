@@ -25,7 +25,7 @@
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Собственные: 24, 19, 16, 17, 18, 21, 22, 20
+Собственные: 16, 18, 17, 21, 24, 19, 20, 22
 
 # Проекты
 
@@ -33,11 +33,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | — | Собственные |
 | 22 | Communication Module | AAC-коммуникатор | Web | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Communication_module | Собственные |
-| 21 | Jumble | Анаграммная головоломка | Web (HTML5) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
-| 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
+| 21 | Jumble | Анаграммная головоломка | Web (HTML5) | — | Играбельный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
+| 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | Играбельный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
 | 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
 | 18 | HDMS | Deck Matchup Sim | Web | — | Функциональный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
-| 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
+| 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | Играбельный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
 | 16 | Roach Rush | Аркада | Web | — | Альфа-версия | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
 | 15 | Throne of Midgard | Баттлер | Кроссплатформа | F2P | Софт-ланч, в разработке | RixGames | апр 2025 – дек 2025 | 9 мес. | Полная | Миддл, Гейм-дизайнер | – | https://ok.ru/game/dragonthrone | Коммерческие |
 | 5 | Stellar Wind Idle | Баттлер | Мобильная | F2P | Вышла | Entropy Games | июн 2021 – фев 2022 | 9 мес. | Полная | Джуниор, Гейм-дизайнер, Продюсер | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Коммерческие |
@@ -183,17 +183,19 @@
 
 | статус | цвет | описание |
 | --- | --- | --- |
-| Технический прототип | #8bb9d6 | проверена техническая реализуемость |
-| Функциональный прототип | #8ee0a0 | основной пользовательский сценарий работает |
-| Игровой прототип | #b8e6c4 | играбельное ядро и основной игровой цикл |
-| Альфа-версия | #8ee0a0 | основные игровые системы собраны; идёт тестирование и настройка |
-| Бета-версия | #45d08a | функциональность и контент готовы; остаются баланс, полировка и исправления |
-| MVP | #45d08a | минимальный продукт для проверки продуктовой ценности; отдельная продуктовая веха |
-| Прототип | #b8e6c4 | ранняя играбельная сборка, исторический статус |
-| Вышла | #45d08a | релиз |
+| Технический прототип | #8bb9d6 | проверка технической реализуемости, архитектуры или интеграции |
+| Функциональный прототип | #8ee0a0 | основной пользовательский сценарий работает от начала до конца |
+| Играбельный прототип | #b8e6c4 | играбельное ядро и основной игровой цикл |
+| Вертикальный срез | #72c8b1 | один представительный фрагмент на целевом уровне качества |
+| Альфа-версия | #8ee0a0 | основные функции собраны; идёт тестирование и настройка |
+| Бета-версия | #45d08a | контент и функции готовы; фокус на балансе, полировке и исправлениях |
+| Релиз-кандидат | #52c99a | стабильная сборка без известных блокирующих дефектов |
+| MVP | #45d08a | минимальный продукт для проверки продуктовой ценности; не этап production-цикла игры |
+| Вышла | #45d08a | релиз для целевой аудитории |
 | Софт-ланч, в разработке | #8ee0a0 | коммерческий проект на софт-ланче |
 | В разработке, Демо | #8ee0a0 | коммерческий проект с доступным демо |
 | В разработке | #8ee0a0 | только для текущих коммерческих проектов |
+| Прототип | #b8e6c4 | историческая краткая отметка ранней сборки |
 | Прототип, закрыто | #ff8a4a | прототип закрытого проекта |
 | Закрыто | #8a8090 | проект закрыт |
 
@@ -231,7 +233,7 @@
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Personal: 24, 19, 16, 17, 18, 21, 22, 20
+Personal: 16, 18, 17, 21, 24, 19, 20, 22
 
 # Projects EN
 
@@ -389,17 +391,19 @@ Personal: 24, 19, 16, 17, 18, 21, 22, 20
 
 | status | color | description |
 | --- | --- | --- |
-| Technical Prototype | #8bb9d6 | technical feasibility demonstrated |
-| Functional Prototype | #8ee0a0 | core user workflow works |
+| Technical Prototype | #8bb9d6 | validates technical feasibility, architecture or integration |
+| Functional Prototype | #8ee0a0 | the primary user workflow works end-to-end |
 | Playable Prototype | #b8e6c4 | playable core and main gameplay loop |
-| Alpha | #8ee0a0 | core game systems are assembled; testing and tuning continue |
-| Beta | #45d08a | features and content are complete; focus is on balance, polish and fixes |
-| MVP | #45d08a | minimum product to validate product value; a separate product milestone |
-| Prototype | #b8e6c4 | early playable build, legacy status |
-| Released | #45d08a | release |
+| Vertical Slice | #72c8b1 | one representative section at target production quality |
+| Alpha | #8ee0a0 | core features are integrated; testing and tuning continue |
+| Beta | #45d08a | features and content are complete; focus on balance, polish and fixes |
+| Release Candidate | #52c99a | stable build with no known blocking defects |
+| MVP | #45d08a | minimum product for validating product value; not a game production stage |
+| Released | #45d08a | released to the target audience |
 | Soft-launch, in development | #8ee0a0 | commercial project in soft launch |
 | In development, Demo | #8ee0a0 | commercial project with a playable demo |
 | In development | #8ee0a0 | only for current commercial projects |
+| Prototype | #b8e6c4 | legacy shorthand for an early build |
 | Prototype, closed | #ff8a4a | prototype of a closed project |
 | Closed | #8a8090 | project closed |
 
