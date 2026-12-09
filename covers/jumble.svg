@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f6f0e2"/><stop offset="1" stop-color="#e6d9bd"/></linearGradient>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#293b48"/><stop offset="1" stop-color="#14232d"/></linearGradient>
+ <linearGradient id="accent" x2="0" y2="1"><stop stop-color="#f5c46f"/><stop offset="1" stop-color="#d77b4e"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#705b41" flood-opacity=".18"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<path d="M36 40H924M36 500H924" stroke="#9e8d72" stroke-width="2" opacity=".5"/>
+<text x="64" y="88" fill="#1f3441" font-family="Georgia,serif" font-size="46" font-weight="700" letter-spacing="4">JUMBLE</text>
+<text x="67" y="112" fill="#85765f" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">A TWO-LAYER WORD PUZZLE</text>
+<!-- Five intermediate anagrams -->
+<g transform="translate(65 151)" filter="url(#shadow)">
+ <g>
+  <rect width="134" height="115" rx="10" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+  <text x="67" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">WORD 01</text>
+  <g font-family="Georgia,serif" font-size="24" font-weight="700" text-anchor="middle" fill="#253b48"><text x="28" y="72">R</text><text x="56" y="72">A</text><text x="84" y="72">Y</text><text x="112" y="72">T</text></g>
+  <circle cx="56" cy="64" r="17" fill="none" stroke="#d58a45" stroke-width="2.5"/>
+  <path d="M20 88H114" stroke="#d8ccb4"/>
+ </g>
+ <g transform="translate(148)">
+  <rect width="134" height="115" rx="10" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+  <text x="67" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">WORD 02</text>
+  <g font-family="Georgia,serif" font-size="24" font-weight="700" text-anchor="middle" fill="#253b48"><text x="28" y="72">N</text><text x="56" y="72">I</text><text x="84" y="72">U</text><text x="112" y="72">T</text></g>
+  <circle cx="112" cy="64" r="17" fill="none" stroke="#d58a45" stroke-width="2.5"/>
+  <path d="M20 88H114" stroke="#d8ccb4"/>
+ </g>
+ <g transform="translate(296)">
+  <rect width="134" height="115" rx="10" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+  <text x="67" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">WORD 03</text>
+  <g font-family="Georgia,serif" font-size="24" font-weight="700" text-anchor="middle" fill="#253b48"><text x="28" y="72">S</text><text x="56" y="72">T</text><text x="84" y="72">O</text><text x="112" y="72">N</text></g>
+  <circle cx="28" cy="64" r="17" fill="none" stroke="#d58a45" stroke-width="2.5"/>
+  <path d="M20 88H114" stroke="#d8ccb4"/>
+ </g>
+ <g transform="translate(444)">
+  <rect width="134" height="115" rx="10" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+  <text x="67" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">WORD 04</text>
+  <g font-family="Georgia,serif" font-size="24" font-weight="700" text-anchor="middle" fill="#253b48"><text x="28" y="72">E</text><text x="56" y="72">A</text><text x="84" y="72">R</text><text x="112" y="72">T</text></g>
+  <circle cx="84" cy="64" r="17" fill="none" stroke="#d58a45" stroke-width="2.5"/>
+  <path d="M20 88H114" stroke="#d8ccb4"/>
+ </g>
+ <g transform="translate(592)">
+  <rect width="134" height="115" rx="10" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+  <text x="67" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">WORD 05</text>
+  <g font-family="Georgia,serif" font-size="24" font-weight="700" text-anchor="middle" fill="#253b48"><text x="28" y="72">L</text><text x="56" y="72">E</text><text x="84" y="72">A</text><text x="112" y="72">D</text></g>
+  <circle cx="56" cy="64" r="17" fill="none" stroke="#d58a45" stroke-width="2.5"/>
+  <path d="M20 88H114" stroke="#d8ccb4"/>
+ </g>
+</g>
+<!-- collection of circled letters -->
+<g transform="translate(100 317)">
+ <text x="0" y="0" fill="#8c7658" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">COLLECT THE CIRCLED LETTERS</text>
+ <g transform="translate(0 22)" filter="url(#shadow)">
+  <rect width="330" height="74" rx="12" fill="#fffdf7" stroke="#c5b394"/>
+  <g font-family="Georgia,serif" font-size="27" font-weight="700" text-anchor="middle" fill="#263d4a">
+   <circle cx="39" cy="37" r="24" fill="#f6d69d" stroke="#d28b4f" stroke-width="2"/><text x="39" y="46">A</text>
+   <circle cx="103" cy="37" r="24" fill="#f6d69d" stroke="#d28b4f" stroke-width="2"/><text x="103" y="46">T</text>
+   <circle cx="167" cy="37" r="24" fill="#f6d69d" stroke="#d28b4f" stroke-width="2"/><text x="167" y="46">S</text>
+   <circle cx="231" cy="37" r="24" fill="#f6d69d" stroke="#d28b4f" stroke-width="2"/><text x="231" y="46">R</text>
+   <circle cx="295" cy="37" r="24" fill="#f6d69d" stroke="#d28b4f" stroke-width="2"/><text x="295" y="46">E</text>
+  </g>
+ </g>
+ <path d="M354 59h60" stroke="#c1844d" stroke-width="3" stroke-linecap="round"/>
+ <path d="M406 50l10 9-10 9" stroke="#c1844d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- final visual clue cartoon -->
+<g transform="translate(656 284)" filter="url(#shadow)">
+ <rect width="228" height="177" rx="16" fill="#fffdf7" stroke="#b7a688" stroke-width="1.5"/>
+ <text x="114" y="25" text-anchor="middle" fill="#7d705d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.7">FINAL CARTOON CLUE</text>
+ <path d="M55 127q7-55 54-57 43 2 62 44l-13 30H77z" fill="#e8c49a" stroke="#4d5960" stroke-width="3"/>
+ <circle cx="112" cy="85" r="25" fill="#f0d1a7" stroke="#455660" stroke-width="2.5"/>
+ <path d="M95 79q11-10 22 0M120 79l12-3" stroke="#455660" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M104 101q12 11 24 0" fill="none" stroke="#9f584d" stroke-width="3" stroke-linecap="round"/>
+ <path d="M149 56q24-32 48-5M183 30l17 1-5 16" fill="none" stroke="#d28b4f" stroke-width="4" stroke-linecap="round"/>
+ <path d="M179 83l18 11-16 7" fill="none" stroke="#d28b4f" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="480" y="467" text-anchor="middle" fill="#8c7658" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">ANAGRAMS  →  CIRCLED LETTERS  →  PUNNY ANSWER</text>
+</svg>
