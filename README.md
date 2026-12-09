@@ -77,6 +77,7 @@
 - [Roadmap и нерешённые задачи](docs/ROADMAP.md)
 - [Реестр артефактов и источников истины](docs/ARTIFACT_REGISTER.md)
 - [Разбор предыдущих итераций](docs/RETROSPECTIVE.md)
+- [План закрытия исходников HDMS и AI Expert Builder](docs/PRIVATE_MIGRATION.md)
 - [Референсы генераций редизайна](design-references/site-redesign/README.md)
 
 Папка референсов содержит архивные концепты, а не утверждённый новый дизайн. Текущая версия сайта и визуальная система остаются основой.
