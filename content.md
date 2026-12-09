@@ -35,7 +35,7 @@
 | 22 | Communication Module | AAC-коммуникатор | Web | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Communication_module | Собственные |
 | 21 | Jumble | Анаграммная головоломка | Web (HTML5) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
 | 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
-| 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
+| 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
 | 18 | HDMS | Deck Matchup Sim | Web | — | Функциональный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
 | 16 | Roach Rush | Аркада | Web | — | Альфа-версия | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
@@ -67,7 +67,7 @@
 | Jumble | – | – | – | – | – | HTML5-прототип словесной головоломки: 10 уровней, анаграммы, сбор выделенных букв в финальную фразу, подсказки и сохранение прогресса. |
 | Communication Module | – | – | – | – | – | Функциональное ядро AAC-коммуникатора: 17 основных плиток, вложенные категории, 28 пиктограмм и локальная озвучка. |
 | ChessKeep | – | – | – | – | – | Закрытый проект. Детали не публикуются. |
-| Roach Rush | – | – | – | – | – | Игровой прототип аркады-survival: режимы, мутации, угрозы, хищники, босс и система гнезда. QA основного прототипа пройден; браузерная приёмка текущей сборки ожидается. |
+| Roach Rush | – | – | – | – | – | Альфа-сборка аркады-survival: режимы, мутации, угрозы, хищники, босс и система гнезда. QA основного прототипа пройден; браузерная приёмка текущей сборки ожидается. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | Side-scroll Survivor с платформингом и автострельбой: прыжки, джетпак и волны врагов. |
 | HDMS | – | – | – | – | – | Локальный Hearthstone deck simulator: A/B-прогоны, сводные метрики и матчап-матрица для 2–8 колод. Модельная оценка, не реальные матчи. |
 | Google Search AI Chat Organizer | – | – | – | – | – | Расширение для организации истории Google AI Mode: вложенные папки, drag-and-drop, поиск и резервное копирование. |
@@ -241,7 +241,7 @@ Personal: 24, 19, 16, 17, 18, 21, 22, 20
 | 22 | Communication Module | AAC Communication Board | Web | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Communication_module | Personal |
 | 21 | Jumble | Anagram Puzzle | Web (HTML5) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
 | 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
-| 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
+| 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
 | 18 | HDMS | Deck Matchup Sim | Web | – | Functional Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Personal |
 | 16 | Roach Rush | Arcade | Web | – | Alpha | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
@@ -273,7 +273,7 @@ Personal: 24, 19, 16, 17, 18, 21, 22, 20
 | Jumble | – | – | – | – | – | HTML5 word-puzzle prototype with 10 levels, anagrams, selected-letter collection, hints and saved progress. |
 | Communication Module | – | – | – | – | – | Functional AAC communication-board core with 17 main tiles, nested categories, 28 pictograms and local speech audio. |
 | ChessKeep | – | – | – | – | – | Private project. Details are withheld. |
-| Roach Rush | – | – | – | – | – | Arcade-survival game prototype with modes, mutations, threats, predators, boss and nest systems. Core prototype QA passed; browser acceptance of the current build is pending. |
+| Roach Rush | – | – | – | – | – | Arcade-survival alpha build with modes, mutations, threats, predators, boss and nest systems. Core prototype QA passed; browser acceptance of the current build is pending. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | A side-scrolling survivor auto-shooter with platforming, jetpack movement and enemy waves. |
 | HDMS | – | – | – | – | – | A local Hearthstone deck simulator with A/B runs, summary metrics and matchup matrix for 2–8 decks. Model-based estimates, not real-match statistics. |
 | Google Search AI Chat Organizer | – | – | – | – | – | A browser extension for organizing Google AI Mode history with nested folders, drag-and-drop, search and backups. |
