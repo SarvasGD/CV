@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2a"/><stop offset="1" stop-color="#10121f"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#202e40"/><stop offset="1" stop-color="#172233"/></linearGradient>
+ <linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#53d6dc"/><stop offset="1" stop-color="#2687af"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<circle cx="175" cy="210" r="190" fill="#1b91a8" opacity=".14" filter="url(#shadow)"/>
+<circle cx="790" cy="290" r="220" fill="#7a64bb" opacity=".13" filter="url(#shadow)"/>
+<rect x="48" y="42" width="864" height="456" rx="22" fill="#0b1420" stroke="#3c596c" stroke-width="2"/>
+<path d="M48 65q0-23 23-23h818q23 0 23 23v48H48z" fill="#1a2938"/>
+<circle cx="78" cy="77" r="6" fill="#e87968"/><circle cx="100" cy="77" r="6" fill="#e3bf73"/><circle cx="122" cy="77" r="6" fill="#6fc9a1"/>
+<text x="160" y="83" fill="#e9f1f3" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">AI CHAT ORGANIZER</text>
+<rect x="78" y="139" width="272" height="325" rx="13" fill="url(#panel)" stroke="#3c5a6c"/>
+<text x="102" y="174" fill="#e5f0f3" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FOLDERS</text>
+<rect x="98" y="193" width="232" height="36" rx="8" fill="#243d50" stroke="#4ca9b9"/>
+<circle cx="118" cy="211" r="6" fill="#57d4da"/><text x="137" y="216" fill="#dce8ee" font-family="Arial,sans-serif" font-size="12">Folder 01</text>
+<path d="M126 229v22h15" stroke="#5d7e92" stroke-width="2" fill="none"/>
+<rect x="141" y="238" width="184" height="34" rx="7" fill="#1b3245"/>
+<circle cx="160" cy="255" r="5" fill="#b39aef"/><text x="178" y="259" fill="#b8c6d2" font-family="Arial,sans-serif" font-size="11">Subfolder 01</text>
+<path d="M160 272v23h16" stroke="#5d7e92" stroke-width="2" fill="none"/>
+<rect x="176" y="282" width="149" height="32" rx="7" fill="#1b2b3b"/>
+<circle cx="193" cy="298" r="5" fill="#e9b96f"/><text x="210" y="302" fill="#aab9c5" font-family="Arial,sans-serif" font-size="10">Subfolder 02</text>
+<rect x="99" y="332" width="231" height="34" rx="7" fill="#1a2c3b"/>
+<circle cx="118" cy="349" r="5" fill="#78c69a"/><text x="137" y="353" fill="#c1ced7" font-family="Arial,sans-serif" font-size="11">Folder 02</text>
+<rect x="99" y="377" width="231" height="34" rx="7" fill="#1a2c3b"/>
+<circle cx="118" cy="394" r="5" fill="#e88e74"/><text x="137" y="398" fill="#c1ced7" font-family="Arial,sans-serif" font-size="11">Folder 03</text>
+<rect x="376" y="139" width="508" height="325" rx="13" fill="#121e2c" stroke="#3c5a6c"/>
+<rect x="399" y="160" width="462" height="40" rx="9" fill="#0d1723" stroke="#38566b"/>
+<circle cx="419" cy="180" r="7" fill="none" stroke="#60c8d5" stroke-width="2"/><path d="M424 185l7 7" stroke="#60c8d5" stroke-width="2" stroke-linecap="round"/>
+<text x="443" y="184" fill="#849baa" font-family="Arial,sans-serif" font-size="12">Search conversations</text>
+<g transform="translate(401 221)">
+ <rect width="458" height="58" rx="9" fill="#1b2b3c"/>
+ <rect x="16" y="15" width="27" height="27" rx="8" fill="#365a73"/><path d="M23 22h13M23 28h10M23 34h7" stroke="#a8d7e3" stroke-width="2" stroke-linecap="round"/>
+ <rect x="59" y="14" width="170" height="7" rx="3" fill="#d2dce4" opacity=".85"/><rect x="59" y="29" width="310" height="5" rx="2.5" fill="#667d91"/><rect x="59" y="41" width="244" height="5" rx="2.5" fill="#526a7f"/>
+ <rect x="410" y="17" width="31" height="23" rx="6" fill="#2f5668"/><path d="M419 23h13M419 29h9" stroke="#8bd3dc" stroke-width="2" stroke-linecap="round"/>
+ <rect y="72" width="458" height="58" rx="9" fill="#182737"/>
+ <rect x="16" y="87" width="27" height="27" rx="8" fill="#51416e"/><path d="M23 94h13M23 100h10M23 106h7" stroke="#d1c5f3" stroke-width="2" stroke-linecap="round"/>
+ <rect x="59" y="86" width="208" height="7" rx="3" fill="#d2dce4" opacity=".85"/><rect x="59" y="101" width="344" height="5" rx="2.5" fill="#667d91"/><rect x="59" y="113" width="274" height="5" rx="2.5" fill="#526a7f"/>
+ <rect x="410" y="89" width="31" height="23" rx="6" fill="#51416e"/><path d="M419 95h13M419 101h9" stroke="#d1c5f3" stroke-width="2" stroke-linecap="round"/>
+ <rect y="144" width="458" height="58" rx="9" fill="#182737"/>
+ <rect x="16" y="159" width="27" height="27" rx="8" fill="#695038"/><path d="M23 166h13M23 172h10M23 178h7" stroke="#f0cf92" stroke-width="2" stroke-linecap="round"/>
+ <rect x="59" y="158" width="144" height="7" rx="3" fill="#d2dce4" opacity=".85"/><rect x="59" y="173" width="310" height="5" rx="2.5" fill="#667d91"/><rect x="59" y="185" width="226" height="5" rx="2.5" fill="#526a7f"/>
+ <rect x="410" y="161" width="31" height="23" rx="6" fill="#695038"/><path d="M419 167h13M419 173h9" stroke="#f0cf92" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="82" y="475" fill="#58c5d2" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">NESTED FOLDERS · SEARCH · EXPORT</text>
+<path d="M790 463h80" stroke="url(#cyan)" stroke-width="3" stroke-linecap="round"/>
+</svg>
