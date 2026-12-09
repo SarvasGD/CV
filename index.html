@@ -627,7 +627,7 @@ function render(){
       var special=norm(p['проект'])==='gravity survivor: vertical breach'?' gravity-cover':'';
       var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">':'';
       var res=cardResult(p['проект']),kind=p['тип / жанр']||p['жанр']||'',st=(p['статус']||'').trim(); if(!st||/^(?:—|–|−|-)+$/.test(st)) st='';
-      var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(norm(p['проект'])==='chesskeep'?'':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
+      var hideProjectLink=['chesskeep','ai expert builder','hdms'].indexOf(norm(p['проект']))>=0; var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(hideProjectLink?'':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
       // Keep the state chip visible above the artwork; do not couple it to image loading.
       var status=st?'<span class="st" style="color:'+statusColor(st)+';border-color:'+statusColor(st)+'80">'+esc(st)+'</span>':'';
       return '<article class="card"><div class="cover'+special+'"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span>'+status+'</div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
