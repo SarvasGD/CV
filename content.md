@@ -258,11 +258,11 @@ Personal: 20, 19, 18, 17, 16
 
 | Project                   | Image                                                                                                                                                                                                        | Source                      |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| Roach Rush | covers/roach-rush.png | generated |
-| Gravity Survivor: Vertical Breach | covers/gravity-survivor.png | generated |
-| HDMS | covers/hdms.png | generated |
-| Google Search AI Chat Organizer | covers/chat-organizer.png | generated |
-| ChessKeep | covers/chesskeep-private.png | generated, confidential cover |
+| Roach Rush | covers/roach-rush.webp | selected cover |
+| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | vector artwork |
+| HDMS | covers/hdms.svg | vector artwork |
+| Google Search AI Chat Organizer | https://raw.githubusercontent.com/SarvasGD/Projects/main/Google-Search-AI-Chat-Organizer/preview.webp | project screenshot |
+| ChessKeep | covers/chesskeep-private.svg | neutral cover |
 | Throne of Midgard         | covers/tron.jpg                                                                                                                                                                                              |                             |
 | Iron Frontier             | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131290/641b3448ea73ff0aab925f96406391e2f2ab7b6d/header.jpg?t=1782156651                                                                  | Steam CDN                   |
 | Echoes of the Silver Wind | covers/echoes.png                                                                                                                                                                                            | generated in chat           |
