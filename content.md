@@ -170,6 +170,7 @@
 # Статусы
 
 | статус | цвет | описание |
+| --- | --- | --- |
 | Вышла | #45d08a | зелёный |
 | Софт-ланч, в разработке | #8ee0a0 | светло-зелёный |
 | В разработке, Демо | #8ee0a0 | светло-зелёный |
@@ -363,6 +364,7 @@ Personal: 18, 16, 21, 19, 17, 22, 20, 23
 # Statuses EN
 
 | status | color | description |
+| --- | --- | --- |
 | Released | #45d08a | green |
 | Soft-launch, in development | #8ee0a0 | light green |
 | In development, Demo | #8ee0a0 | light green |
