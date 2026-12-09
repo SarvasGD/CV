@@ -25,17 +25,17 @@
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Независимые: 20, 19, 18, 17, 16
+Собственные: 20, 19, 18, 17, 16
 
 # Проекты
 
 | № | Проект | Тип / жанр | Платформа | Монетизация | Статус | Компания | Период | Срок | Занятость | Должность | Ссылка на компанию | Ссылка на проект | Коллекция |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 | ChessKeep | Стратегия | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Независимые |
-| 19 | Google Search AI Chat Organizer | Утилита | Chromium | — | — | SarvasDigital | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Независимые |
-| 18 | HDMS | Симулятор | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Независимые |
-| 17 | Gravity Survivor: Vertical Breach | Survivor | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Независимые |
-| 16 | Roach Rush | Аркада | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Независимые |
+| 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
+| 19 | Google Search AI Chat Organizer | Утилита | Chromium | — | — | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
+| 18 | HDMS | Симулятор | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Собственные |
+| 17 | Gravity Survivor: Vertical Breach | Survivor | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
+| 16 | Roach Rush | Аркада | Web | — | — | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
 | 15 | Трон Мидгарда | Баттлер | Кроссплатформа | F2P | Софт-ланч, в разработке | RixGames | апр 2025 – дек 2025 | 9 мес. | Полная | Миддл, Гейм-дизайнер | – | https://ok.ru/game/dragonthrone | Коммерческие |
 | 5 | Stellar Wind Idle | Баттлер | Мобильная | F2P | Вышла | Entropy Games | июн 2021 – фев 2022 | 9 мес. | Полная | Джуниор, Гейм-дизайнер, Продюсер | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Коммерческие |
 | 6 | Encased | cRPG | PC | Premium | Вышла | Dark Crystal Games | апр 2022 – май 2022 | 2 мес. | Полная | Джуниор, Гейм-дизайнер | https://darkcrystalgames.com | https://encasedgame.com | Коммерческие |
@@ -82,11 +82,11 @@
 
 | Проект                    | Изображение                                                                                                                                                                                                  | Источник                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
-| Roach Rush | covers/roach-rush.png | generated |
-| Gravity Survivor: Vertical Breach | covers/gravity-survivor.png | generated |
-| HDMS | covers/hdms.png | generated |
-| Google Search AI Chat Organizer | covers/chat-organizer.png | generated |
-| ChessKeep | covers/chesskeep-private.png | generated, confidential cover |
+| Roach Rush | covers/roach-rush.webp | selected cover |
+| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | vector artwork |
+| HDMS | covers/hdms.svg | vector artwork |
+| Google Search AI Chat Organizer | https://raw.githubusercontent.com/SarvasGD/Projects/main/Google-Search-AI-Chat-Organizer/preview.webp | project screenshot |
+| ChessKeep | covers/chesskeep-private.svg | neutral cover |
 | Трон Мидгарда             | covers/tron.jpg                                                                                                                                                                                              |                                   |
 | Iron Frontier             | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131290/641b3448ea73ff0aab925f96406391e2f2ab7b6d/header.jpg?t=1782156651                                                                  | Steam CDN                         |
 | Отзвуки серебряного ветра | covers/echoes.png                                                                                                                                                                                            | сгенерировано в чате              |
@@ -130,7 +130,7 @@
 
 | company            | period              | срок          | grade   | role                     | project                            | result                                                                                                                                                 |
 | ------------------ | ------------------- | ------------- | ------- | ------------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| SarvasGameLab / SarvasDigital | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 5 продуктов | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
+| SarvasGameLab / SarvasDesign | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 5 продуктов | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
 | RixGames           | апр 2025 – дек 2025 | 9 мес.        | миддл   | Гейм-дизайнер            | Трон Мидгарда                      | Софт-ланч; игровые системы и мета-игра спроектированы с нуля.                                                                                          |
 | Фриланс            | мар 2023 – окт 2025 | 2 года 8 мес. | миддл   | Геймдизайнер-консультант | 5 проектов                         | Боевые системы и баланс для 3 проектов; экономика и монетизация для 2 f2p; пакет документации для привлечения финансирования; прототип для инвестиций. |
 | L2L Games          | сен 2022 – дек 2022 | 4 мес.        | миддл   | Гейм-дизайнер            | Girand: in lost city               | Мета-игра и боевая система, начальный баланс, мокапы, монетизация и токеномика.                                                                        |
@@ -201,17 +201,17 @@
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Independent: 20, 19, 18, 17, 16
+Personal: 20, 19, 18, 17, 16
 
 # Projects EN
 
 | № | Project | Type / Genre | Platform | Monetization | Status | Company | Period | Duration | Engagement | Position | Company Link | Project Link | Collection |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 | ChessKeep | Strategy | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Independent |
-| 19 | Google Search AI Chat Organizer | Utility | Chromium | – | – | SarvasDigital | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Independent |
-| 18 | HDMS | Simulator | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Independent |
-| 17 | Gravity Survivor: Vertical Breach | Survivor | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Independent |
-| 16 | Roach Rush | Arcade | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Independent |
+| 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
+| 19 | Google Search AI Chat Organizer | Utility | Chromium | – | – | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
+| 18 | HDMS | Simulator | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Personal |
+| 17 | Gravity Survivor: Vertical Breach | Survivor | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Personal |
+| 16 | Roach Rush | Arcade | Web | – | – | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
 | 15 | Throne of Midgard | Battler | Cross-platform | F2P | Soft-launch, in development | RixGames | Apr 2025 – Dec 2025 | 9 mo. | Full-time | Middle, Game Designer | – | https://ok.ru/game/dragonthrone | Commercial |
 | 5 | Stellar Wind Idle | Battler | Mobile | F2P | Released | Entropy Games | Jun 2021 – Feb 2022 | 9 mo. | Full-time | Junior, Game Designer, Producer | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Commercial |
 | 6 | Encased | cRPG | PC | Premium | Released | Dark Crystal Games | Apr 2022 – May 2022 | 2 mo. | Full-time | Junior, Game Designer | https://darkcrystalgames.com | https://encasedgame.com | Commercial |
@@ -306,7 +306,7 @@ Independent: 20, 19, 18, 17, 16
 
 | company            | period              | duration    | grade  | role                   | project                       | result                                                                                                                                         |
 | ------------------ | ------------------- | ----------- | ------ | ---------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| SarvasGameLab / SarvasDigital | 2026 – Present |  |  | Game & Digital Product Developer | 5 products | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
+| SarvasGameLab / SarvasDesign | 2026 – Present |  |  | Game & Digital Product Developer | 5 products | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
 | RixGames           | Apr 2025 – Dec 2025 | 9 mo.       | middle | Game Designer          | Throne of Midgard             | Soft-launch; game systems and meta-game designed from scratch.                                                                                 |
 | Freelance          | Mar 2023 – Oct 2025 | 2 yrs 8 mo. | middle | Game Design Consultant | 5 projects                    | Combat systems and balance for 3 projects; economy and monetization for 2 f2p; documentation package for fundraising; prototype for investors. |
 | L2L Games          | Sep 2022 – Dec 2022 | 4 mo.       | middle | Game Designer          | Girand: in lost city          | Meta-game and combat system, initial balance, mockups, monetization and tokenomics.                                                            |
