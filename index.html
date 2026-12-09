@@ -126,8 +126,9 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .collection-switch button{font-family:var(--disp);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line2);padding:7px 12px;cursor:pointer;transition:color .2s,border-color .2s}
 .collection-switch button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
 .collection-switch button:hover{color:var(--red3);border-color:rgba(255,59,92,.35)}
+.private-link{color:var(--red3);opacity:.9;cursor:default}
 /* CARDS / PAGES: грид = 100% .wrap; стрелки SVG вне потока */
-.pages-wrap{position:relative}
+.pages-wrap{position:relative;margin-top:48px}
 .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .pages::-webkit-scrollbar{display:none}
 .page{min-width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;scroll-snap-align:start;align-content:start}
@@ -151,12 +152,11 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .clink{font-family:var(--disp);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:auto}
 .clink:hover{text-shadow:0 0 14px rgba(255,59,92,.6)}
 /* стрелки-лычки без круга */
-.sl-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:52px;height:52px;background:transparent;border:none;color:var(--text);cursor:pointer;display:grid;place-items:center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7));opacity:.85;transition:opacity .2s,color .2s}
+.sl-btn{position:absolute;top:-42px;transform:none;z-index:6;width:36px;height:36px;background:transparent;border:none;color:var(--text);cursor:pointer;display:grid;place-items:center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7));opacity:.85;transition:opacity .2s,color .2s}
 .sl-btn:hover{opacity:1;color:var(--red3)}
-.sl-btn.prev{left:6px}
+.sl-btn.prev{left:auto;right:48px}
 .sl-btn.next{right:6px}
-@media (min-width:1360px){.sl-btn.prev{left:-56px}.sl-btn.next{right:-56px}}
-.sl-btn svg{width:34px;height:34px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.sl-btn svg{width:28px;height:28px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
 /* TABLES */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
@@ -309,7 +309,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:64px 0 40p
         </div>
       </div>
       <div class="show-wrap reveal" id="gallery">
-        <div class="collection-switch" role="group" aria-label="Коллекция проектов">
+        <div class="collection-switch" role="group" aria-label="Коллекции проектов">
           <button id="trackProfessional" class="active" type="button" aria-pressed="true">Профессиональные проекты</button>
           <button id="trackIndependent" type="button" aria-pressed="false">Собственные разработки</button>
         </div>
@@ -450,8 +450,8 @@ function splitCell(cell){
   return lines;
 }
 var CHROME={
- ru:{show:'Витрина',table:'Результаты',onRequest:'по запросу',sk:'Навык',lv:'Уровень',ex:'Опыт',cs:'Кейсы',proj:'Проект',period:'Период · Роль',res:'Результат',prof:'Профессиональные',tools:'Инструменты',profProjects:'Профессиональные проекты',indProjects:'Собственные разработки',err:'Не удалось загрузить данные. Обновите страницу или проверьте доступность content.md.'},
- en:{show:'Gallery',table:'Results',onRequest:'on request',sk:'Skill',lv:'Level',ex:'Experience',cs:'Cases',proj:'Project',period:'Period · Role',res:'Result',prof:'Professional',tools:'Tools',profProjects:'Professional projects',indProjects:'Independent projects',err:'Could not load portfolio data. Refresh the page or check content.md availability.'}
+ ru:{show:'Витрина',table:'Результаты',onRequest:'по запросу',sk:'Навык',lv:'Уровень',ex:'Опыт',cs:'Кейсы',proj:'Проект',period:'Период · Роль',res:'Результат',prof:'Профессиональные',tools:'Инструменты',profProjects:'Коммерческие проекты',indProjects:'Независимые проекты',err:'Не удалось загрузить данные. Обновите страницу или проверьте доступность content.md.'},
+ en:{show:'Gallery',table:'Results',onRequest:'on request',sk:'Skill',lv:'Level',ex:'Experience',cs:'Cases',proj:'Project',period:'Period · Role',res:'Result',prof:'Professional',tools:'Tools',profProjects:'Commercial projects',indProjects:'Independent projects',err:'Could not load portfolio data. Refresh the page or check content.md availability.'}
 };
 var ALIAS={'space troopers td':'hero defence'};
 var STATUS={}, DATA={projects:[],images:[]}, RES={}, ACTIVE_TRACK='professional';
@@ -608,17 +608,19 @@ function render(){
 
   /* витрина: две коллекции, общий компонент, независимый порядок */
   function renderGallery(){
-    var scope=projects.filter(function(p){var c=norm(p['коллекция']||'');return ACTIVE_TRACK==='independent'?(c.indexOf('собствен')===0||c==='independent'):!(c.indexOf('собствен')===0||c==='independent');});
-    var prefix=ACTIVE_TRACK==='independent'?(LANG==='en'?'Independent:':'Собственные:'):(LANG==='en'?'Professional:':'Профессиональные:');
+    var scope=projects.filter(function(p){var c=norm(p['коллекция']||'');return ACTIVE_TRACK==='independent'?(c.indexOf('независ')===0||c==='independent'):!(c.indexOf('независ')===0||c==='independent');});
+    var prefix=ACTIVE_TRACK==='independent'?(LANG==='en'?'Independent:':'Независимые:'):(LANG==='en'?'Commercial:':'Коммерческие:');
     var lines=(orderSec&&orderSec.lines)||[],ol=lines.filter(function(x){return norm(x).indexOf(norm(prefix))===0;})[0]||'';
     var nums=ol.match(/\d+/g)||[],ordered=[];
     nums.forEach(function(n){var p=scope.filter(function(x){return (+x['№'])===+n;})[0];if(p&&ordered.indexOf(p)<0)ordered.push(p);});
     scope.forEach(function(p){if(ordered.indexOf(p)<0)ordered.push(p);});
     function cardHTML(p){
       var img=imgFor(images,p['проект']),link=p['ссылка на проект']&&p['ссылка на проект']!=='–'?p['ссылка на проект']:null;
-      var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async">':'';
-      var res=cardResult(p['проект']),cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>',kind=p['тип / жанр']||p['жанр']||'';
-      return '<article class="card"><div class="cover"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span><span class="st" style="color:'+statusColor(p['статус'])+';border-color:'+statusColor(p['статус'])+'80">'+esc(p['статус']||'')+'</span></div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
+      var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">':'';
+      var res=cardResult(p['проект']),kind=p['тип / жанр']||p['жанр']||'',st=(p['статус']||'').trim();
+      var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(norm(p['проект'])==='chesskeep'?'<span class="clink private-link">'+(LANG==='en'?'Private project · details later':'Закрытый проект · подробности позже')+'</span>':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
+      var status=st?'<span class="st" style="color:'+statusColor(st)+';border-color:'+statusColor(st)+'80">'+esc(st)+'</span>':'';
+      return '<article class="card"><div class="cover"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span>'+status+'</div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
     }
     var pages=[];for(var i=0;i<ordered.length;i+=6)pages.push('<div class="page">'+ordered.slice(i,i+6).map(cardHTML).join('')+'</div>');
     buildPages(pages);
@@ -626,9 +628,8 @@ function render(){
     a.classList.toggle('active',ACTIVE_TRACK==='professional');a.setAttribute('aria-pressed',ACTIVE_TRACK==='professional'?'true':'false');
     b.classList.toggle('active',ACTIVE_TRACK==='independent');b.setAttribute('aria-pressed',ACTIVE_TRACK==='independent'?'true':'false');
   }
-  renderGallery();
-
   renderTable('id',-1);
+  try { renderGallery(); } catch(galleryError) { if(window.console) console.error('Gallery render failed:',galleryError); }
 
   /* навыки: 2 раздела (Профессиональные / Инструменты), авто-скрытие пустых */
   function isEmptySkill(s){
