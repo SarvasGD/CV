@@ -20,17 +20,18 @@
 | -------------------- | ----- | ---- | --- |
 | Опыт в геймдеве      | 4+    | года | 5   |
 | Выпущенных проектов | 4     |      | 6   |
-| Проектов в портфолио | 23 |  | 23 |
-| Собственных проектов | 8 |  | 8 |
+| Проектов в портфолио | 24 |  | 25 |
+| Собственных проектов | 9 |  | 10 |
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Собственные: 18, 16, 19, 21, 17, 22, 20, 23
+Собственные: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 # Проекты
 
 | № | Проект | Тип / жанр | Платформа | Монетизация | Статус | Компания | Период | Срок | Занятость | Должность | Ссылка на компанию | Ссылка на проект | Коллекция |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/IDE/%D0%91%D0%B8%D0%BB%D0%B4%20DS | Собственные |
 | 23 | Pixel Wars | Схема игрового UX | UX/UI | — | UX-концепт | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Гейм-дизайнер | — | https://github.com/SarvasGD/Pixel-Wars | Собственные |
 | 22 | Communication Module | AAC-коммуникатор | Web | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Communication_module | Собственные |
 | 21 | Jumble | Анаграммная головоломка | Web (HTML5) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
@@ -55,10 +56,13 @@
 | 9 | Mini-game Inlostcity | Раннер | Кроссплатформа | P2E | Прототип, закрыто | L2L Games | сен 2021 – дек 2022 | 4 мес. | Полная | Миддл, Гейм-дизайнер | – | https://mini-game.inlostcity.com | Коммерческие |
 | 1 | Zoo SWAT | Тактическая | PC | — | Прототип | Геймджем | май 2020 – май 2021 | – | Геймджем | Стажёр, Левел-дизайнер | – | https://rockbee.itch.io/zooswat | Коммерческие |
 
+
+
 # Проекты-Результаты
 
 | Проект                    | Продакт-менеджмент                                                                                                                                                                                                                                                                                                                                     | Игровые системы                                                                                                                                                                                                                        | Мета-игра                                                                                                                                                              | Баланс                                                                                                                                                                                                                           | UX/UI-Дизайн                                                                                                                                                                                                                                                                                                                                                    | Результат                                                                                                                                                                                                                                            |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AI Expert Builder | – | – | – | – | – | Конструктор ИИ-экспертов: генерация роли и плана тем, сбор веб-источников и файлов, RAG-поиск в Qdrant, чат с экспертом и экспорт ядра знаний в DOCX. Для запуска нужно настроить API-ключи. |
 | Jumble | – | – | – | – | – | HTML5-прототип словесной головоломки: 10 уровней, анаграммы, сбор выделенных букв в финальную фразу, подсказки и сохранение прогресса. |
 | Communication Module | – | – | – | – | – | Функциональное ядро AAC-коммуникатора: 17 основных плиток, вложенные категории, 28 пиктограмм и локальная озвучка. |
 | Pixel Wars | – | – | – | – | – | UX-схема стратегии: режимы, кампания, боевой цикл, игровые экраны и прогрессия. Игровой сборки в репозитории нет. |
@@ -85,10 +89,13 @@
 
 
 
+
+
 # Изображения
 
 | Проект                    | Изображение                                                                                                                                                                                                  | Источник                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| AI Expert Builder | covers/ai-expert-builder.svg | custom RAG workflow illustration |
 | Jumble | covers/jumble.svg | иллюстрация механики анаграмм |
 | Communication Module | covers/communication-module.svg | иллюстрация интерфейса коммуникационной панели |
 | Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | UX-схема из репозитория |
@@ -112,6 +119,8 @@
 | Plutocracy                | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/754500/capsule_616x353.jpg?t=1757592206                                                                                                   | Steam                             |
 | Color Arena.io            | https://play-lh.googleusercontent.com/g82aQod_7TR6mcC_vVknKb-G5_YThCymsIVP6yzibhM7HgvA1ZnrGBNpJOuw-8d0p0IjFc6hkorsuTfstrg5zQ=w240-h480-rw                                                                    | Google Play, прямая – открывается |
 | ZooSWAT                   | covers/ZooSWAT.jpg                                                                                                                                                                                           | covers/ZooSWAT.jpg                |
+
+
 
 
 
@@ -142,7 +151,7 @@
 
 | company            | period              | срок          | grade   | role                     | project                            | result                                                                                                                                                 |
 | ------------------ | ------------------- | ------------- | ------- | ------------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 7 продуктов / 1 UX-концепт | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
+| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 8 продуктов / 1 UX-концепт | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
 | RixGames           | апр 2025 – дек 2025 | 9 мес.        | миддл   | Гейм-дизайнер            | Throne of Midgard                      | Софт-ланч; игровые системы и мета-игра спроектированы с нуля.                                                                                          |
 | Фриланс            | мар 2023 – окт 2025 | 2 года 8 мес. | миддл   | Геймдизайнер-консультант | 5 проектов                         | Боевые системы и баланс для 3 проектов; экономика и монетизация для 2 f2p; пакет документации для привлечения финансирования; прототип для инвестиций. |
 | L2L Games          | сен 2022 – дек 2022 | 4 мес.        | миддл   | Гейм-дизайнер            | Girand: in lost city               | Мета-игра и боевая система, начальный баланс, мокапы, монетизация и токеномика.                                                                        |
@@ -182,6 +191,7 @@
 | Технический прототип | #8bb9d6 | работающий технический контур и тесты |
 | Функциональный прототип | #8ee0a0 | работает основная пользовательская функция |
 | UX-концепт | #b3a3d5 | схема UX без игровой сборки |
+| Прототип | #b8e6c4 | ранняя играбельная сборка |
 | Прототип, закрыто | #ff8a4a | оранжевый |
 | Закрыто | #8a8090 | серый |
 
@@ -214,17 +224,18 @@
 | ------------------ | ----- | ----- | --- |
 | Years in gamedev   | 4+    | years | 5   |
 | Shipped projects   | 4     |       | 6   |
-| Portfolio projects | 23 |  | 23 |
-| Independent projects | 8 |  | 8 |
+| Portfolio projects | 24 |  | 25 |
+| Independent projects | 9 |  | 10 |
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Personal: 18, 16, 19, 21, 17, 22, 20, 23
+Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 # Projects EN
 
 | № | Project | Type / Genre | Platform | Monetization | Status | Company | Period | Duration | Engagement | Position | Company Link | Project Link | Collection |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/IDE/%D0%91%D0%B8%D0%BB%D0%B4%20DS | Personal |
 | 23 | Pixel Wars | Game UX Flow | UX/UI | – | UX Concept | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game Designer | – | https://github.com/SarvasGD/Pixel-Wars | Personal |
 | 22 | Communication Module | AAC Communication Board | Web | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Communication_module | Personal |
 | 21 | Jumble | Anagram Puzzle | Web (HTML5) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
@@ -249,10 +260,13 @@ Personal: 18, 16, 19, 21, 17, 22, 20, 23
 | 9 | Mini-game Inlostcity | Runner | Cross-platform | P2E | Prototype, closed | L2L Games | Sep 2021 – Dec 2022 | 4 mo. | Full-time | Middle, Game Designer | – | https://mini-game.inlostcity.com | Commercial |
 | 1 | Zoo SWAT | Tactical | PC | – | Prototype | Game jam | May 2020 – May 2021 | – | Game jam | Intern, Level Designer | – | https://rockbee.itch.io/zooswat | Commercial |
 
+
+
 # Projects-Results EN
 
 | Project                   | Product Management                                                                                                                                                                                                                                                                                                                                  | Game Systems                                                                                                                                                                                                                    | Meta-Game                                                                                                                                                   | Balance                                                                                                                                                                                                                 | UX/UI Design                                                                                                                                                                                                                                                                                                                                      | Result                                                                                                                                                                                                                    |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AI Expert Builder | – | – | – | – | – | AI expert builder: generates expert roles and topic plans, collects web sources and files, indexes them in Qdrant for RAG chat, and exports a knowledge core to DOCX. External API keys must be configured to run it. |
 | Jumble | – | – | – | – | – | HTML5 word-puzzle prototype with 10 levels, anagrams, selected-letter collection, hints and saved progress. |
 | Communication Module | – | – | – | – | – | Functional AAC communication-board core with 17 main tiles, nested categories, 28 pictograms and local speech audio. |
 | Pixel Wars | – | – | – | – | – | Strategy UX map covering modes, campaign, combat loop, screens and progression. No playable build is present in the repository. |
@@ -279,10 +293,13 @@ Personal: 18, 16, 19, 21, 17, 22, 20, 23
 
 
 
+
+
 # Images EN
 
 | Project                   | Image                                                                                                                                                                                                        | Source                      |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
+| AI Expert Builder | covers/ai-expert-builder.svg | custom RAG workflow illustration |
 | Jumble | covers/jumble.svg | anagram puzzle illustration |
 | Communication Module | covers/communication-module.svg | communication board illustration |
 | Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | repository UX map |
@@ -306,6 +323,8 @@ Personal: 18, 16, 19, 21, 17, 22, 20, 23
 | Plutocracy                | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/754500/capsule_616x353.jpg?t=1757592206                                                                                                   | Steam                       |
 | Color Arena.io            | https://play-lh.googleusercontent.com/g82aQod_7TR6mcC_vVknKb-G5_YThCymsIVP6yzibhM7HgvA1ZnrGBNpJOuw-8d0p0IjFc6hkorsuTfstrg5zQ=w240-h480-rw                                                                    | Google Play, direct – opens |
 | ZooSWAT                   | covers/ZooSWAT.jpg                                                                                                                                                                                           | covers/ZooSWAT.jpg          |
+
+
 
 
 
@@ -336,7 +355,7 @@ Personal: 18, 16, 19, 21, 17, 22, 20, 23
 
 | company            | period              | duration    | grade  | role                   | project                       | result                                                                                                                                         |
 | ------------------ | ------------------- | ----------- | ------ | ---------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 7 products / 1 UX concept | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
+| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 8 products / 1 UX concept | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
 | RixGames           | Apr 2025 – Dec 2025 | 9 mo.       | middle | Game Designer          | Throne of Midgard             | Soft-launch; game systems and meta-game designed from scratch.                                                                                 |
 | Freelance          | Mar 2023 – Oct 2025 | 2 yrs 8 mo. | middle | Game Design Consultant | 5 projects                    | Combat systems and balance for 3 projects; economy and monetization for 2 f2p; documentation package for fundraising; prototype for investors. |
 | L2L Games          | Sep 2022 – Dec 2022 | 4 mo.       | middle | Game Designer          | Girand: in lost city          | Meta-game and combat system, initial balance, mockups, monetization and tokenomics.                                                            |
@@ -376,6 +395,7 @@ Personal: 18, 16, 19, 21, 17, 22, 20, 23
 | Technical Prototype | #8bb9d6 | working technical flow and tests |
 | Functional Prototype | #8ee0a0 | working core user function |
 | UX Concept | #b3a3d5 | UX design without a playable build |
+| Prototype | #b8e6c4 | early playable build |
 | Prototype, closed | #ff8a4a | orange |
 | Closed | #8a8090 | grey |
 
