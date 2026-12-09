@@ -127,7 +127,7 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .collection-switch button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
 .collection-switch button:hover{color:var(--red3);border-color:rgba(255,59,92,.35)}
 .private-link{color:var(--red3);opacity:.9;cursor:default}
-/* CARDS / PAGES: грид = 100% .wrap; стрелки SVG вне потока */
+/* CARDS / PAGES: .pages gets a dedicated desktop control gutter; its own width drives carousel measurements. */
 .pages-wrap{position:relative}
 .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .pages::-webkit-scrollbar{display:none}
@@ -159,9 +159,22 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .sl-btn:hover{opacity:1;color:var(--red3)}
 .sl-btn.prev{left:6px;right:auto}
 .sl-btn.next{right:6px;left:auto}
-@media (min-width:1360px){.sl-btn.prev{left:-56px}.sl-btn.next{right:-56px}}
 .sl-btn:focus-visible{outline:2px solid var(--red3);outline-offset:3px}
 .sl-btn svg{width:34px;height:34px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+/* Desktop: keep the complete control hit-area outside card bounds. */
+@media (min-width:1101px){
+  .pages-wrap{padding-inline:56px}
+  .sl-btn.prev{left:0;right:auto}
+  .sl-btn.next{right:0;left:auto}
+}
+/* Narrow desktop/tablet: retain readable two-column cards and move controls below the grid. */
+@media (min-width:981px) and (max-width:1100px){
+  .page{grid-template-columns:repeat(2,1fr)}
+  .pages-wrap{margin-bottom:76px}
+  .sl-btn{top:auto;transform:none;bottom:-70px}
+  .sl-btn.prev{left:calc(50% - 56px)}
+  .sl-btn.next{right:calc(50% - 56px)}
+}
 /* TABLES */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
@@ -320,8 +333,8 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:64px 0 40p
         </div>
         <div class="pages-wrap">
           <div class="pages" id="pages"></div>
-          <button class="sl-btn prev" id="slPrev" aria-label="Предыдущая страница проектов"><svg viewBox="0 0 24 24"><polyline points="16 5 9 12 16 19"/><polyline points="11 8 7.5 12 11 16"/></svg></button>
-          <button class="sl-btn next" id="slNext" aria-label="Следующая страница проектов"><svg viewBox="0 0 24 24"><polyline points="8 5 15 12 8 19"/><polyline points="13 8 16.5 12 13 16"/></svg></button>
+          <button class="sl-btn prev" id="slPrev" type="button" aria-controls="pages" aria-label="Предыдущая страница проектов"><svg viewBox="0 0 24 24"><polyline points="16 5 9 12 16 19"/><polyline points="11 8 7.5 12 11 16"/></svg></button>
+          <button class="sl-btn next" id="slNext" type="button" aria-controls="pages" aria-label="Следующая страница проектов"><svg viewBox="0 0 24 24"><polyline points="8 5 15 12 8 19"/><polyline points="13 8 16.5 12 13 16"/></svg></button>
         </div>
       </div>
     </div>
