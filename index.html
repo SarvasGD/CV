@@ -137,8 +137,8 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .card::before{content:'';position:absolute;top:-1px;left:-1px;width:22px;height:22px;border-top:2px solid var(--red);border-left:2px solid var(--red);z-index:2;transition:width .3s,height .3s}
 .card:hover::before{width:44px;height:44px}
 .cover{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--panel2)}
-.cover.gravity-cover{aspect-ratio:960/604;background:#06131d}
-.cover.gravity-cover img{object-fit:contain}
+.cover.gravity-cover{aspect-ratio:640/403;background:#06131d}
+.cover.gravity-cover img{object-fit:cover}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.92)}
 .card:hover .cover img{transform:scale(1.07)}
 .cover-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;gap:4px;
@@ -627,7 +627,7 @@ function render(){
       var special=norm(p['проект'])==='gravity survivor: vertical breach'?' gravity-cover':'';
       var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">':'';
       var res=cardResult(p['проект']),kind=p['тип / жанр']||p['жанр']||'',st=(p['статус']||'').trim(); if(!st||/^(?:—|–|−|-)+$/.test(st)) st='';
-      var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(norm(p['проект'])==='chesskeep'?'<span class="clink private-link">'+(LANG==='en'?'Private project · details later':'Закрытый проект · подробности позже')+'</span>':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
+      var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(norm(p['проект'])==='chesskeep'?'':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
       // Keep the state chip visible above the artwork; do not couple it to image loading.
       var status=st?'<span class="st" style="color:'+statusColor(st)+';border-color:'+statusColor(st)+'80">'+esc(st)+'</span>':'';
       return '<article class="card"><div class="cover'+special+'"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span>'+status+'</div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
