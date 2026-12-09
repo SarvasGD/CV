@@ -1,93 +1,78 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111722"/><stop offset=".54" stop-color="#1b2533"/><stop offset="1" stop-color="#0b111a"/></linearGradient>
- <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#263546"/><stop offset="1" stop-color="#111d2a"/></linearGradient>
- <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#79d3e2"/><stop offset="1" stop-color="#2a789c"/></linearGradient>
- <linearGradient id="ember" x2="0" y2="1"><stop stop-color="#ffd18c"/><stop offset="1" stop-color="#aa5b42"/></linearGradient>
- <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe2a6"/><stop offset="1" stop-color="#bd8745"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111923"/><stop offset="1" stop-color="#080e16"/></linearGradient>
+ <linearGradient id="header" x2="0" y2="1"><stop stop-color="#273443"/><stop offset="1" stop-color="#192431"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f4d28e"/><stop offset="1" stop-color="#ad793e"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#7ac7d8"/><stop offset="1" stop-color="#347c9a"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#d99476"/><stop offset="1" stop-color="#864d4f"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter>
 </defs>
 <rect width="960" height="540" fill="url(#bg)"/>
-<circle cx="205" cy="205" r="175" fill="#398db4" opacity=".12" filter="url(#glow)"/>
-<circle cx="754" cy="210" r="175" fill="#c06a4e" opacity=".12" filter="url(#glow)"/>
-<path d="M0 98H960" stroke="#607286" stroke-opacity=".32"/>
-<text x="46" y="52" fill="#f0d69e" font-family="Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="3">HDMS</text>
-<text x="48" y="75" fill="#a0b0c1" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.8">HEARTHSTONE DECK MATCHUP SIMULATOR</text>
-<!-- deck A -->
-<g transform="translate(45 125)">
- <rect width="282" height="220" rx="14" fill="url(#panel)" stroke="#507d94" stroke-width="1.5"/>
- <text x="20" y="28" fill="#8bd6e5" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">DECK A</text>
- <text x="260" y="28" text-anchor="end" fill="#8aa7b8" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">INPUT DECK CODE</text>
- <g transform="translate(23 48)">
-  <rect x="0" y="0" width="68" height="116" rx="8" fill="#0a1622" stroke="#86c5d5" stroke-width="2"/>
-  <rect x="7" y="7" width="54" height="80" rx="5" fill="#244b65" stroke="#4e9bb8"/>
-  <path d="M34 14l16 24-16 39-16-39z" fill="#82d0db" opacity=".76"/>
-  <circle cx="34" cy="39" r="14" fill="#e2d59f" opacity=".8"/>
-  <path d="M14 82h40" stroke="#a3d4d8" stroke-width="4" stroke-linecap="round"/>
-  <rect x="81" y="0" width="68" height="116" rx="8" fill="#0a1622" stroke="#86c5d5" stroke-width="2"/>
-  <rect x="88" y="7" width="54" height="80" rx="5" fill="#31556c" stroke="#4e9bb8"/>
-  <path d="M115 17l19 33-19 29-19-29z" fill="#9ac8a7" opacity=".7"/>
-  <circle cx="115" cy="39" r="13" fill="#d5d49b"/>
-  <rect x="162" y="4" width="52" height="104" rx="7" fill="#112031" stroke="#49687f"/>
-  <path d="M175 25h26M175 35h26M175 45h18M175 60h26M175 70h22M175 80h14" stroke="#7696a9" stroke-width="4" stroke-linecap="round"/>
+<rect x="40" y="28" width="880" height="484" rx="14" fill="#0d151f" stroke="#495a6c" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M40 42q0-14 14-14h852q14 0 14 14v46H40z" fill="url(#header)"/>
+<circle cx="66" cy="57" r="5" fill="#d9786e"/><circle cx="85" cy="57" r="5" fill="#d9b36f"/><circle cx="104" cy="57" r="5" fill="#78b99a"/>
+<text x="133" y="64" fill="#f0d7a4" font-family="Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2">HDMS</text>
+<text x="895" y="62" text-anchor="end" fill="#a5b2bf" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">DECK MATCHUP SIMULATOR</text>
+<!-- left configuration rail -->
+<rect x="60" y="108" width="238" height="375" rx="9" fill="#17232f" stroke="#394a5b"/>
+<text x="80" y="137" fill="#e5ca91" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">SIMULATION SETUP</text>
+<text x="80" y="170" fill="#9fb0bd" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">DECK A</text>
+<rect x="80" y="181" width="198" height="38" rx="5" fill="#0d1722" stroke="#4b7286"/>
+<text x="94" y="205" fill="#c6d6df" font-family="Arial,sans-serif" font-size="10">Paste deck code…</text>
+<text x="80" y="242" fill="#9fb0bd" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">DECK B</text>
+<rect x="80" y="253" width="198" height="38" rx="5" fill="#0d1722" stroke="#826051"/>
+<text x="94" y="277" fill="#c6d6df" font-family="Arial,sans-serif" font-size="10">Paste deck code…</text>
+<text x="80" y="314" fill="#9fb0bd" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">GAMES</text>
+<rect x="80" y="324" width="82" height="29" rx="4" fill="#0d1722" stroke="#435467"/>
+<path d="M96 338h34" stroke="#8498a8" stroke-width="4" stroke-linecap="round"/>
+<text x="176" y="314" fill="#9fb0bd" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">MAX TURNS</text>
+<rect x="176" y="324" width="102" height="29" rx="4" fill="#0d1722" stroke="#435467"/>
+<path d="M191 338h48" stroke="#8498a8" stroke-width="4" stroke-linecap="round"/>
+<rect x="80" y="370" width="198" height="38" rx="6" fill="url(#gold)"/>
+<text x="179" y="394" text-anchor="middle" fill="#241b13" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1.4">RUN A / B TEST</text>
+<text x="80" y="441" fill="#9aaab6" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">SERVER · WORKER · PARALLEL</text>
+<path d="M80 453H278" stroke="#3b4d5e"/>
+<text x="80" y="472" fill="#708798" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">MODEL-BASED SIMULATION</text>
+<!-- Results workspace -->
+<g transform="translate(320 108)">
+ <rect width="580" height="180" rx="9" fill="#15222e" stroke="#394a5b"/>
+ <text x="20" y="28" fill="#e5ca91" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">A VS B · RESULT SUMMARY</text>
+ <g transform="translate(20 49)">
+  <rect width="164" height="104" rx="6" fill="#0d1722" stroke="#416c7e"/>
+  <text x="15" y="23" fill="#8bcbd9" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.4">DECK A</text>
+  <text x="15" y="51" fill="#c7d9de" font-family="Arial,sans-serif" font-size="17" font-weight="700">WIN RATE</text>
+  <path d="M15 69H149" stroke="#304758" stroke-width="7" stroke-linecap="round"/>
+  <path d="M15 69H88" stroke="url(#blue)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="182" width="164" height="104" rx="6" fill="#0d1722" stroke="#76594c"/>
+  <text x="197" y="23" fill="#dda084" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.4">DECK B</text>
+  <text x="197" y="51" fill="#c7d9de" font-family="Arial,sans-serif" font-size="17" font-weight="700">WIN RATE</text>
+  <path d="M197 69H331" stroke="#304758" stroke-width="7" stroke-linecap="round"/>
+  <path d="M197 69H268" stroke="url(#red)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="364" width="176" height="104" rx="6" fill="#0d1722" stroke="#536170"/>
+  <text x="380" y="23" fill="#aebac4" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.4">GAME METRICS</text>
+  <text x="380" y="53" fill="#d2dbe0" font-family="Arial,sans-serif" font-size="11">Draw rate</text>
+  <path d="M380 64H520" stroke="#425466" stroke-width="4" stroke-linecap="round"/>
+  <text x="380" y="88" fill="#d2dbe0" font-family="Arial,sans-serif" font-size="11">Average turns</text>
  </g>
- <text x="22" y="191" fill="#b8c8d2" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">CLASS · CARDS · MULLIGAN</text>
 </g>
-<!-- Deck B -->
-<g transform="translate(633 125)">
- <rect width="282" height="220" rx="14" fill="url(#panel)" stroke="#93634f" stroke-width="1.5"/>
- <text x="20" y="28" fill="#f1b18b" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">DECK B</text>
- <text x="260" y="28" text-anchor="end" fill="#b99b91" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">OPPONENT DECK</text>
- <g transform="translate(23 48)">
-  <rect x="0" y="0" width="68" height="116" rx="8" fill="#0a1622" stroke="#d89a78" stroke-width="2"/>
-  <rect x="7" y="7" width="54" height="80" rx="5" fill="#653f43" stroke="#b87665"/>
-  <path d="M34 14l16 24-16 39-16-39z" fill="#e3a06f" opacity=".78"/>
-  <circle cx="34" cy="39" r="14" fill="#f2d69a" opacity=".8"/>
-  <path d="M14 82h40" stroke="#e8bb98" stroke-width="4" stroke-linecap="round"/>
-  <rect x="81" y="0" width="68" height="116" rx="8" fill="#0a1622" stroke="#d89a78" stroke-width="2"/>
-  <rect x="88" y="7" width="54" height="80" rx="5" fill="#5a4241" stroke="#b87665"/>
-  <path d="M115 17l19 33-19 29-19-29z" fill="#e5b07a" opacity=".76"/>
-  <circle cx="115" cy="39" r="13" fill="#ead49c"/>
-  <rect x="162" y="4" width="52" height="104" rx="7" fill="#1e1b21" stroke="#795b56"/>
-  <path d="M175 25h26M175 35h26M175 45h18M175 60h26M175 70h22M175 80h14" stroke="#b17f72" stroke-width="4" stroke-linecap="round"/>
- </g>
- <text x="22" y="191" fill="#c8b7b2" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">CLASS · CARDS · MULLIGAN</text>
-</g>
-<!-- simulation engine -->
-<g transform="translate(480 235)">
- <circle r="82" fill="#08111c" stroke="#607f91" stroke-width="2"/>
- <circle r="69" fill="none" stroke="#263b4e" stroke-width="10"/>
- <path d="M-50-47A69 69 0 0 1 50-47" fill="none" stroke="url(#blue)" stroke-width="8" stroke-linecap="round"/>
- <path d="M50 47A69 69 0 0 1-50 47" fill="none" stroke="url(#ember)" stroke-width="8" stroke-linecap="round"/>
- <path d="M-23-21L23 21M23-21L-23 21" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
- <text x="0" y="7" text-anchor="middle" fill="#f4e3bf" font-family="Arial,sans-serif" font-size="23" font-weight="800">A/B</text>
- <text x="0" y="105" text-anchor="middle" fill="#c4d2d7" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">SIMULATE</text>
-</g>
-<!-- comparison / outcome area -->
-<g transform="translate(45 377)">
- <rect width="870" height="126" rx="14" fill="#111d2a" stroke="#4b6278"/>
- <text x="22" y="25" fill="#eed29a" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">MATCHUP ANALYSIS</text>
- <text x="848" y="25" text-anchor="end" fill="#97adbb" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">PAIRWISE COMPARISON · 2–8 DECKS</text>
- <g transform="translate(26 39)">
-  <text x="0" y="14" fill="#a9bfcb" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">WINRATE</text>
-  <rect x="0" y="24" width="270" height="10" rx="5" fill="#26394a"/>
-  <rect x="0" y="24" width="168" height="10" rx="5" fill="url(#blue)"/>
-  <text x="0" y="57" fill="#91a8ba" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">AVERAGE TURNS</text>
-  <rect x="0" y="67" width="270" height="10" rx="5" fill="#26394a"/>
-  <rect x="0" y="67" width="112" height="10" rx="5" fill="url(#ember)"/>
- </g>
- <g transform="translate(355 39)">
-  <text x="0" y="14" fill="#a9bfcb" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">MATCHUP MATRIX</text>
-  <g stroke="#101922" stroke-width="2">
-   <rect x="0" y="23" width="47" height="15" rx="3" fill="#527e8c"/><rect x="50" y="23" width="47" height="15" rx="3" fill="#815b53"/><rect x="100" y="23" width="47" height="15" rx="3" fill="#597d69"/><rect x="150" y="23" width="47" height="15" rx="3" fill="#816d4a"/>
-   <rect x="0" y="41" width="47" height="15" rx="3" fill="#815b53"/><rect x="50" y="41" width="47" height="15" rx="3" fill="#527e8c"/><rect x="100" y="41" width="47" height="15" rx="3" fill="#816d4a"/><rect x="150" y="41" width="47" height="15" rx="3" fill="#597d69"/>
-   <rect x="0" y="59" width="47" height="15" rx="3" fill="#597d69"/><rect x="50" y="59" width="47" height="15" rx="3" fill="#816d4a"/><rect x="100" y="59" width="47" height="15" rx="3" fill="#527e8c"/><rect x="150" y="59" width="47" height="15" rx="3" fill="#815b53"/>
+<g transform="translate(320 306)">
+ <rect width="580" height="177" rx="9" fill="#15222e" stroke="#394a5b"/>
+ <text x="20" y="28" fill="#e5ca91" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">MATCHUP MATRIX</text>
+ <text x="558" y="28" text-anchor="end" fill="#91a5b4" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2">PAIRWISE DECK COMPARISON</text>
+ <g transform="translate(42 48)">
+  <g fill="#9eb0bd" font-family="Arial,sans-serif" font-size="9" text-anchor="middle"><text x="36" y="-6">A</text><text x="100" y="-6">B</text><text x="164" y="-6">C</text><text x="228" y="-6">D</text></g>
+  <g fill="#aab9c5" font-family="Arial,sans-serif" font-size="9"><text x="-18" y="22">A</text><text x="-18" y="55">B</text><text x="-18" y="88">C</text><text x="-18" y="121">D</text></g>
+  <g stroke="#101822" stroke-width="2">
+   <rect x="0" y="0" width="56" height="27" rx="4" fill="#324c5e"/><rect x="64" y="0" width="56" height="27" rx="4" fill="#78514b"/><rect x="128" y="0" width="56" height="27" rx="4" fill="#466a5d"/><rect x="192" y="0" width="56" height="27" rx="4" fill="#77623f"/>
+   <rect x="0" y="33" width="56" height="27" rx="4" fill="#78514b"/><rect x="64" y="33" width="56" height="27" rx="4" fill="#324c5e"/><rect x="128" y="33" width="56" height="27" rx="4" fill="#77623f"/><rect x="192" y="33" width="56" height="27" rx="4" fill="#466a5d"/>
+   <rect x="0" y="66" width="56" height="27" rx="4" fill="#466a5d"/><rect x="64" y="66" width="56" height="27" rx="4" fill="#77623f"/><rect x="128" y="66" width="56" height="27" rx="4" fill="#324c5e"/><rect x="192" y="66" width="56" height="27" rx="4" fill="#78514b"/>
+   <rect x="0" y="99" width="56" height="27" rx="4" fill="#77623f"/><rect x="64" y="99" width="56" height="27" rx="4" fill="#466a5d"/><rect x="128" y="99" width="56" height="27" rx="4" fill="#78514b"/><rect x="192" y="99" width="56" height="27" rx="4" fill="#324c5e"/>
   </g>
-  <g fill="#b5c5ce" font-family="Arial,sans-serif" font-size="8"><text x="222" y="31">A vs B</text><text x="222" y="49">B vs C</text><text x="222" y="67">C vs A</text></g>
  </g>
- <path d="M642 39v68" stroke="#3b5365"/>
- <text x="669" y="61" fill="#e8d4a7" font-family="Arial,sans-serif" font-size="14" font-weight="700">SUMMARY</text>
- <text x="669" y="81" fill="#9eb1c0" font-family="Arial,sans-serif" font-size="10">Simulation log</text>
- <text x="669" y="97" fill="#9eb1c0" font-family="Arial,sans-serif" font-size="10">Results history</text>
+ <path d="M340 48V154" stroke="#3d5264"/>
+ <text x="368" y="70" fill="#d7c28f" font-family="Arial,sans-serif" font-size="11" font-weight="700">2–8 DECKS</text>
+ <text x="368" y="94" fill="#9fb0bc" font-family="Arial,sans-serif" font-size="10">Pairwise win rate</text>
+ <text x="368" y="113" fill="#9fb0bc" font-family="Arial,sans-serif" font-size="10">Average win rate</text>
+ <text x="368" y="140" fill="#6f8596" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">HISTORY · EXPORT</text>
 </g>
 </svg>
