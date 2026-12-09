@@ -20,26 +20,25 @@
 | -------------------- | ----- | ---- | --- |
 | Опыт в геймдеве      | 4+    | года | 5   |
 | Выпущенных проектов | 4     |      | 6   |
-| Проектов в портфолио | 24 |  | 25 |
-| Собственных проектов | 9 |  | 10 |
+| Проектов в портфолио | 23 |  | 25 |
+| Собственных проектов | 8 |  | 10 |
 
 # Порядок витрины
 Коммерческие: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Собственные: 18, 16, 17, 21, 22, 19, 24, 20, 23
+Собственные: 24, 19, 16, 17, 18, 21, 22, 20
 
 # Проекты
 
 | № | Проект | Тип / жанр | Платформа | Монетизация | Статус | Компания | Период | Срок | Занятость | Должность | Ссылка на компанию | Ссылка на проект | Коллекция |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/IDE/%D0%91%D0%B8%D0%BB%D0%B4%20DS | Собственные |
-| 23 | Pixel Wars | Схема игрового UX | UX/UI | — | UX-концепт | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Гейм-дизайнер | — | https://github.com/SarvasGD/Pixel-Wars | Собственные |
+| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | — | Собственные |
 | 22 | Communication Module | AAC-коммуникатор | Web | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Communication_module | Собственные |
 | 21 | Jumble | Анаграммная головоломка | Web (HTML5) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Собственные |
-| 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | 2D-прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
-| 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | Технический прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
-| 18 | HDMS | Deck Matchup Sim | Web | — | MVP | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Собственные |
+| 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
+| 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | Функциональный прототип | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
+| 18 | HDMS | Deck Matchup Sim | Web | — | Функциональный прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | Игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
-| 16 | Roach Rush | Аркада | Web | — | Полноценный игровой прототип | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
+| 16 | Roach Rush | Аркада | Web | — | Альфа-версия | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
 | 15 | Throne of Midgard | Баттлер | Кроссплатформа | F2P | Софт-ланч, в разработке | RixGames | апр 2025 – дек 2025 | 9 мес. | Полная | Миддл, Гейм-дизайнер | – | https://ok.ru/game/dragonthrone | Коммерческие |
 | 5 | Stellar Wind Idle | Баттлер | Мобильная | F2P | Вышла | Entropy Games | июн 2021 – фев 2022 | 9 мес. | Полная | Джуниор, Гейм-дизайнер, Продюсер | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Коммерческие |
 | 6 | Encased | cRPG | PC | Premium | Вышла | Dark Crystal Games | апр 2022 – май 2022 | 2 мес. | Полная | Джуниор, Гейм-дизайнер | https://darkcrystalgames.com | https://encasedgame.com | Коммерческие |
@@ -58,6 +57,8 @@
 
 
 
+
+
 # Проекты-Результаты
 
 | Проект                    | Продакт-менеджмент                                                                                                                                                                                                                                                                                                                                     | Игровые системы                                                                                                                                                                                                                        | Мета-игра                                                                                                                                                              | Баланс                                                                                                                                                                                                                           | UX/UI-Дизайн                                                                                                                                                                                                                                                                                                                                                    | Результат                                                                                                                                                                                                                                            |
@@ -65,7 +66,6 @@
 | AI Expert Builder | – | – | – | – | – | Конструктор ИИ-экспертов: генерация роли и плана тем, сбор веб-источников и файлов, RAG-поиск в Qdrant, чат с экспертом и экспорт ядра знаний в DOCX. Для запуска нужно настроить API-ключи. |
 | Jumble | – | – | – | – | – | HTML5-прототип словесной головоломки: 10 уровней, анаграммы, сбор выделенных букв в финальную фразу, подсказки и сохранение прогресса. |
 | Communication Module | – | – | – | – | – | Функциональное ядро AAC-коммуникатора: 17 основных плиток, вложенные категории, 28 пиктограмм и локальная озвучка. |
-| Pixel Wars | – | – | – | – | – | UX-схема стратегии: режимы, кампания, боевой цикл, игровые экраны и прогрессия. Игровой сборки в репозитории нет. |
 | ChessKeep | – | – | – | – | – | Закрытый проект. Детали не публикуются. |
 | Roach Rush | – | – | – | – | – | Игровой прототип аркады-survival: режимы, мутации, угрозы, хищники, босс и система гнезда. QA основного прототипа пройден; браузерная приёмка текущей сборки ожидается. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | Side-scroll Survivor с платформингом и автострельбой: прыжки, джетпак и волны врагов. |
@@ -91,6 +91,8 @@
 
 
 
+
+
 # Изображения
 
 | Проект                    | Изображение                                                                                                                                                                                                  | Источник                          |
@@ -98,7 +100,6 @@
 | AI Expert Builder | covers/ai-expert-builder.svg | custom RAG workflow illustration |
 | Jumble | covers/jumble.svg | иллюстрация механики анаграмм |
 | Communication Module | covers/communication-module.svg | иллюстрация интерфейса коммуникационной панели |
-| Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | UX-схема из репозитория |
 | Roach Rush | covers/roach-rush.webp | selected cover |
 | Gravity Survivor: Vertical Breach | covers/gravity-survivor.webp | скриншот игрового процесса |
 | HDMS | covers/hdms.svg | custom A/B simulator illustration |
@@ -119,6 +120,8 @@
 | Plutocracy                | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/754500/capsule_616x353.jpg?t=1757592206                                                                                                   | Steam                             |
 | Color Arena.io            | https://play-lh.googleusercontent.com/g82aQod_7TR6mcC_vVknKb-G5_YThCymsIVP6yzibhM7HgvA1ZnrGBNpJOuw-8d0p0IjFc6hkorsuTfstrg5zQ=w240-h480-rw                                                                    | Google Play, прямая – открывается |
 | ZooSWAT                   | covers/ZooSWAT.jpg                                                                                                                                                                                           | covers/ZooSWAT.jpg                |
+
+
 
 
 
@@ -151,7 +154,7 @@
 
 | company            | period              | срок          | grade   | role                     | project                            | result                                                                                                                                                 |
 | ------------------ | ------------------- | ------------- | ------- | ------------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 8 продуктов / 1 UX-концепт | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
+| Собственные проекты | 2026 — настоящее время |  |  | Разработчик игр и цифровых продуктов | 8 продуктов | Самостоятельная разработка игр и цифровых продуктов — от идеи до MVP: концепция, проектирование систем, UX/UI, реализация и итерации. Использую AI-assisted development как инструмент ускорения разработки. |
 | RixGames           | апр 2025 – дек 2025 | 9 мес.        | миддл   | Гейм-дизайнер            | Throne of Midgard                      | Софт-ланч; игровые системы и мета-игра спроектированы с нуля.                                                                                          |
 | Фриланс            | мар 2023 – окт 2025 | 2 года 8 мес. | миддл   | Геймдизайнер-консультант | 5 проектов                         | Боевые системы и баланс для 3 проектов; экономика и монетизация для 2 f2p; пакет документации для привлечения финансирования; прототип для инвестиций. |
 | L2L Games          | сен 2022 – дек 2022 | 4 мес.        | миддл   | Гейм-дизайнер            | Girand: in lost city               | Мета-игра и боевая система, начальный баланс, мокапы, монетизация и токеномика.                                                                        |
@@ -180,20 +183,19 @@
 
 | статус | цвет | описание |
 | --- | --- | --- |
-| Вышла | #45d08a | зелёный |
-| Софт-ланч, в разработке | #8ee0a0 | светло-зелёный |
-| В разработке, Демо | #8ee0a0 | светло-зелёный |
-| В разработке | #8ee0a0 | светло-зелёный |
-| MVP | #45d08a | готовый минимальный продукт |
-| Игровой прототип | #b8e6c4 | играбельный основной цикл |
-| Полноценный игровой прототип | #8ee0a0 | несколько связанных систем и завершённый цикл |
-| 2D-прототип | #b8e6c4 | работающая 2D-сборка и игровое ядро |
-| Технический прототип | #8bb9d6 | работающий технический контур и тесты |
-| Функциональный прототип | #8ee0a0 | работает основная пользовательская функция |
-| UX-концепт | #b3a3d5 | схема UX без игровой сборки |
-| Прототип | #b8e6c4 | ранняя играбельная сборка |
-| Прототип, закрыто | #ff8a4a | оранжевый |
-| Закрыто | #8a8090 | серый |
+| Технический прототип | #8bb9d6 | проверена техническая реализуемость |
+| Функциональный прототип | #8ee0a0 | основной пользовательский сценарий работает |
+| Игровой прототип | #b8e6c4 | играбельное ядро и основной игровой цикл |
+| Альфа-версия | #8ee0a0 | основные игровые системы собраны; идёт тестирование и настройка |
+| Бета-версия | #45d08a | функциональность и контент готовы; остаются баланс, полировка и исправления |
+| MVP | #45d08a | минимальный продукт для проверки продуктовой ценности; отдельная продуктовая веха |
+| Прототип | #b8e6c4 | ранняя играбельная сборка, исторический статус |
+| Вышла | #45d08a | релиз |
+| Софт-ланч, в разработке | #8ee0a0 | коммерческий проект на софт-ланче |
+| В разработке, Демо | #8ee0a0 | коммерческий проект с доступным демо |
+| В разработке | #8ee0a0 | только для текущих коммерческих проектов |
+| Прототип, закрыто | #ff8a4a | прототип закрытого проекта |
+| Закрыто | #8a8090 | проект закрыт |
 
 # Футер
 
@@ -224,26 +226,25 @@
 | ------------------ | ----- | ----- | --- |
 | Years in gamedev   | 4+    | years | 5   |
 | Shipped projects   | 4     |       | 6   |
-| Portfolio projects | 24 |  | 25 |
-| Independent projects | 9 |  | 10 |
+| Portfolio projects | 23 |  | 25 |
+| Independent projects | 8 |  | 10 |
 
 # Project Showcase Order EN
 Commercial: 15, 14, 13, 11, 5, 6, 7, 8, 9, 10, 12, 3, 4, 2, 1
-Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
+Personal: 24, 19, 16, 17, 18, 21, 22, 20
 
 # Projects EN
 
 | № | Project | Type / Genre | Platform | Monetization | Status | Company | Period | Duration | Engagement | Position | Company Link | Project Link | Collection |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/IDE/%D0%91%D0%B8%D0%BB%D0%B4%20DS | Personal |
-| 23 | Pixel Wars | Game UX Flow | UX/UI | – | UX Concept | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game Designer | – | https://github.com/SarvasGD/Pixel-Wars | Personal |
+| 24 | AI Expert Builder | RAG Knowledge Builder | Streamlit | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | – | Personal |
 | 22 | Communication Module | AAC Communication Board | Web | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Communication_module | Personal |
 | 21 | Jumble | Anagram Puzzle | Web (HTML5) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/GD-Tests/Jumble | Personal |
-| 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | 2D Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
-| 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | Technical Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
-| 18 | HDMS | Deck Matchup Sim | Web | – | MVP | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Personal |
+| 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
+| 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | Functional Prototype | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
+| 18 | HDMS | Deck Matchup Sim | Web | – | Functional Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | – | Playable Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Personal |
-| 16 | Roach Rush | Arcade | Web | – | Full Gameplay Prototype | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
+| 16 | Roach Rush | Arcade | Web | – | Alpha | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
 | 15 | Throne of Midgard | Battler | Cross-platform | F2P | Soft-launch, in development | RixGames | Apr 2025 – Dec 2025 | 9 mo. | Full-time | Middle, Game Designer | – | https://ok.ru/game/dragonthrone | Commercial |
 | 5 | Stellar Wind Idle | Battler | Mobile | F2P | Released | Entropy Games | Jun 2021 – Feb 2022 | 9 mo. | Full-time | Junior, Game Designer, Producer | https://entropy.games | https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle | Commercial |
 | 6 | Encased | cRPG | PC | Premium | Released | Dark Crystal Games | Apr 2022 – May 2022 | 2 mo. | Full-time | Junior, Game Designer | https://darkcrystalgames.com | https://encasedgame.com | Commercial |
@@ -262,6 +263,8 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 
 
+
+
 # Projects-Results EN
 
 | Project                   | Product Management                                                                                                                                                                                                                                                                                                                                  | Game Systems                                                                                                                                                                                                                    | Meta-Game                                                                                                                                                   | Balance                                                                                                                                                                                                                 | UX/UI Design                                                                                                                                                                                                                                                                                                                                      | Result                                                                                                                                                                                                                    |
@@ -269,7 +272,6 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 | AI Expert Builder | – | – | – | – | – | AI expert builder: generates expert roles and topic plans, collects web sources and files, indexes them in Qdrant for RAG chat, and exports a knowledge core to DOCX. External API keys must be configured to run it. |
 | Jumble | – | – | – | – | – | HTML5 word-puzzle prototype with 10 levels, anagrams, selected-letter collection, hints and saved progress. |
 | Communication Module | – | – | – | – | – | Functional AAC communication-board core with 17 main tiles, nested categories, 28 pictograms and local speech audio. |
-| Pixel Wars | – | – | – | – | – | Strategy UX map covering modes, campaign, combat loop, screens and progression. No playable build is present in the repository. |
 | ChessKeep | – | – | – | – | – | Private project. Details are withheld. |
 | Roach Rush | – | – | – | – | – | Arcade-survival game prototype with modes, mutations, threats, predators, boss and nest systems. Core prototype QA passed; browser acceptance of the current build is pending. |
 | Gravity Survivor: Vertical Breach | – | – | – | – | – | A side-scrolling survivor auto-shooter with platforming, jetpack movement and enemy waves. |
@@ -295,6 +297,8 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 
 
+
+
 # Images EN
 
 | Project                   | Image                                                                                                                                                                                                        | Source                      |
@@ -302,7 +306,6 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 | AI Expert Builder | covers/ai-expert-builder.svg | custom RAG workflow illustration |
 | Jumble | covers/jumble.svg | anagram puzzle illustration |
 | Communication Module | covers/communication-module.svg | communication board illustration |
-| Pixel Wars | https://raw.githubusercontent.com/SarvasGD/Pixel-Wars/main/image.png | repository UX map |
 | Roach Rush | covers/roach-rush.webp | selected cover |
 | Gravity Survivor: Vertical Breach | covers/gravity-survivor.webp | gameplay screenshot |
 | HDMS | covers/hdms.svg | custom A/B simulator illustration |
@@ -323,6 +326,8 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 | Plutocracy                | https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/754500/capsule_616x353.jpg?t=1757592206                                                                                                   | Steam                       |
 | Color Arena.io            | https://play-lh.googleusercontent.com/g82aQod_7TR6mcC_vVknKb-G5_YThCymsIVP6yzibhM7HgvA1ZnrGBNpJOuw-8d0p0IjFc6hkorsuTfstrg5zQ=w240-h480-rw                                                                    | Google Play, direct – opens |
 | ZooSWAT                   | covers/ZooSWAT.jpg                                                                                                                                                                                           | covers/ZooSWAT.jpg          |
+
+
 
 
 
@@ -355,7 +360,7 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 | company            | period              | duration    | grade  | role                   | project                       | result                                                                                                                                         |
 | ------------------ | ------------------- | ----------- | ------ | ---------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 8 products / 1 UX concept | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
+| Independent projects | 2026 – Present |  |  | Game & Digital Product Developer | 8 products | Independent development of games and digital products — from idea to MVP: concept, system design, UX/UI, implementation and iteration. Use AI-assisted development to accelerate delivery. |
 | RixGames           | Apr 2025 – Dec 2025 | 9 mo.       | middle | Game Designer          | Throne of Midgard             | Soft-launch; game systems and meta-game designed from scratch.                                                                                 |
 | Freelance          | Mar 2023 – Oct 2025 | 2 yrs 8 mo. | middle | Game Design Consultant | 5 projects                    | Combat systems and balance for 3 projects; economy and monetization for 2 f2p; documentation package for fundraising; prototype for investors. |
 | L2L Games          | Sep 2022 – Dec 2022 | 4 mo.       | middle | Game Designer          | Girand: in lost city          | Meta-game and combat system, initial balance, mockups, monetization and tokenomics.                                                            |
@@ -384,20 +389,19 @@ Personal: 18, 16, 17, 21, 22, 19, 24, 20, 23
 
 | status | color | description |
 | --- | --- | --- |
-| Released | #45d08a | green |
-| Soft-launch, in development | #8ee0a0 | light green |
-| In development, Demo | #8ee0a0 | light green |
-| In development | #8ee0a0 | light green |
-| MVP | #45d08a | minimum functional product |
-| Playable Prototype | #b8e6c4 | playable core loop |
-| Full Gameplay Prototype | #8ee0a0 | connected gameplay systems and complete loop |
-| 2D Prototype | #b8e6c4 | working 2D build and game core |
-| Technical Prototype | #8bb9d6 | working technical flow and tests |
-| Functional Prototype | #8ee0a0 | working core user function |
-| UX Concept | #b3a3d5 | UX design without a playable build |
-| Prototype | #b8e6c4 | early playable build |
-| Prototype, closed | #ff8a4a | orange |
-| Closed | #8a8090 | grey |
+| Technical Prototype | #8bb9d6 | technical feasibility demonstrated |
+| Functional Prototype | #8ee0a0 | core user workflow works |
+| Playable Prototype | #b8e6c4 | playable core and main gameplay loop |
+| Alpha | #8ee0a0 | core game systems are assembled; testing and tuning continue |
+| Beta | #45d08a | features and content are complete; focus is on balance, polish and fixes |
+| MVP | #45d08a | minimum product to validate product value; a separate product milestone |
+| Prototype | #b8e6c4 | early playable build, legacy status |
+| Released | #45d08a | release |
+| Soft-launch, in development | #8ee0a0 | commercial project in soft launch |
+| In development, Demo | #8ee0a0 | commercial project with a playable demo |
+| In development | #8ee0a0 | only for current commercial projects |
+| Prototype, closed | #ff8a4a | prototype of a closed project |
+| Closed | #8a8090 | project closed |
 
 # Footer EN
 
