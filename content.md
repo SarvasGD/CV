@@ -32,7 +32,7 @@
 | № | Проект | Тип / жанр | Платформа | Монетизация | Статус | Компания | Период | Срок | Занятость | Должность | Ссылка на компанию | Ссылка на проект | Коллекция |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20 | ChessKeep | Стратегия | Кроссплатформенная (Godot) | — | В разработке | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | — | Собственные |
-| 19 | Google Search AI Chat Organizer | Утилита | Chromium | — | В разработке | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
+| 19 | Google Search AI Chat Organizer | Браузерное расширение | Chromium | — | В разработке | SarvasDesign | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Собственные |
 | 18 | HDMS | Deck Matchup Sim | Web | — | В разработке | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Собственные |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | — | В разработке | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Собственные |
 | 16 | Roach Rush | Аркада | Web | — | В разработке | SarvasGameLab | 2026 — н.в. | — | Самостоятельная | Инди, Разработчик игр и цифровых продуктов | — | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Собственные |
@@ -82,7 +82,7 @@
 | Проект                    | Изображение                                                                                                                                                                                                  | Источник                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
 | Roach Rush | covers/roach-rush.webp | selected cover |
-| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | vector artwork |
+| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | скриншот игрового процесса |
 | HDMS | covers/hdms.svg | vector artwork |
 | Google Search AI Chat Organizer | covers/chat-organizer.svg | авторская обложка без личных данных |
 | ChessKeep | covers/chesskeep-private.svg | neutral cover |
@@ -207,7 +207,7 @@ Personal: 20, 19, 18, 17, 16
 | № | Project | Type / Genre | Platform | Monetization | Status | Company | Period | Duration | Engagement | Position | Company Link | Project Link | Collection |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20 | ChessKeep | Strategy | Cross-platform (Godot) | – | In development | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | – | Personal |
-| 19 | Google Search AI Chat Organizer | Utility | Chromium | – | In development | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
+| 19 | Google Search AI Chat Organizer | Browser extension | Chromium | – | In development | SarvasDesign | 2026 – Present | – | Solo | Indie, Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Google-Search-AI-Chat-Organizer | Personal |
 | 18 | HDMS | Deck Matchup Sim | Web | – | In development | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/HDMS/hdms-mvp | Personal |
 | 17 | Gravity Survivor: Vertical Breach | Side-scroll Survivor | Web | – | In development | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Gravity-Breach | Personal |
 | 16 | Roach Rush | Arcade | Web | – | In development | SarvasGameLab | 2026 – Present | – | Solo | Indie, Game & Digital Product Developer | – | https://github.com/SarvasGD/Projects/tree/main/Тараканьи%20бега | Personal |
@@ -257,7 +257,7 @@ Personal: 20, 19, 18, 17, 16
 | Project                   | Image                                                                                                                                                                                                        | Source                      |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
 | Roach Rush | covers/roach-rush.webp | selected cover |
-| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | vector artwork |
+| Gravity Survivor: Vertical Breach | covers/gravity-survivor.svg | gameplay screenshot |
 | HDMS | covers/hdms.svg | vector artwork |
 | Google Search AI Chat Organizer | covers/chat-organizer.svg | original privacy-safe illustration |
 | ChessKeep | covers/chesskeep-private.svg | neutral cover |
