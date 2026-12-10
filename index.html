@@ -168,9 +168,10 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .sl-btn:hover{opacity:1;color:var(--red3)}
 .sl-btn.prev{left:6px;right:auto}
 .sl-btn.next{right:6px;left:auto}
+@media (min-width:1360px){.sl-btn.prev{left:-56px}.sl-btn.next{right:-56px}}
 .sl-btn:focus-visible{outline:2px solid var(--red3);outline-offset:3px}
 .sl-btn svg{width:34px;height:34px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
-@media (min-width:1360px){.sl-btn.prev{left:-56px}.sl-btn.next{right:-56px}}
+
 /* TABLES */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
