@@ -80,7 +80,8 @@ section{content-visibility:auto}
 #langBtn:hover{color:var(--red3);border-color:rgba(255,59,92,.5)}
 /* HERO */
 .hero{padding:72px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:400px 1fr;gap:56px;align-items:stretch}
+/* Portrait column is sized to align the red frame with the full text block. */
+.hero .wrap{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:stretch}
 .frame{position:relative;padding:16px;height:100%}
 .frame i{position:absolute;width:26px;height:26px;border:2px solid var(--red)}
 .frame i.c1{top:0;left:0;border-right:0;border-bottom:0}
@@ -131,7 +132,7 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .collection-switch button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
 .collection-switch button:hover{color:var(--red3);border-color:rgba(255,59,92,.35)}
 .private-link{color:var(--red3);opacity:.9;cursor:default}
-/* CARDS / PAGES: .pages gets a dedicated desktop control gutter; its own width drives carousel measurements. */
+/* CARDS / PAGES: grid spans the full .wrap; arrow controls stay outside normal flow. */
 .pages-wrap{position:relative}
 .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .pages::-webkit-scrollbar{display:none}
@@ -149,7 +150,8 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
   background:linear-gradient(150deg,var(--panel2) 0%,var(--red2) 140%),repeating-linear-gradient(-45deg,transparent 0 14px,rgba(216,26,58,.07) 14px 15px)}
 .cover-ph b{font-family:var(--disp);font-weight:400;font-size:20px;letter-spacing:.04em;color:var(--text)}
 .cover-ph span{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red3)}
-/* Required project-state chip: keep above cover art; state values come from content.md. */
+/* Required project-state chip: keep at the cover's top-right with its natural content height.
+   Never stretch, force-height or shift the chip to accommodate carousel controls. */
 .st{position:absolute;top:12px;right:12px;max-width:calc(100% - 24px);padding:5px 10px;font-family:var(--disp);font-size:9px;line-height:1.25;letter-spacing:.12em;text-align:center;white-space:normal;text-transform:uppercase;background:rgba(12,10,14,.9);border:1px solid;z-index:4;display:block;visibility:visible;opacity:1}
 .genre{position:absolute;bottom:12px;left:12px;padding:5px 12px;font-family:var(--disp);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(12,10,14,.82);border:1px solid rgba(244,238,242,.4);color:var(--text);z-index:2}
 .cbody{padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
@@ -158,27 +160,17 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .cbody p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
 .clink{font-family:var(--disp);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:auto}
 .clink:hover{text-shadow:0 0 14px rgba(255,59,92,.6)}
-/* STABLE CAROUSEL: preserve the historical side-centred controls and responsive offsets documented in README.md. */
+/* OWNER-LOCKED CAROUSEL — restored from ca36d4c (2026-12-10).
+   Keep the historical side-centred placement; only the existing >=1360px offset applies.
+   Do not alter arrow position, card grid, card dimensions or status-chip geometry for cosmetic fixes.
+   Change this component only after a new, explicit owner request. */
 .sl-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:52px;height:52px;background:transparent;border:none;color:var(--text);cursor:pointer;display:grid;place-items:center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7));opacity:.85;transition:opacity .2s,color .2s}
 .sl-btn:hover{opacity:1;color:var(--red3)}
 .sl-btn.prev{left:6px;right:auto}
 .sl-btn.next{right:6px;left:auto}
 .sl-btn:focus-visible{outline:2px solid var(--red3);outline-offset:3px}
 .sl-btn svg{width:34px;height:34px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
-/* Desktop: keep the complete control hit-area outside card bounds. */
-@media (min-width:1101px){
-  .pages-wrap{padding-inline:56px}
-  .sl-btn.prev{left:0;right:auto}
-  .sl-btn.next{right:0;left:auto}
-}
-/* Narrow desktop/tablet: retain readable two-column cards and move controls below the grid. */
-@media (min-width:981px) and (max-width:1100px){
-  .page{grid-template-columns:repeat(2,1fr)}
-  .pages-wrap{margin-bottom:76px}
-  .sl-btn{top:auto;transform:none;bottom:-70px}
-  .sl-btn.prev{left:calc(50% - 56px)}
-  .sl-btn.next{right:calc(50% - 56px)}
-}
+@media (min-width:1360px){.sl-btn.prev{left:-56px}.sl-btn.next{right:-56px}}
 /* TABLES */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
@@ -337,8 +329,8 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:64px 0 40p
         </div>
         <div class="pages-wrap">
           <div class="pages" id="pages"></div>
-          <button class="sl-btn prev" id="slPrev" type="button" aria-controls="pages" aria-label="Предыдущая страница проектов"><svg viewBox="0 0 24 24"><polyline points="16 5 9 12 16 19"/><polyline points="11 8 7.5 12 11 16"/></svg></button>
-          <button class="sl-btn next" id="slNext" type="button" aria-controls="pages" aria-label="Следующая страница проектов"><svg viewBox="0 0 24 24"><polyline points="8 5 15 12 8 19"/><polyline points="13 8 16.5 12 13 16"/></svg></button>
+          <button class="sl-btn prev" id="slPrev" aria-label="Предыдущая страница проектов"><svg viewBox="0 0 24 24"><polyline points="16 5 9 12 16 19"/><polyline points="11 8 7.5 12 11 16"/></svg></button>
+          <button class="sl-btn next" id="slNext" aria-label="Следующая страница проектов"><svg viewBox="0 0 24 24"><polyline points="8 5 15 12 8 19"/><polyline points="13 8 16.5 12 13 16"/></svg></button>
         </div>
       </div>
     </div>
@@ -694,7 +686,8 @@ function render(){
   var srows='';
   if(prof.length) srows+='<tr class="grp"><td colspan="4">'+esc(T.prof)+'</td></tr>'+prof.map(skillRow).join('');
   if(tools.length) srows+='<tr class="grp"><td colspan="4">'+esc(T.tools)+'</td></tr>'+tools.map(skillRow).join('');
-  $('#skillsTable').innerHTML='<table><thead><tr><th style="text-align:left">'+esc(T.sk)+'</th><th>'+esc(T.lv)+'</th><th>'+esc(T.ex)+'</th><th style="text-align:left">'+esc(T.cs)+'</th></tr></thead><tbody>'+srows+'</tbody></table>';
+  /* Center all column headings; keep long skill names and case content left-aligned in tbody cells. */
+  $('#skillsTable').innerHTML='<table><thead><tr><th>'+esc(T.sk)+'</th><th>'+esc(T.lv)+'</th><th>'+esc(T.ex)+'</th><th>'+esc(T.cs)+'</th></tr></thead><tbody>'+srows+'</tbody></table>';
 
   /* опыт */
   $('#expList').innerHTML=exp.map(function(e){
