@@ -186,14 +186,18 @@ tbody tr:hover{background:rgba(216,26,58,.06)}
 #projTable th[data-key]::after{content:'↕';margin-left:8px;opacity:.35;font-family:var(--body)}
 #projTable th[data-key].asc::after{content:'↑';opacity:1;color:var(--red3)}
 #projTable th[data-key].desc::after{content:'↓';opacity:1;color:var(--red3)}
-td.proj{text-align:left}
+#projTable td{padding:10px 8px}
+#projTable td.proj{width:220px;text-align:left;vertical-align:top}
+#projTable td.td-period{width:190px;vertical-align:top}
 .pn{color:var(--text);font-weight:800;font-size:15px;display:block}
 .pn a{color:var(--text);transition:color .2s}
 .pn a:hover{color:var(--red3)}
 .comp{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red3);opacity:.8;margin-top:4px}
 a.comp:hover{opacity:1;text-decoration:underline}
-.meta{display:block;font-size:12px;color:var(--dim);font-weight:400;margin-top:3px}
-.badge{display:inline-block;padding:4px 10px;font-family:var(--disp);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid;background:rgba(12,10,14,.5);margin-top:0;text-wrap:balance}
+.meta{display:block;font-size:11.5px;color:var(--dim);font-weight:400;margin-top:3px}
+.meta+.meta{margin-top:1px}
+/* One shared, single-line status label for commercial and personal project rows. The cover chip .st is separate and unchanged. */
+.badge{display:inline-block;padding:4px 10px;font-family:var(--disp);font-size:9px;letter-spacing:.14em;text-transform:uppercase;border:1px solid;background:rgba(12,10,14,.5);margin-top:0;white-space:nowrap}
 .td-period .td-role{display:block;margin-bottom:6px}
 .td-period .g,.td-period .r{color:var(--text);font-weight:600}
 .td-period .p-line{display:block;white-space:nowrap}
@@ -812,6 +816,11 @@ function renderTable(key,dir){
     var companyUrl=usableUrl(p['ссылка на компанию'])?String(p['ссылка на компанию']).trim():null;
     var comp=companyUrl?'<a class="comp" href="'+esc(companyUrl)+'" target="_blank" rel="noopener">'+esc(p['компания']||'')+'</a>':'<span class="comp">'+esc(p['компания']||'')+'</span>';
     var term2=(p['срок']||'')+(p['занятость']? ' · '+p['занятость']:'');
+    function metaValue(v){ v=String(v||'').trim(); return /^(?:—|–|−|-)+$/.test(v)?'':v; }
+    var projectKind=metaValue(p['тип / жанр']||p['жанр']);
+    var projectDetails=[metaValue(p['платформа']),metaValue(p['монетизация'])].filter(function(v){return !!v;}).join(' · ');
+    var projectMeta=(projectKind?'<span class="meta meta-kind">'+esc(projectKind)+'</span>':'')+
+      (projectDetails?'<span class="meta meta-details">'+esc(projectDetails)+'</span>':'');
     var resCols=RES_COLS.map(function(c,i){
       var v=resVal(r,c);
       if(!v||v==='–') return '<td class="res-cell res-empty"><div class="rl-dash">–</div></td>';
@@ -827,7 +836,7 @@ function renderTable(key,dir){
       resCell='<td class="res-cell res-final">'+head+richLines(rlines,true,heads?heads[heads.length-1]:T.res)+'</td>';
     }
     return '<tr>'+
-      '<td class="proj"><span class="pn">'+plink+'</span>'+comp+'<span class="meta">'+esc(p['тип / жанр']||p['жанр']||'')+' · '+esc(p['платформа']||'')+' · '+esc(p['монетизация']||'')+'</span>'+badge(p['статус']||'')+'</td>'+
+      '<td class="proj"><span class="pn">'+plink+'</span>'+comp+projectMeta+badge(p['статус']||'')+'</td>'+
       '<td class="td-period"><span class="td-role"><span class="g">'+esc(gradeOf(p))+'</span> <span class="r">'+esc(roleOf(p))+'</span></span><span class="p-line">'+esc(p['период']||'')+'</span><span class="dim">'+esc(term2)+'</span></td>'+
       resCols+resCell+'</tr>';
   }).join('');
