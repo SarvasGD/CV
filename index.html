@@ -150,9 +150,9 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
   background:linear-gradient(150deg,var(--panel2) 0%,var(--red2) 140%),repeating-linear-gradient(-45deg,transparent 0 14px,rgba(216,26,58,.07) 14px 15px)}
 .cover-ph b{font-family:var(--disp);font-weight:400;font-size:20px;letter-spacing:.04em;color:var(--text)}
 .cover-ph span{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red3)}
-/* Required project-state chip: keep at the cover's top-right with its natural content height.
-   Never stretch, force-height or shift the chip to accommodate carousel controls. */
-.st{position:absolute;top:12px;right:12px;max-width:calc(100% - 24px);padding:5px 10px;font-family:var(--disp);font-size:9px;line-height:1.25;letter-spacing:.12em;text-align:center;white-space:normal;text-transform:uppercase;background:rgba(12,10,14,.9);border:1px solid;z-index:4;display:block;visibility:visible;opacity:1}
+/* Required project-state chip: keep at the cover's top-right on one line.
+   Preserve its position, padding, border and shape; do not stretch, force-height or shift it. */
+.st{position:absolute;top:12px;right:12px;max-width:calc(100% - 24px);padding:5px 10px;font-family:var(--disp);font-size:9px;line-height:1.25;letter-spacing:.12em;text-align:center;white-space:nowrap;text-transform:uppercase;background:rgba(12,10,14,.9);border:1px solid;z-index:4;display:block;visibility:visible;opacity:1}
 .genre{position:absolute;bottom:12px;left:12px;padding:5px 12px;font-family:var(--disp);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(12,10,14,.82);border:1px solid rgba(244,238,242,.4);color:var(--text);z-index:2}
 .cbody{padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
 .cbody h3{font-family:var(--disp);font-size:19px;letter-spacing:.03em;margin-bottom:8px}
