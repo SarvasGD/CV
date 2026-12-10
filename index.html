@@ -132,7 +132,7 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .collection-switch button.active{color:var(--red3);border-color:rgba(255,59,92,.5)}
 .collection-switch button:hover{color:var(--red3);border-color:rgba(255,59,92,.35)}
 .private-link{color:var(--red3);opacity:.9;cursor:default}
-/* CARDS / PAGES: grid spans the full .wrap; arrow controls stay outside normal flow. */
+/* CARDS / PAGES: one shared card template for both collections; only the data scope and order change. */
 .pages-wrap{position:relative}
 .pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .pages::-webkit-scrollbar{display:none}
@@ -142,8 +142,6 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 .card::before{content:'';position:absolute;top:-1px;left:-1px;width:22px;height:22px;border-top:2px solid var(--red);border-left:2px solid var(--red);z-index:2;transition:width .3s,height .3s}
 .card:hover::before{width:44px;height:44px}
 .cover{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--panel2)}
-.cover.gravity-cover{aspect-ratio:640/403;background:#06131d}
-.cover.gravity-cover img{object-fit:cover}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.92)}
 .card:hover .cover img{transform:scale(1.07)}
 .cover-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;gap:4px;
@@ -154,11 +152,12 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
    Preserve its position, padding, border and shape; do not stretch, force-height or shift it. */
 .st{position:absolute;top:12px;right:12px;max-width:calc(100% - 24px);padding:5px 10px;font-family:var(--disp);font-size:9px;line-height:1.25;letter-spacing:.12em;text-align:center;white-space:nowrap;text-transform:uppercase;background:rgba(12,10,14,.9);border:1px solid;z-index:4;display:block;visibility:visible;opacity:1}
 .genre{position:absolute;bottom:12px;left:12px;padding:5px 12px;font-family:var(--disp);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(12,10,14,.82);border:1px solid rgba(244,238,242,.4);color:var(--text);z-index:2}
-.cbody{padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
-.cbody h3{font-family:var(--disp);font-size:19px;letter-spacing:.03em;margin-bottom:8px}
-.cbody .company{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
-.cbody p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
-.clink{font-family:var(--disp);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:auto}
+/* Shared card body: fixed content lanes keep every project tile equal-height in both collections. */
+.cbody{box-sizing:border-box;height:218px;min-height:218px;max-height:218px;flex:0 0 218px;padding:18px 20px;display:grid;grid-template-rows:42px 30px minmax(0,1fr) 20px;gap:4px;overflow:hidden}
+.cbody h3{font-family:var(--disp);font-size:19px;line-height:1.1;letter-spacing:.03em;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cbody .company{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.25;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0}
+.cbody p{color:var(--muted);font-size:14.5px;line-height:1.45;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.clink{font-family:var(--disp);font-size:12px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;align-self:end;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .clink:hover{text-shadow:0 0 14px rgba(255,59,92,.6)}
 /* OWNER-LOCKED CAROUSEL — restored from ca36d4c (2026-12-10).
    Keep the historical side-centred placement; only the existing >=1360px offset applies.
@@ -174,6 +173,13 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 
 /* TABLES */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
+#projTable{scrollbar-width:thin;scrollbar-color:var(--line2) var(--panel2)}
+#projTable::-webkit-scrollbar{height:9px}
+#projTable::-webkit-scrollbar-track{background:var(--panel2);border-top:1px solid var(--line)}
+#projTable::-webkit-scrollbar-thumb{background:var(--line2);border:2px solid var(--panel2);border-radius:8px}
+#projTable::-webkit-scrollbar-thumb:hover{background:var(--red2)}
+#projTable::-webkit-scrollbar-button{display:none;width:0;height:0}
+#projTable::-webkit-scrollbar-corner{background:var(--panel2)}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
 table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
 table.wide{min-width:1600px}
@@ -650,13 +656,12 @@ function render(){
     scope.forEach(function(p){if(ordered.indexOf(p)<0)ordered.push(p);});
     function cardHTML(p){
       var img=imgFor(images,p['проект']),link=usableUrl(p['ссылка на проект'])?String(p['ссылка на проект']).trim():null;
-      var special=norm(p['проект'])==='gravity survivor: vertical breach'?' gravity-cover':'';
       var inner=img?'<img src="'+esc(img)+'" alt="'+esc(p['проект'])+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">':'';
       var res=cardResult(p['проект']),kind=p['тип / жанр']||p['жанр']||'',st=(p['статус']||'').trim(); if(!st||/^(?:—|–|−|-)+$/.test(st)) st='';
       var hideProjectLink=['chesskeep','ai expert builder','hdms'].indexOf(norm(p['проект']))>=0; var cl=link?'<a class="clink" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(host(link))+' →</a>':(hideProjectLink?'':'<a class="clink" href="#contacts">'+esc(T.onRequest)+' →</a>');
       // Keep the state chip visible above the artwork; do not couple it to image loading.
       var status=st?'<span class="st" style="color:'+statusColor(st)+';border-color:'+statusColor(st)+'80">'+esc(st)+'</span>':'';
-      return '<article class="card"><div class="cover'+special+'"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span>'+status+'</div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
+      return '<article class="card"><div class="cover"><div class="cover-ph"><span>'+esc(kind)+' · '+esc(p['платформа']||'')+'</span><b>'+esc(p['проект'])+'</b></div>'+inner+'<span class="genre">'+esc(kind)+'</span>'+status+'</div><div class="cbody"><h3>'+esc(p['проект'])+'</h3><span class="company">'+esc(p['компания']||'')+' · '+esc(gradeOf(p))+'</span>'+(res?'<p>'+esc(res)+'</p>':'<p></p>')+cl+'</div></article>';
     }
     var pages=[];for(var i=0;i<ordered.length;i+=6)pages.push('<div class="page">'+ordered.slice(i,i+6).map(cardHTML).join('')+'</div>');
     buildPages(pages);
