@@ -35,11 +35,11 @@
 
 Эксперимент можно откатить отдельным коммитом E1 или вручную:
 
-1. В CSS восстановить `table.wide{min-width:1600px}` без фиксированной `width`, `max-width` и `table-layout:fixed`.
+1. Заменить всё правило E1 на `table.wide{min-width:1600px}`. Не оставлять `width:1440px`, `max-width:1440px`, `table-layout:fixed` или `margin:0 auto`. Глобальное `table{width:100%}` и авто-раскладка восстановят прежний алгоритм.
 2. В `renderTable()` убрать переменную `colgroup` и её добавление перед `<thead>`.
-3. Удалить/не использовать массив `RESULT_TABLE_COLUMN_WIDTHS`.
+3. Удалить массив `RESULT_TABLE_COLUMN_WIDTHS`.
 
-Комментарий рядом с CSS-правилом повторяет baseline и краткий rollback, чтобы изменение не потерялось при последующей правке.
+Комментарий рядом с CSS-правилом повторяет baseline и полный rollback, включая все E1 width/centering overrides, чтобы не оставить часть эксперимента после отката.
 
 ## Критерии принятия E1
 

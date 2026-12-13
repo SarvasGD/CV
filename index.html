@@ -185,7 +185,7 @@ table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
 /* RESULTS TABLE WIDTH EXPERIMENT E1 — owner-approved.
    Baseline (main before E1, bedeb05): min-width 1600px, table-layout:auto, no colgroup.
    E1: 1440px minimum with fixed column proportions supplied by RESULT_TABLE_COLUMN_WIDTHS.
-   ROLLBACK: restore min-width:1600px and remove table-layout:fixed; remove the colgroup emitted in renderTable().
+   ROLLBACK: replace this whole .wide rule with table.wide{min-width:1600px}; remove width/max-width:1440px, table-layout:fixed and margin:auto; remove RESULT_TABLE_COLUMN_WIDTHS and emitted colgroup. Global table{width:100%} + auto layout then restore the baseline.
    Keep this experiment isolated from gallery/card geometry and the frozen carousel. */
 table.wide{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto}
 th{font-family:var(--disp);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--th);text-align:center;padding:14px 10px;border-bottom:1px solid var(--line2);background:var(--bg2);white-space:nowrap}
