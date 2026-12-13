@@ -182,7 +182,12 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 #projTable::-webkit-scrollbar-corner{background:var(--panel2)}
 .fullbleed{width:calc(100vw - 48px);margin:0 auto}
 table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
-table.wide{min-width:1600px}
+/* RESULTS TABLE WIDTH EXPERIMENT E1 — owner-approved.
+   Baseline (main before E1, bedeb05): min-width 1600px, table-layout:auto, no colgroup.
+   E1: 1440px minimum with fixed column proportions supplied by RESULT_TABLE_COLUMN_WIDTHS.
+   ROLLBACK: restore min-width:1600px and remove table-layout:fixed; remove the colgroup emitted in renderTable().
+   Keep this experiment isolated from gallery/card geometry and the frozen carousel. */
+table.wide{min-width:1440px;table-layout:fixed}
 th{font-family:var(--disp);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--th);text-align:center;padding:14px 10px;border-bottom:1px solid var(--line2);background:var(--bg2);white-space:nowrap}
 td{padding:13px 10px;border-bottom:1px solid var(--line);color:var(--muted);vertical-align:middle;text-align:center}
 tr:last-child td{border-bottom:0}
@@ -569,6 +574,12 @@ var RES_COLS=[
   {key:'баланс',label:'Баланс'},
   {key:'ux/ui-дизайн',label:'UX/UI-Дизайн'}
 ];
+
+/* E1 column proportions (base grid 1440px):
+   Project 190 | Period 145 | Product 185 | Systems 190
+   Meta 150 | Balance 145 | UX/UI 175 | Result 260 = 1440px.
+   Rollback is documented in docs/RESULTS_TABLE_LAYOUT.md. */
+var RESULT_TABLE_COLUMN_WIDTHS=['13.1944%','10.0694%','12.8472%','13.1944%','10.4167%','10.0694%','12.1528%','18.0556%'];
 function resVal(r,c){ if(!r) return ''; return (r[c.key] || (c.alt? r[c.alt]:'') || '').trim(); }
 
 function render(){
@@ -849,7 +860,8 @@ function renderTable(key,dir){
   function cls(k,extra){ return (extra?extra+' ':'')+(key===k?(dir<0?'desc':'asc'):''); }
   var resHead=RES_COLS.map(function(c,i){ return '<th>'+esc(catLabel(i,c.label))+'</th>'; }).join('');
   var resTh=heads&&heads[heads.length-1]? heads[heads.length-1] : T.res;
-  $('#projTable').innerHTML='<table class="wide"><thead><tr>'+
+  var colgroup='<colgroup>'+RESULT_TABLE_COLUMN_WIDTHS.map(function(w){return '<col style="width:'+w+'">';}).join('')+'</colgroup>';
+  $('#projTable').innerHTML='<table class="wide">'+colgroup+'<thead><tr>'+
     '<th data-key="title" class="'+cls('title')+'">'+esc(T.proj)+'</th>'+
     '<th data-key="period" class="'+cls('period')+'">'+esc(T.period)+'</th>'+
     resHead+'<th>'+esc(resTh)+'</th>'+
