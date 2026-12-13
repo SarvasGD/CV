@@ -487,6 +487,7 @@ var CHROME={
 };
 var ALIAS={'space troopers td':'hero defence','zoo swat':'zooswat'};
 var STATUS={}, DATA={projects:[],images:[]}, RES={}, ACTIVE_TRACK='professional';
+var renderGalleryOnly=null;
 function statusColor(st){
   var s=String(st||'');
   if(STATUS[s]) return STATUS[s];
@@ -680,8 +681,9 @@ function render(){
     a.classList.toggle('active',ACTIVE_TRACK==='professional');a.setAttribute('aria-pressed',ACTIVE_TRACK==='professional'?'true':'false');
     b.classList.toggle('active',ACTIVE_TRACK==='independent');b.setAttribute('aria-pressed',ACTIVE_TRACK==='independent'?'true':'false');
   }
+  renderGalleryOnly=renderGallery;
   renderTable('id',-1);
-  try { renderGallery(); } catch(galleryError) { var ge=$('#err'); if(ge){ge.style.display='block';ge.textContent=(LANG==='en'?'Gallery display error: ':'Ошибка отображения витрины: ')+galleryError.message;} if(window.console) console.error('Gallery render failed:',galleryError); }
+  try { renderGalleryOnly(); } catch(galleryError) { var ge=$('#err'); if(ge){ge.style.display='block';ge.textContent=(LANG==='en'?'Gallery display error: ':'Ошибка отображения витрины: ')+galleryError.message;} if(window.console) console.error('Gallery render failed:',galleryError); }
 
   /* навыки: 2 раздела (Профессиональные / Инструменты), авто-скрытие пустых */
   function isEmptySkill(s){
@@ -769,7 +771,20 @@ function buildPages(arr){
   if(PG_N>1){ el.innerHTML=arr[arr.length-1]+arr.join('')+arr[0]; el.scrollLeft=pageW(); }
   else { el.innerHTML=arr.join(''); el.scrollLeft=0; }
 }
-function initTracks(){var a=$('#trackProfessional'),b=$('#trackIndependent');if(a)a.addEventListener('click',function(){ACTIVE_TRACK='professional';render();});if(b)b.addEventListener('click',function(){ACTIVE_TRACK='independent';render();});}
+/* Collection switch is gallery-only: keep results table, skills, experience, education and contacts intact. */
+function initTracks(){
+  var a=$('#trackProfessional'),b=$('#trackIndependent');
+  if(a)a.addEventListener('click',function(){
+    if(ACTIVE_TRACK==='professional') return;
+    ACTIVE_TRACK='professional';
+    if(renderGalleryOnly) renderGalleryOnly();
+  });
+  if(b)b.addEventListener('click',function(){
+    if(ACTIVE_TRACK==='independent') return;
+    ACTIVE_TRACK='independent';
+    if(renderGalleryOnly) renderGalleryOnly();
+  });
+}
 /* Do not independently refactor arrow placement or handlers; verify prev/next across track changes and responsive breakpoints. */
 function initPages(){
   var el=$('#pages'); if(!el) return;
