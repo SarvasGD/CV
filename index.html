@@ -187,7 +187,7 @@ table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
    E1: 1440px minimum with fixed column proportions supplied by RESULT_TABLE_COLUMN_WIDTHS.
    ROLLBACK: restore min-width:1600px and remove table-layout:fixed; remove the colgroup emitted in renderTable().
    Keep this experiment isolated from gallery/card geometry and the frozen carousel. */
-table.wide{min-width:1440px;table-layout:fixed}
+table.wide{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto}
 th{font-family:var(--disp);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--th);text-align:center;padding:14px 10px;border-bottom:1px solid var(--line2);background:var(--bg2);white-space:nowrap}
 td{padding:13px 10px;border-bottom:1px solid var(--line);color:var(--muted);vertical-align:middle;text-align:center}
 tr:last-child td{border-bottom:0}
@@ -576,11 +576,11 @@ var RES_COLS=[
   {key:'ux/ui-дизайн',label:'UX/UI-Дизайн'}
 ];
 
-/* E1 column proportions (base grid 1440px):
-   Project 190 | Period 145 | Product 185 | Systems 190
+/* E1 fixed pixel widths: Project 190 | Period 145 | Product 185 | Systems 190
    Meta 150 | Balance 145 | UX/UI 175 | Result 260 = 1440px.
+   Do not convert these to percentages: E1 tests a fixed-width table.
    Rollback is documented in docs/RESULTS_TABLE_LAYOUT.md. */
-var RESULT_TABLE_COLUMN_WIDTHS=['13.1944%','10.0694%','12.8472%','13.1944%','10.4167%','10.0694%','12.1528%','18.0556%'];
+var RESULT_TABLE_COLUMN_WIDTHS=['190px','145px','185px','190px','150px','145px','175px','260px'];
 function resVal(r,c){ if(!r) return ''; return (r[c.key] || (c.alt? r[c.alt]:'') || '').trim(); }
 
 function render(){
