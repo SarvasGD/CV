@@ -968,7 +968,7 @@ function updateActiveNav(){
     else if(!current && rect.top<=marker) current=id;
   });
   if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4) current='contacts';
-  $('#nav a').forEach(function(a){
+  $$('#nav a').forEach(function(a){
     var active=a.getAttribute('href')==='#'+current;
     a.classList.toggle('active',active);
     if(active) a.setAttribute('aria-current','location');
