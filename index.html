@@ -518,7 +518,7 @@ function badge(st){
   st=String(st||'').trim();
   if(!st||/^(?:—|–|−|-)+$/.test(st)) return '';
   var c=statusColor(st);
-  var parts=st.split(/\\s*,\\s*/).filter(function(x){return !!x;});
+  var parts=st.split(',').map(function(x){return x.trim();}).filter(function(x){return !!x;});
   var label=parts.map(function(x){return '<span>'+esc(x)+'</span>';}).join('');
   return '<span class="badge" style="color:'+c+';border-color:'+c+'80">'+label+'</span>';
 }
