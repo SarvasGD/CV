@@ -971,8 +971,9 @@ function updateActiveNav(){
     var el=document.getElementById(id);
     if(!el) return;
     var rect=el.getBoundingClientRect();
-    if(rect.top<=marker && rect.bottom>marker) current=id;
-    else if(!current && rect.top<=marker) current=id;
+    /* Keep the last section whose start has crossed the marker active,
+       including the small gaps between sections. */
+    if(rect.top<=marker) current=id;
   });
   if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4) current='contacts';
   $$('#nav a').forEach(function(a){
