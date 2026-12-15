@@ -134,7 +134,9 @@
 - [x] Source assertions после исправления: сохранены собственные размеры 1440/1050 px и colgroup; общая только ширина внешней рамки `.wrap`.
 - [x] Source assertions: контракты `.badge`, `.cellink`, active-nav, scrollbar и section spacing присутствуют.
 - [x] Карусельные selectors/handlers не изменялись в пакетах 2–4; `.st` не менялась.
-- [ ] Полный JS/runtime/browser smoke test с реальным `content.md` не исполнен в браузере.
+- [x] Inline JS syntax compile прошёл; фактический `parseMD()` выполнен на актуальном `content.md`, RU/EN дают по 23 проекта, результата и изображения.
+- [x] `updateActiveNav()` динамически проверен на mock geometry: первый раздел, промежуток между секциями, переход Skills/Experience и override Contacts внизу; active/aria-current единственны и совпадают.
+- [ ] Полный browser/runtime smoke test страницы с реальным DOM не исполнен в браузере.
 - [ ] GitHub Pages URL недоступен в текущем web-просмотре; визуальная проверка desktop/mobile, RU/EN, zoom 100% и 67–70%, Windows/Vivaldi остаётся незавершённой.
 - [ ] Не закрывать проектную приёмку и не выдавать source-level assertions за live acceptance.
 
