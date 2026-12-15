@@ -79,6 +79,7 @@
 - [Текущее состояние и точка старта](docs/PROJECT_STATE.md)
 - [Roadmap и нерешённые задачи](docs/ROADMAP.md)
 - [Реестр артефактов и источников истины](docs/ARTIFACT_REGISTER.md)
+- [Реестр отражения исходной информации и артефактов](docs/SOURCE_COVERAGE_REGISTER.md) — где в Git сохранены ключевые решения, данные, изображения и другие результаты исходной работы.
 - [Разбор предыдущих итераций](docs/RETROSPECTIVE.md)
 - [План закрытия исходников HDMS и AI Expert Builder](docs/PRIVATE_MIGRATION.md)
 - [Приёмочный чек-лист сайта](docs/QA_CHECKLIST.md)
