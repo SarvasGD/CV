@@ -207,3 +207,13 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [ ] Проверить переносы заголовков и длинных ячеек в RU/EN, desktop и узком viewport.
 - [ ] Проверить, что боковые области больше не выглядят как сплошные цветные пустоты.
 - [ ] Полная browser acceptance не заявляется по source-level проверке.
+
+
+## E1.3 — source audit статусов, ссылок и типографики — 15.12.2026
+
+- [x] `badge()` разбивает статусы по запятой на отдельные элементы без запятой.
+- [x] `.badge`: 10 px Russo One, column layout, центрирование по обеим осям, 8 px сверху, переносы включены.
+- [x] `.cellink`: 11.5 px Manrope, fit-content/max-width, flex-centering, margin auto, перенос длинных подписей; `.rl-chip` центрирует ссылку.
+- [x] Заголовки — 12 px Russo One; обычные ячейки — 14 px Manrope; результаты — 12.5 px Manrope; проценты — 15 px Russo One.
+- [ ] Live browser QA длинных статусов и ссылок в RU/EN остаётся в пакете 5.
+- [x] Обложечная `.st` не менялась.
