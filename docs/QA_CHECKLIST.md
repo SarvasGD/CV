@@ -217,3 +217,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Заголовки — 12 px Russo One; обычные ячейки — 14 px Manrope; результаты — 12.5 px Manrope; проценты — 15 px Russo One.
 - [ ] Live browser QA длинных статусов и ссылок в RU/EN остаётся в пакете 5.
 - [x] Обложечная `.st` не менялась.
+
+
+## Пакет 4 — source audit навигации и ритма — 15.12.2026
+
+- [x] Active-nav выбирает последний раздел, начавшийся до marker; промежутки между секциями не сбрасывают подсветку на первый раздел.
+- [x] При прокрутке, resize и hashchange вызывается `updateActiveNav()`; активная ссылка получает `.active` и `aria-current=location`.
+- [x] CSS вертикального scrollbar задан в палитре сайта: 10 px, styled track/thumb, hover, скрытые WebKit buttons.
+- [x] Интервалы секций остаются адаптивными 52–64 px.
+- [ ] Live browser QA в Chromium/Vivaldi/Windows, включая 100% и 67–70% zoom, остаётся в пакете 5.
