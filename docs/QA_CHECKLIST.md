@@ -243,3 +243,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Создан подробный `docs/RESULTS_TABLE_FONT_REPORT.md` с семействами, весами, размерами baseline/current и интервалами.
 - [x] Добавлены Manrope 700/800 для кириллицы и латиницы: ранее CSS запрашивал эти веса без отдельных font-face.
 - [ ] Проверить визуально реальные жирные начертания на опубликованной странице и отсутствие layout shift при загрузке шрифтов.
+
+
+## Дополнительные source-level/runtime checks — 15.12.2026
+
+- [x] Inline JavaScript из актуального `index.html` успешно скомпилирован (syntax check).
+- [x] Функция `parseMD()` выполнена на актуальном `content.md`: RU/EN — по 23 проекта, 23 результата и 23 изображения; 15 commercial / 8 personal; дубли названий не найдены.
+- [x] Суммы colgroup: 1440 px для 8 коммерческих колонок и 1050 px для 3 личных колонок.
+- [x] `updateActiveNav()` выполнен с подставной геометрией секций: Projects в начале, gap после Projects, переход к Skills, переход к Experience и Contacts внизу. В каждом случае выбран ровно один правильный пункт, `.active` и `aria-current=location` согласованы.
+- [ ] Эти проверки не заменяют browser acceptance опубликованной страницы.
