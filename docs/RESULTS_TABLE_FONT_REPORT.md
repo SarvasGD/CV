@@ -23,8 +23,8 @@
 | Компания | `.comp` | Manrope 700 | 11 px | 11 px | 11 px |
 | Тип / платформа / монетизация | `.meta` | Manrope 400 | 11,5 px | 11,5 px | 11,5 px |
 | Грейд / роль | `.td-period .g, .td-period .r` | Manrope 600 | 14 px | 14 px | 14 px |
-| Статусная плашка | `.badge` | Russo One 400 | 9 px | 9 px | 10 px |
-| Ссылка на артефакт | `.cellink` | Manrope 600 | 12,5 px | 12,5 px | 11,5 px |
+| Статусная плашка | `.badge` | Russo One 400 | 9 px | 10 px | 10 px |
+| Ссылка на артефакт | `.cellink` | Manrope 600 | 12,5 px | 11,5 px | 11,5 px |
 | Главный тезис результата | `.rl-compact.res-b` | Manrope 800 | 12,5 px | 12,5 px | 12,5 px |
 | Главный текст направления компетенции | `.rl-compact` | Manrope 600 | 12,5 px | 12,5 px | 12,5 px |
 | Подчинённые пункты результата | `.rl-li` | Manrope 400 | 12,5 px | 12,5 px | 12,5 px |
