@@ -35,6 +35,10 @@
 @font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+FEFF,U+FFFD}
 @font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/cyrillic-600-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/cyrillic-700-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/cyrillic-800-normal.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url('https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-800-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2122,U+FEFF,U+FFFD}
 :root{
   --bg:#0c0a0e; --bg2:#120d16; --panel:#17111c; --panel2:#1d1524;
   --line:#2b2132; --line2:#3a2c44;
@@ -188,10 +192,8 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 #projTable::-webkit-scrollbar-thumb:hover{background:var(--red2)}
 #projTable::-webkit-scrollbar-button{display:none;width:0;height:0}
 #projTable::-webkit-scrollbar-corner{background:var(--panel2)}
-/* Results wrapper aligns its side borders with the Skills & Cases wrapper.
-   The result matrix keeps its own 1440/1050px geometry; the transparent sides
-   expose the page background instead of painting broad empty purple panels. */
-.tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
+/* Results wrapper aligns its side borders with Skills & Cases (.wrap).
+   The matrix retains its independent 1440/1050px geometry; empty side areas stay transparent. */
 #projTable{background:transparent}
 table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
 table.wide{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto}
