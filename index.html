@@ -188,11 +188,14 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 #projTable::-webkit-scrollbar-thumb:hover{background:var(--red2)}
 #projTable::-webkit-scrollbar-button{display:none;width:0;height:0}
 #projTable::-webkit-scrollbar-corner{background:var(--panel2)}
-/* Results and skills tables share the same content container (.wrap).
-   Fill the available width; retain the common 1080px minimum for local horizontal scrolling.
-   Automatic layout distributes columns from their content instead of leaving empty side panels. */
+/* Results wrapper aligns its side borders with the Skills & Cases wrapper.
+   The result matrix keeps its own 1440/1050px geometry; the transparent sides
+   expose the page background instead of painting broad empty purple panels. */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel);margin-bottom:26px}
+#projTable{background:transparent}
 table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
-table.wide{width:100%;min-width:1080px;max-width:none;table-layout:auto;margin:0}
+table.wide{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto}
+table.wide.personal-results{width:1050px;min-width:1050px;max-width:1050px}
 th{font-family:var(--disp);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--th);text-align:center;padding:14px 10px;border-bottom:1px solid var(--line2);background:var(--bg2);white-space:nowrap}
 #projTable th{white-space:normal;overflow-wrap:anywhere;line-height:1.2}
 td{padding:13px 10px;border-bottom:1px solid var(--line);color:var(--muted);vertical-align:middle;text-align:center}
@@ -592,6 +595,10 @@ var RES_COLS=[
   {key:'ux/ui-дизайн',label:'UX/UI-Дизайн'}
 ];
 
+/* Independent table geometry: Commercial 1440px / 8 columns; Personal 1050px / 3 columns. */
+var RESULT_TABLE_COLUMN_WIDTHS=['200px','165px','185px','190px','150px','145px','175px','230px'];
+var PERSONAL_RESULTS_COLUMN_WIDTHS=['280px','220px','550px'];
+
 
 function resVal(r,c){ if(!r) return ''; return (r[c.key] || (c.alt? r[c.alt]:'') || '').trim(); }
 
@@ -898,8 +905,10 @@ function renderTable(key,dir,resetHorizontal){
   function cls(k){ return key===k?(dir<0?'desc':'asc'):''; }
   var resHead=isIndependent?'':RES_COLS.map(function(c,i){ return '<th>'+esc(catLabel(i,c.label))+'</th>'; }).join('');
   var resTh=heads&&heads[heads.length-1]? heads[heads.length-1] : T.res;
+  var columnWidths=isIndependent?PERSONAL_RESULTS_COLUMN_WIDTHS:RESULT_TABLE_COLUMN_WIDTHS;
+  var colgroup='<colgroup>'+columnWidths.map(function(w){return '<col style="width:'+w+'">';}).join('')+'</colgroup>';
   var tableClass=isIndependent?'wide personal-results':'wide commercial-results';
-  $('#projTable').innerHTML='<table class="'+tableClass+'"><thead><tr>'+
+  $('#projTable').innerHTML='<table class="'+tableClass+'">'+colgroup+'<thead><tr>'+
     '<th data-key="title" class="'+cls('title')+'">'+esc(T.proj)+'</th>'+
     '<th data-key="period" class="'+cls('period')+'">'+esc(T.period)+'</th>'+
     resHead+'<th>'+esc(resTh)+'</th>'+
