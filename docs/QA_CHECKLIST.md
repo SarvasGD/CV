@@ -226,3 +226,13 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] CSS вертикального scrollbar задан в палитре сайта: 10 px, styled track/thumb, hover, скрытые WebKit buttons.
 - [x] Интервалы секций остаются адаптивными 52–64 px.
 - [ ] Live browser QA в Chromium/Vivaldi/Windows, включая 100% и 67–70% zoom, остаётся в пакете 5.
+
+
+## Пакет 5 — source-level регрессия — 15.12.2026
+
+- [x] RU/EN content sections: по 23 проекта, 23 результата и 23 изображения; markdown rows count 24 включая header.
+- [x] Renderer/data contract сохраняет Commercial 8 columns / Personal 3 columns.
+- [x] Результаты и навыки используют одинаковый `.wrap`; результаты растягиваются на доступную ширину, минимум 1080 px и локальный scroll.
+- [x] CSS/source checks прошли для `.badge`, `.cellink`, active-nav, scrollbar и секционных отступов.
+- [x] Карусель и `.st` не менялись в текущих пакетах.
+- [ ] Live Pages/runtime/browser acceptance не выполнена: опубликованный URL недоступен через текущий просмотр. Требуется проверка в браузере, включая RU/EN, обе коллекции/режима, сортировку, ссылки, статусы, навигацию, scrollbar, desktop/mobile и zoom 100%/67–70%.
