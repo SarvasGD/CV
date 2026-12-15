@@ -182,3 +182,16 @@
 - [ ] Подтвердить, считать ли Zoo SWAT / Game Jam (май 2020 – май 2021) непрерывным стажем. До подтверждения Hero остаётся 5+ на основе Experience.
 
 Полная декомпозиция, последовательность сообщений и доказательства: [CONTINUATION_PLAN.md](CONTINUATION_PLAN.md).
+
+
+## Пакет 1 — контент и стаж — 15.12.2026
+
+- [x] RU result for Communication Module uses «детей с речевыми трудностями», not «неговорящих детей» / «особенного ребёнка».
+- [x] EN result uses “children with speech difficulties”; meaning matches RU rather than a word-for-word translation.
+- [x] Lead and details retain the shared pattern: action-led bold thesis + subordinate concrete details; 17 main tiles, nested categories, 28 pictograms and spoken feedback retained.
+- [x] No claim that external music/cartoon playback is complete: current Communication_module tile data has no corresponding URLs.
+- [x] Experience tenure recalculated as 61 calendar months / 5 years 1 month at month-level precision; overlapping RixGames/Freelance time is not double-counted.
+- [x] SarvasGameLab/SarvasDesign retained in own-project company fields per owner decision; Experience separately uses Indie Development / Инди-разработка.
+- [ ] Owner confirmation on whether Zoo SWAT / Game Jam (May 2020–May 2021) was continuous work; until then it remains excluded from Experience/Hero.
+
+See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping of source information and artifacts to Git.
