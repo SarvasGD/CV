@@ -195,3 +195,15 @@
 - [ ] Owner confirmation on whether Zoo SWAT / Game Jam (May 2020–May 2021) was continuous work; until then it remains excluded from Experience/Hero.
 
 See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping of source information and artifacts to Git.
+
+
+## E1.2 — геометрия таблицы результатов — 15.12.2026
+
+- [x] Исходник: контейнер #projTable находится внутри .wrap, как и #skillsTable.
+- [x] CSS: результаты и навыки используют table{width:100%; min-width:1080px}; отдельные фиксированные ширины 1440/1050 px и colgroup удалены.
+- [x] Renderer сохраняет 8 колонок Commercial и 3 Personal; таблица использует auto layout.
+- [x] Горизонтальная прокрутка остаётся на #projTable; сброс прокрутки при открытии Results и смене коллекции сохранён.
+- [ ] Визуально сравнить реальные внешние границы обеих таблиц на опубликованной странице при 100% и 67–70%.
+- [ ] Проверить переносы заголовков и длинных ячеек в RU/EN, desktop и узком viewport.
+- [ ] Проверить, что боковые области больше не выглядят как сплошные цветные пустоты.
+- [ ] Полная browser acceptance не заявляется по source-level проверке.
