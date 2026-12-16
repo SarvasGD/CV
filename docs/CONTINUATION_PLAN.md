@@ -174,3 +174,11 @@
 - [x] [Run #2](https://github.com/SarvasGD/CV/actions/runs/49840704404), commit `610ac49`: success, 17/17, Node 24.22.3; warnings о Node20 action runtime устранены обновлением до checkout/setup-node v7.
 - [x] Покрыты data mappings, local files, 15/8 split, unique IDs/names, colgroup sums 1440/1050, frame transparency, pinned font versions, status/link CSS и active-nav scenarios.
 - [ ] Live browser QA сайта остаётся незакрытой: Pages/raw origin недоступен из среды, реальный DOM/render и zoom не проверены.
+
+
+## Headless browser QA — 16.12.2026
+
+- [x] Добавлен `scripts/browser-qa.cjs`: реальный DOM/render локального checkout в Chromium; проверка RU/EN, двух коллекций, галереи, сортировки, внешних границ рамки и навыков, размеров 1440/1050 px, мобильного overflow, широкого CSS viewport и active-nav.
+- [x] Workflow обновлён: устанавливает Playwright 1.66.0 + Chromium и исполняет browser smoke после source QA; не требует npm-зависимостей в самом проекте.
+- [ ] Первый headless browser run для commit `b2fb78f` ещё не получен; результаты проверять до объявления pass/fail.
+- [ ] Отдельная live GitHub Pages acceptance остаётся открытой до доступности опубликованного URL или эквивалентной CI-проверки опубликованной среды.
