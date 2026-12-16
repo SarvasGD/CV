@@ -201,3 +201,12 @@
 - [x] Headless Chromium: **10/10**; добавлен явный тест стрелок карусели: `#slNext` сдвигает `.pages`, `#slPrev` возвращает scrollLeft к исходному значению.
 - [x] Остальные проверки повторно прошли: RU/EN, обе коллекции, sorting, 1440/1050, outer frame, transparent side fill, 390 px local scroll, wide CSS viewport, active-nav и отсутствие JS/Render error.
 - [ ] Live Pages acceptance и Windows/Vivaldi реальный zoom остаются единственными крупными пунктами визуальной приёмки.
+
+
+## Live GitHub Pages smoke — 16.12.2026
+
+- [x] [Run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775) достиг опубликованного сайта: HTTP 200, initial RU render; коммерческие результаты 1440 px; переключение на EN и отсутствие runtime errors. Это первая live Pages-проверка из GitHub Actions runner.
+- [x] Headless checkout suite в том же run: source 17/17 + browser 10/10.
+- [x] Расширен live test: дополнительно проверить Personal 1050 px / 3 колонки и mobile 390 px без page-level overflow для обеих коллекций.
+- [ ] Расширенный live Pages прогон #9 ожидает результата.
+- [ ] Windows/Vivaldi и реальный zoom 100%/67–70% пользователя остаются отдельным пунктом.
