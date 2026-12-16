@@ -190,3 +190,11 @@
 - [x] Chromium проверил RU/EN, витрину/результаты, Commercial/Personal, sorting, таблицы 1440/1050, общие края рамки, локальный horizontal scroll на 390 px, wide viewport и active-nav.
 - [x] Render error и uncaught page errors отсутствуют.
 - [ ] Live GitHub Pages и пользовательская среда Windows/Vivaldi с реальным zoom 100% и 67–70% ещё не проверены.
+
+
+## Подтверждение карусели в browser QA — 16.12.2026
+
+- [x] Headless Chromium run #6: [10/10 browser checks](https://github.com/SarvasGD/CV/actions/runs/49843619246).
+- [x] Next/Prev arrows действительно сдвигают scrollLeft и возвращают исходное положение; карусельный код не изменялся.
+- [x] Результаты/Skills frame geometry, dimensions, mobile/wide viewports, RU/EN, sorting, active nav — пройдены.
+- [ ] Live Pages / Windows Vivaldi browser acceptance остаётся открытой.
