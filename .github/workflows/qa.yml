@@ -45,3 +45,11 @@ jobs:
         env:
           LIVE_CV_URL: https://sarvasgd.github.io/CV/
         run: node scripts/browser-qa.cjs
+      - name: Upload live Pages screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cv-live-page-screenshots-${{ github.run_number }}
+          path: .qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 7
