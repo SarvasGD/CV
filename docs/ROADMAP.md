@@ -174,3 +174,11 @@
 - [x] Source QA script запущен дважды в GitHub Actions на реальном checkout: run #1 и run #2 — по 17/17 checks passed.
 - [x] Обновлены actions до v7 и Node 24; второй прогон подтверждён.
 - [ ] Live browser acceptance на сайте остаётся открытой; не закрывать этот пункт по CI/source checks.
+
+
+## Headless browser QA — 16.12.2026
+
+- [x] Добавлен browser smoke test на Playwright 1.66.0 / Chromium в CI.
+- [x] Тест запускает сайт из полного checkout, а не isolated fixture; покрывает RU/EN, collections, sorting, dimensions, responsive overflow, active-nav и runtime error state.
+- [ ] Первый run нового шага ещё ожидается.
+- [ ] Live GitHub Pages acceptance остаётся открытой отдельно от checkout browser test.
