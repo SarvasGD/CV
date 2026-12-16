@@ -99,6 +99,19 @@ async function main() {
     assert.equal(await page.locator('#pages .card').count() > 0, true);
     pass('initial RU render, content fetch, gallery and navigation');
 
+    const initialCarouselOffset = await page.locator('#pages').evaluate((element) => element.scrollLeft);
+    await page.locator('#slNext').click();
+    await page.waitForFunction((initial) => {
+      const element = document.querySelector('#pages');
+      return element && element.scrollLeft > initial + 5;
+    }, initialCarouselOffset, { timeout: 5000 });
+    await page.locator('#slPrev').click();
+    await page.waitForFunction((initial) => {
+      const element = document.querySelector('#pages');
+      return element && Math.abs(element.scrollLeft - initial) <= 5;
+    }, initialCarouselOffset, { timeout: 7000 });
+    pass('frozen carousel: next and previous arrows move and return to the original page');
+
     await page.locator('#vTable').click();
     await waitForRows(page, 15);
     let dimensions = await page.evaluate(() => {
