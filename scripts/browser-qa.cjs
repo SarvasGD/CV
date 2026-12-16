@@ -91,10 +91,11 @@ async function main() {
     await page.waitForFunction(() =>
       document.querySelectorAll('#nav a').length >= 5 &&
       document.querySelectorAll('#pages .card').length > 0,
+      undefined,
       { timeout: 15000 }
     );
     await page.waitForTimeout(250);
-    assert.equal((await page.locator('#err').textContent()).trim(), '');
+    assert.equal(await page.locator('#err').isVisible(), false, 'Initial render exposed the hidden error fallback');
     assert.equal(await page.locator('#pages .card').count() > 0, true);
     pass('initial RU render, content fetch, gallery and navigation');
 
@@ -218,7 +219,7 @@ async function main() {
     pass('browser scroll updates active navigation and bottom Contacts override');
 
     assert.deepEqual(pageErrors, [], 'Browser page errors: ' + pageErrors.join('; '));
-    assert.equal((await page.locator('#err').textContent()).trim(), '');
+    assert.equal(await page.locator('#err').isVisible(), false, 'Render error box is visible');
     pass('no uncaught page errors or Render error');
 
     process.stdout.write('\n' + checks + '/' + checks + ' browser checks passed\n');
