@@ -308,3 +308,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Проверена карусель: стрелка Next перемещает `.pages` на следующую страницу, Prev возвращает исходный scrollLeft.
 - [x] Повторно проверены размеры 1440/1050, общий внешний контур, mobile390 без page-level overflow, wide CSS viewport, RU/EN, sorting, collections, active nav и отсутствие Render error/pageerror.
 - [ ] Live GitHub Pages / Windows Vivaldi zoom 100% и 67–70% — открытая приёмка, не заменяется headless checkout test.
+
+
+## Live GitHub Pages — run #8 — 16.12.2026
+
+- [x] [Run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775) открыл опубликованный URL `https://sarvasgd.github.io/CV/` с runner: HTTP 200.
+- [x] Live RU render, 15 commercial results / 1440 px, переключение на EN и отсутствие runtime errors — PASS.
+- [x] В том же run локальный checkout: source QA 17/17, browser QA 10/10.
+- [x] Live suite расширена для Personal 1050 px / 3 columns и mobile 390 px local scroll on both collections; новый run #9 ожидается.
+- [ ] Реальное отображение в пользовательском Windows/Vivaldi и zoom 100%/67–70% не проверено.
