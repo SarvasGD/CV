@@ -82,7 +82,7 @@
 | Активное состояние верхней навигации | Подсветка текущего раздела по позиции прокрутки, aria-current для активной ссылки. | Реализовано в index.html; live QA pending. |
 | Типографика таблицы и ссылки | Статусы вертикально/горизонтально центрированы; ссылки-артефакты компактны. Полный отчёт размеров в docs/RESULTS_TABLE_LAYOUT.md. | Реализовано; live QA pending. |
 
-| Runtime QA загрузки сайта | Исполнять страницу с реальным content.md; проверять ошибки парсинга/рендера, RU/EN и интерактивные пути. | Синтаксис, Markdown-парсер и исправленная updateActiveNav проверены; полная browser QA GitHub Pages pending. |
+| Runtime QA загрузки сайта | Реально исполнить checkout и опубликованный Pages URL; проверить парсер/рендер, RU/EN, коллекции, таблицы, sorting, carousel, responsive scroll и nav. | CI/live smoke пройдена в run #9 (source17/17 + browser/live16/16); остаётся пользовательская Windows/Vivaldi визуальная приёмка. |
 
 
 ## Backlog: метрики и приёмка таблицы — 14.12.2026
@@ -181,7 +181,7 @@
 - [x] Добавлен browser smoke test на Playwright 1.66.0 / Chromium в CI.
 - [x] Тест запускает сайт из полного checkout, а не isolated fixture; покрывает RU/EN, collections, sorting, dimensions, responsive overflow, active-nav и runtime error state.
 - [ ] Первый run нового шага ещё ожидается.
-- [ ] Live GitHub Pages acceptance остаётся открытой отдельно от checkout browser test.
+- [x] Live GitHub Pages подтверждена run #9: HTTP 200, RU/EN, Commercial/Personal и mobile390 оба трека.
 
 
 ## Результат браузерной приёмки checkout — 16.12.2026
@@ -206,3 +206,11 @@
 - [x] Headless checkout в том же run: source17/17 + browser10/10.
 - [ ] Run #9 расширяет live проверку на Personal и mobile 390 px; ожидается.
 - [ ] Windows/Vivaldi реальный zoom остаётся открытой пользовательской средой.
+
+
+## Расширенная live Pages QA — run #9 — 16.12.2026
+
+- [x] Run #9: [17/17 source + 16/16 browser/live](https://github.com/SarvasGD/CV/actions/runs/49844792209).
+- [x] Live Pages HTTP 200; RU/EN; commercial 1440 px; personal 1050 px; mobile390 оба трека с локальной прокруткой без page-level overflow.
+- [x] Checkout Chromium: carousel Next/Prev, sorting, active nav, geometry, runtime error checks.
+- [ ] Пользовательская Vivaldi/Windows реальная visual acceptance при zoom 100%/67–70% остаётся открытой.
