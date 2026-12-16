@@ -40,7 +40,7 @@
 
 | Source QA regression script | `scripts/qa-check.cjs` | Dependency-free checks для данных RU/EN, связей проектов, локальных картинок, геометрии таблицы, шрифтов и active-nav. |
 
-| Automated source QA workflow | `.github/workflows/qa.yml` | GitHub Actions source regression on relevant source/data/image changes; runs `scripts/qa-check.cjs` on Node 24. |
+| Automated source QA workflow | `.github/workflows/qa.yml` | GitHub Actions source regression on relevant source/data/image changes; runs `scripts/qa-check.cjs` and `scripts/browser-qa.cjs` on Ubuntu 24.04 / Node 24. |
 
 | Headless browser QA script | `scripts/browser-qa.cjs` | Playwright/Chromium runtime test: render, locale/collection changes, sorting, geometry, mobile/wide viewports and navigation. |
 
