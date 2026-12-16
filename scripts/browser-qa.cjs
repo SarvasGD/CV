@@ -264,6 +264,44 @@ async function main() {
         assert.deepEqual(liveErrors, [], 'Live page errors: ' + liveErrors.join('; '));
         assert.equal(await livePage.locator('#err').isVisible(), false, 'Live EN page shows error box');
         pass('live GitHub Pages: EN localization and no runtime errors');
+
+        await livePage.locator('#trackIndependent').click();
+        await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 8, { timeout: 15000 });
+        const livePersonal = await livePage.locator('#projTable table').evaluate((element) => ({
+          width: element.getBoundingClientRect().width,
+          columns: element.tHead.rows[0].cells.length
+        }));
+        assert.equal(livePersonal.width, 1050, 'Live personal table width');
+        assert.equal(livePersonal.columns, 3, 'Live personal table column count');
+        pass('live GitHub Pages: Personal results render at 1050px / 3 columns');
+
+        await livePage.setViewportSize({ width: 390, height: 844 });
+        await livePage.waitForTimeout(120);
+        const liveMobilePersonal = await livePage.evaluate(() => ({
+          viewport: window.innerWidth,
+          document: document.documentElement.scrollWidth,
+          client: document.querySelector('#projTable').clientWidth,
+          content: document.querySelector('#projTable').scrollWidth
+        }));
+        assert.ok(liveMobilePersonal.document <= liveMobilePersonal.viewport + 1,
+          'Live Personal table causes page-level overflow: ' + JSON.stringify(liveMobilePersonal));
+        assert.ok(liveMobilePersonal.content > liveMobilePersonal.client,
+          'Live Personal table is not locally scrollable');
+        pass('live GitHub Pages: Personal results stay in local scroll on 390px viewport');
+
+        await livePage.locator('#trackProfessional').click();
+        await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 15, { timeout: 15000 });
+        const liveMobileCommercial = await livePage.evaluate(() => ({
+          viewport: window.innerWidth,
+          document: document.documentElement.scrollWidth,
+          client: document.querySelector('#projTable').clientWidth,
+          content: document.querySelector('#projTable').scrollWidth
+        }));
+        assert.ok(liveMobileCommercial.document <= liveMobileCommercial.viewport + 1,
+          'Live Commercial table causes page-level overflow: ' + JSON.stringify(liveMobileCommercial));
+        assert.ok(liveMobileCommercial.content > liveMobileCommercial.client,
+          'Live Commercial table is not locally scrollable');
+        pass('live GitHub Pages: Commercial results stay in local scroll on 390px viewport');
       }
       await livePage.close();
     }
