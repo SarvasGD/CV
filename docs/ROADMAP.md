@@ -198,3 +198,11 @@
 - [x] Next/Prev arrows действительно сдвигают scrollLeft и возвращают исходное положение; карусельный код не изменялся.
 - [x] Результаты/Skills frame geometry, dimensions, mobile/wide viewports, RU/EN, sorting, active nav — пройдены.
 - [ ] Live Pages / Windows Vivaldi browser acceptance остаётся открытой.
+
+
+## Live GitHub Pages — первое подтверждение — 16.12.2026
+
+- [x] Run #8: опубликованная страница отвечает HTTP 200, RU render, Commercial results 1440 px, EN toggle и без runtime errors.
+- [x] Headless checkout в том же run: source17/17 + browser10/10.
+- [ ] Run #9 расширяет live проверку на Personal и mobile 390 px; ожидается.
+- [ ] Windows/Vivaldi реальный zoom остаётся открытой пользовательской средой.
