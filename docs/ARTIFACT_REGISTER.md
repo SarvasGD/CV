@@ -37,3 +37,5 @@
 - При изменении стадии сверяются `Статусы` и `Statuses EN`, а также критерии в README.
 - UI-компоненты и точки риска карусели описаны в README и ROADMAP; не создавать отдельную альтернативную реализацию стрелок.
 | Отчёт по шрифтам результатов | `docs/RESULTS_TABLE_FONT_REPORT.md` | Сравнение baseline/current по семейству, весу, кеглю и интервалам; выявленные font-face несоответствия. |
+
+| Source QA regression script | `scripts/qa-check.cjs` | Dependency-free checks для данных RU/EN, связей проектов, локальных картинок, геометрии таблицы, шрифтов и active-nav. |
