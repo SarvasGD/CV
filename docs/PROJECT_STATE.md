@@ -217,4 +217,9 @@ Active-nav исправлен: при прокрутке выбирается п
 
 ## Повторяемая QA-проверка — 16.12.2026
 
-Добавлен скрипт `scripts/qa-check.cjs` на Node.js built-ins, без npm-зависимостей. Запуск из корня репозитория: `node scripts/qa-check.cjs`. Он повторно проверяет структуру RU/EN и карточных данных, связи результатов и изображений, существование локальных обложек, 15/8 коллекции, уникальность, геометрию 1440/1050, font-face и сценарии active-nav. Файл синтаксически проверен; фактическое исполнение на checkout в текущей среде ещё не выполнено. Browser acceptance остаётся отдельно открытой.
+Добавлен скрипт `scripts/qa-check.cjs` на Node.js built-ins, без npm-зависимостей, и GitHub Actions workflow. Run [#1](https://github.com/SarvasGD/CV/actions/runs/49840479449) реально исполнил скрипт на checkout репозитория: `success`, 17/17 checks passed. Workflow переведён на actions v7 / Node24 после предупреждения о Node20 runtime. Live browser acceptance остаётся отдельно открытой.
+
+
+## Автоматическая source QA — 16.12.2026
+
+Run #1 GitHub Actions `CV source QA` завершился успешно (17/17). Проверены реальные файлы checkout: структура RU/EN, результаты и обложки, существование локальных изображений, отдельные коллекции 15/8, ID/названия, colgroup sums 1440/1050 px, рамка/фон, pinned fonts и сценарии active-nav. В workflow используются actions/checkout@v7, actions/setup-node@v7 и Node 24; повторный прогон после обновления actions ожидается. Browser acceptance опубликованной страницы не выполнена и остаётся незакрытой.
