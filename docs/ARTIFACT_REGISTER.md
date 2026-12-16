@@ -42,6 +42,6 @@
 
 | Automated source QA workflow | `.github/workflows/qa.yml` | GitHub Actions source regression on relevant source/data/image changes; runs `scripts/qa-check.cjs` and `scripts/browser-qa.cjs` on Ubuntu 24.04 / Node 24. |
 
-| Headless browser QA script | `scripts/browser-qa.cjs` | Playwright/Chromium runtime test: render, locale/collection changes, sorting, table geometry, carousel Next/Prev, mobile/wide viewports and navigation. |
+| Headless browser QA script | `scripts/browser-qa.cjs` | Playwright/Chromium runtime test: render, locale/collection changes, sorting, table geometry, carousel Next/Prev, mobile/wide viewports, navigation and optional published Pages smoke via `LIVE_CV_URL`. |
 
 | Browser QA workflow dependency | `.github/workflows/qa.yml` | Installs Playwright 1.66.0 and Chromium after source-level checks; no Playwright dependency is added to the site bundle. |
