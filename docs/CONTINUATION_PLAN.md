@@ -40,7 +40,7 @@
 | **2. Геометрия таблиц E1.2** | Контейнер и адаптивная раскладка обеих таблиц | **Уточнено 15.12.2026:** совпадают боковые границы внешней рамки `.wrap`, но не ширина самих таблиц. Восстановлены собственные размеры 1440 px / 8 колонок Commercial и 1050 px / 3 колонки Personal; colgroup и индивидуальные ширины колонок сохранены. Фон пустых боковых участков прозрачен. Live-визуальная проверка — пакет 5. |
 | **3. Статусы, ссылки и типографика** | Внутренние элементы ячеек результатов | **Source audit выполнен 15.12.2026:** текущие `badge()`, `.badge`, `.cellink`, `.rl-chip` и размеры шрифтов соответствуют контракту; исходник не требовал новых CSS-изменений. Live-визуальная проверка длинных статусов/ссылок остаётся в пакете 5. `.st` не менялась. |
 | **4. Навигация и ритм страницы** | Только навигация, интервалы секций и scrollbar | **Source audit выполнен 15.12.2026:** active-nav выбирает последний раздел, верхняя граница которого прошла marker; CSS scrollbar оформлен в палитре сайта, интервалы секций 52–64 px сохранены. Не менялись карусель и размеры карточек. Live-проверка Windows/Vivaldi и визуальная оценка ритма остаются в пакете 5. |
-| **5. Полная регрессия и приёмка** | Автоматическая source QA + live browser QA | **Автоматическая часть пройдена:** GitHub Actions run 49840479449, 17/17 checks passed на полноценном checkout (commit `6adf736`). Workflow обновлён до `actions/checkout@v7`, `actions/setup-node@v7`, Node 24; повторный прогон нового runtime отдельно подтверждается. **Остаётся:** browser/runtime acceptance опубликованной RU/EN страницы — desktop/mobile, обе коллекции/режима, сортировка, ссылки/статусы, active-nav, scrollbar, zoom 100% и 67–70%; не выдавать source QA за live acceptance. |
+| **5. Полная регрессия и приёмка** | Автоматическая source QA + live browser QA | **Автоматическая source QA пройдена:** два успешных GitHub Actions run (17/17 каждый); второй на Node 24 с обновлёнными actions v7. **Остаётся:** browser/runtime acceptance опубликованной RU/EN страницы — desktop/mobile, обе коллекции/режима, сортировка, ссылки/статусы, active-nav, scrollbar, zoom 100% и 67–70%. Источник/fixture проверки не подменяют live acceptance. |
 
 ## Реестр покрытия последнего списка замечаний владельца
 
@@ -166,3 +166,11 @@
 - [x] После первого прогона workflow обновлён на `actions/checkout@v7`, `actions/setup-node@v7` и Node 24 из-за предупреждения о Node 20 runtime прежних action versions.
 - [ ] Повторный запуск на v7/Node24 ещё ожидает подтверждения.
 - [ ] Live browser acceptance GitHub Pages остаётся незавершённой.
+
+
+## Итоги автоматической QA — 16.12.2026
+
+- [x] [Run #1](https://github.com/SarvasGD/CV/actions/runs/49840479449), commit `6adf736`: success, 17/17, Node 22.23.5.
+- [x] [Run #2](https://github.com/SarvasGD/CV/actions/runs/49840704404), commit `610ac49`: success, 17/17, Node 24.22.3; warnings о Node20 action runtime устранены обновлением до checkout/setup-node v7.
+- [x] Покрыты data mappings, local files, 15/8 split, unique IDs/names, colgroup sums 1440/1050, frame transparency, pinned font versions, status/link CSS и active-nav scenarios.
+- [ ] Live browser QA сайта остаётся незакрытой: Pages/raw origin недоступен из среды, реальный DOM/render и zoom не проверены.
