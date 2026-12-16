@@ -1,0 +1,35 @@
+name: CV source QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content.md'
+      - 'index.html'
+      - 'covers/**'
+      - 'scripts/qa-check.cjs'
+      - '.github/workflows/qa.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'content.md'
+      - 'index.html'
+      - 'covers/**'
+      - 'scripts/qa-check.cjs'
+      - '.github/workflows/qa.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  source-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate portfolio data and source contracts
+        run: node scripts/qa-check.cjs
