@@ -238,3 +238,8 @@ GitHub Actions [run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497)
 ## Повторная браузерная регрессия — 16.12.2026
 
 [GitHub Actions run #6](https://github.com/SarvasGD/CV/actions/runs/49843619246) прошёл на Ubuntu 24.04 / Node24: source QA 17/17, headless Chromium 10/10. Дополнительно к предыдущему прогону проверено реальное действие стрелок карусели Next/Prev: лента сдвигается на следующую страницу и возвращается к исходному scrollLeft. Повторно проверены RU/EN, Commercial/Personal, sorting, геометрия матриц/рамки, mobile390, wide CSS viewport, active nav и отсутствие Render error/pageerror. Live GitHub Pages и пользовательская среда Windows/Vivaldi с реальным zoom всё ещё не подтверждены.
+
+
+## Live GitHub Pages smoke — 16.12.2026
+
+GitHub Actions [run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775) успешно открыл опубликованный `https://sarvasgd.github.io/CV/` из runner: HTTP 200, initial RU, Commercial results width 1440 px, EN switch, без runtime errors. Тот же run подтвердил checkout QA 17/17 + Chromium 10/10. Live проверка расширена до Personal/mobile 390 px в run #9, результат ожидается. Это первая проверка опубликованной среды; пользовательский Windows/Vivaldi и физический zoom 100%/67–70% пока остаются отдельными.
