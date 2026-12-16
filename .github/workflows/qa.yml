@@ -8,6 +8,7 @@ on:
       - 'index.html'
       - 'covers/**'
       - 'scripts/qa-check.cjs'
+      - 'scripts/browser-qa.cjs'
       - '.github/workflows/qa.yml'
   pull_request:
     branches: [main]
@@ -33,3 +34,11 @@ jobs:
           node-version: 24
       - name: Validate portfolio data and source contracts
         run: node scripts/qa-check.cjs
+      - name: Install Playwright and Chromium
+        run: |
+          mkdir -p "$RUNNER_TEMP/cv-qa"
+          npm install --prefix "$RUNNER_TEMP/cv-qa" --no-save --no-package-lock playwright@1.66.0
+          echo "PLAYWRIGHT_MODULE=$RUNNER_TEMP/cv-qa/node_modules/playwright" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/cv-qa/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Run headless browser smoke tests
+        run: node scripts/browser-qa.cjs
