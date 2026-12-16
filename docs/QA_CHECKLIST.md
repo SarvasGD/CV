@@ -280,3 +280,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Workflow `actions/checkout@v7`, `actions/setup-node@v7`; предупреждение о Node20 runtime устранено.
 - [x] Скрипт проверил наличие всех локальных обложек в реальном GitHub checkout, оба языка, mappings, уникальность, колонки, pinned font versions, CSS contracts и active-nav mock scenarios.
 - [ ] Live browser acceptance опубликованного сайта не выполнена: URL недоступен в текущей среде. Остаётся проверить реальное отображение, responsive/zoom, сортировку, ссылки, статусы, навигацию и scroll.
+
+
+## Headless Chromium QA — 16.12.2026
+
+- [x] Добавлен `scripts/browser-qa.cjs`; тесты выполняются на полном статическом checkout через локальный HTTP-сервер.
+- [x] Проверки: initial RU render; 15 commercial / 8 personal; внешняя рамка сравнивается с `#skillsTable`; ширины 1440/1050 и 8/3 колонок; sorting; EN localization; mobile 390 px без page-level overflow при локальном scroll; wide viewport; active nav; отсутствие Render error/pageerror.
+- [x] В workflow добавлены Playwright 1.66.0, установка Chromium и запуск browser script.
+- [ ] Headless browser run нового workflow ожидает результата.
+- [ ] Live Pages URL по-прежнему недоступен из текущего просмотра; опубликованная среда не принята.
