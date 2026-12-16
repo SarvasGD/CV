@@ -167,3 +167,10 @@
 - [x] Проверки охватывают RU/EN, maps, covers existence, коллекции, уникальность, geometry, font faces and active-nav.
 - [x] Workflow обновлён на `actions/checkout@v7`, `actions/setup-node@v7`, Node24.
 - [ ] Browser acceptance GitHub Pages остаётся открытой.
+
+
+## Результат пакета 5 — автоматическая часть — 16.12.2026
+
+- [x] Source QA script запущен дважды в GitHub Actions на реальном checkout: run #1 и run #2 — по 17/17 checks passed.
+- [x] Обновлены actions до v7 и Node 24; второй прогон подтверждён.
+- [ ] Live browser acceptance на сайте остаётся открытой; не закрывать этот пункт по CI/source checks.
