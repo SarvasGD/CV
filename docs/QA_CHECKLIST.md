@@ -252,3 +252,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Суммы colgroup: 1440 px для 8 коммерческих колонок и 1050 px для 3 личных колонок.
 - [x] `updateActiveNav()` выполнен с подставной геометрией секций: Projects в начале, gap после Projects, переход к Skills, переход к Experience и Contacts внизу. В каждом случае выбран ровно один правильный пункт, `.active` и `aria-current=location` согласованы.
 - [ ] Эти проверки не заменяют browser acceptance опубликованной страницы.
+
+
+## Повторяемый QA-скрипт — 16.12.2026
+
+- [x] Добавлен dependency-free `scripts/qa-check.cjs`; запускается командой `node scripts/qa-check.cjs` из корня репозитория.
+- [x] В скрипт входят проверки RU/EN, сопоставления проектов и результатов/обложек (с учётом алиасов), наличия локальных файлов изображений, уникальности ID/названий, разделения 15/8, сумм колонок, геометрии внешней рамки, версий font CDN и CSS-контрактов статусов/ссылок.
+- [x] Добавлены тестовые сценарии `updateActiveNav()` для Projects, промежутка между секциями, переходов Skills/Experience и нижнего Contacts.
+- [x] Исходник скрипта синтаксически проверен. Его выполнение из настоящего checkout ещё не сделано в этой среде: локальный репозиторий не смонтирован, а GitHub Pages/raw GitHub не разрешаются DNS.
+- [ ] Выполнить `node scripts/qa-check.cjs` после `git pull` на локальном checkout; его вывод — дополнительный источник, не live browser acceptance.
