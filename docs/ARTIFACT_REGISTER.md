@@ -41,3 +41,7 @@
 | Source QA regression script | `scripts/qa-check.cjs` | Dependency-free checks для данных RU/EN, связей проектов, локальных картинок, геометрии таблицы, шрифтов и active-nav. |
 
 | Automated source QA workflow | `.github/workflows/qa.yml` | GitHub Actions source regression on relevant source/data/image changes; runs `scripts/qa-check.cjs` on Node 24. |
+
+| Headless browser QA script | `scripts/browser-qa.cjs` | Playwright/Chromium runtime test: render, locale/collection changes, sorting, geometry, mobile/wide viewports and navigation. |
+
+| Browser QA workflow dependency | `.github/workflows/qa.yml` | Installs Playwright 1.66.0 and Chromium after source-level checks; no Playwright dependency is added to the site bundle. |
