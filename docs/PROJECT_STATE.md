@@ -217,7 +217,7 @@ Active-nav исправлен: при прокрутке выбирается п
 
 ## Повторяемая QA-проверка — 16.12.2026
 
-Добавлен скрипт `scripts/qa-check.cjs` на Node.js built-ins, без npm-зависимостей, и GitHub Actions workflow. Run [#1](https://github.com/SarvasGD/CV/actions/runs/49840479449) реально исполнил скрипт на checkout репозитория: `success`, 17/17 checks passed. Workflow переведён на actions v7 / Node24 после предупреждения о Node20 runtime. Live browser acceptance остаётся отдельно открытой.
+Добавлен скрипт `scripts/qa-check.cjs` на Node.js built-ins, без npm-зависимостей, и GitHub Actions workflow. Два прогона реально исполнили скрипт на checkout репозитория: [#1](https://github.com/SarvasGD/CV/actions/runs/49840479449) — 17/17 на Node 22.23.5; [#2](https://github.com/SarvasGD/CV/actions/runs/49840704404) — 17/17 на Node 24.22.3. Workflow использует actions v7, предупреждение Node20 runtime устранено. Live browser acceptance остаётся отдельно открытой.
 
 
 ## Автоматическая source QA — 16.12.2026
