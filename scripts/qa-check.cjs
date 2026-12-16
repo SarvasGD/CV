@@ -3,7 +3,7 @@
 
 /*
  * Dependency-free source QA for the static CV site.
- * Run from the repository root: node scripts/qa-check.mjs
+ * Run from the repository root: node scripts/qa-check.cjs
  * This validates source/data contracts; it is not a substitute for live browser QA.
  */
 const fs = require('node:fs');
