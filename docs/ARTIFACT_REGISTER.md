@@ -39,3 +39,5 @@
 | Отчёт по шрифтам результатов | `docs/RESULTS_TABLE_FONT_REPORT.md` | Сравнение baseline/current по семейству, весу, кеглю и интервалам; выявленные font-face несоответствия. |
 
 | Source QA regression script | `scripts/qa-check.cjs` | Dependency-free checks для данных RU/EN, связей проектов, локальных картинок, геометрии таблицы, шрифтов и active-nav. |
+
+| Automated source QA workflow | `.github/workflows/qa.yml` | GitHub Actions source regression on relevant source/data/image changes; runs `scripts/qa-check.cjs` on Node 24. |
