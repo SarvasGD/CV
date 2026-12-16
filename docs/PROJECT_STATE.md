@@ -223,3 +223,8 @@ Active-nav исправлен: при прокрутке выбирается п
 ## Автоматическая source QA — 16.12.2026
 
 Run #1 GitHub Actions `CV source QA` завершился успешно (17/17). Проверены реальные файлы checkout: структура RU/EN, результаты и обложки, существование локальных изображений, отдельные коллекции 15/8, ID/названия, colgroup sums 1440/1050 px, рамка/фон, pinned fonts и сценарии active-nav. В workflow используются actions/checkout@v7, actions/setup-node@v7 и Node 24; повторный прогон после обновления actions ожидается. Browser acceptance опубликованной страницы не выполнена и остаётся незакрытой.
+
+
+## Headless browser QA — 16.12.2026
+
+Добавлен `scripts/browser-qa.cjs` — browser smoke test для реального local checkout сайта с Chromium: RU/EN, Commercial/Personal, gallery/table modes, sorting, геометрия результатов, локальный горизонтальный scroll на узком экране, wide CSS viewport, active-nav и отсутствие Render error. GitHub Actions устанавливает Playwright 1.66.0 и Chromium; первый прогон нового browser job ещё ожидает результата. Live опубликованная GitHub Pages страница остаётся отдельной незавершённой проверкой.
