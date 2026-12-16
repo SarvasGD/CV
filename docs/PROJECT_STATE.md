@@ -233,3 +233,8 @@ Run #1 GitHub Actions `CV source QA` завершился успешно (17/17)
 ## Результат browser QA — 16.12.2026
 
 GitHub Actions [run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497) успешно выполнил два слоя проверки на checkout из main: source QA 17/17 и Chromium browser QA 9/9. Реально отрисованы RU/EN, обе коллекции и режимы, сортировка; измерены матрицы Commercial 1440 px и Personal 1050 px, проверено совпадение внешней рамки с Skills, локальная горизонтальная прокрутка на 390 px, широкий CSS viewport, active nav и отсутствие JS/Render errors. Runner закреплён на Ubuntu 24.04 / Node24. Это browser QA локального checkout в CI, не опубликованной GitHub Pages; live Pages + Windows/Vivaldi real zoom остаются открытыми.
+
+
+## Повторная браузерная регрессия — 16.12.2026
+
+[GitHub Actions run #6](https://github.com/SarvasGD/CV/actions/runs/49843619246) прошёл на Ubuntu 24.04 / Node24: source QA 17/17, headless Chromium 10/10. Дополнительно к предыдущему прогону проверено реальное действие стрелок карусели Next/Prev: лента сдвигается на следующую страницу и возвращается к исходному scrollLeft. Повторно проверены RU/EN, Commercial/Personal, sorting, геометрия матриц/рамки, mobile390, wide CSS viewport, active nav и отсутствие Render error/pageerror. Live GitHub Pages и пользовательская среда Windows/Vivaldi с реальным zoom всё ещё не подтверждены.
