@@ -192,3 +192,12 @@
 - [x] Исправлено ложное условие первого browser run: сайт намеренно держит скрытую подсказку внутри `#err`; проверяется видимость error box, а не пустота текста.
 - [x] Workflow закреплён на Ubuntu 24.04, actions v7 и Node24; paths для `push`/`pull_request` синхронизированы.
 - [ ] Live GitHub Pages acceptance остаётся открытой: публикация недоступна для прямого просмотра в этой среде, а headless test загружает checkout, не Pages URL.
+
+
+## Повторная browser QA с проверкой карусели — 16.12.2026
+
+- [x] [Run #6](https://github.com/SarvasGD/CV/actions/runs/49843619246), commit `d739a58ddb44a7649f29e8cedfb2add3da205463`, Ubuntu 24.04 / Node 24.22.3 — `success`.
+- [x] Source QA: **17/17**.
+- [x] Headless Chromium: **10/10**; добавлен явный тест стрелок карусели: `#slNext` сдвигает `.pages`, `#slPrev` возвращает scrollLeft к исходному значению.
+- [x] Остальные проверки повторно прошли: RU/EN, обе коллекции, sorting, 1440/1050, outer frame, transparent side fill, 390 px local scroll, wide CSS viewport, active-nav и отсутствие JS/Render error.
+- [ ] Live Pages acceptance и Windows/Vivaldi реальный zoom остаются единственными крупными пунктами визуальной приёмки.
