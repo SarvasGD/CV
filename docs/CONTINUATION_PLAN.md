@@ -40,7 +40,7 @@
 | **2. Геометрия таблиц E1.2** | Контейнер и адаптивная раскладка обеих таблиц | **Уточнено 15.12.2026:** совпадают боковые границы внешней рамки `.wrap`, но не ширина самих таблиц. Восстановлены собственные размеры 1440 px / 8 колонок Commercial и 1050 px / 3 колонки Personal; colgroup и индивидуальные ширины колонок сохранены. Фон пустых боковых участков прозрачен. Live-визуальная проверка — пакет 5. |
 | **3. Статусы, ссылки и типографика** | Внутренние элементы ячеек результатов | **Source audit выполнен 15.12.2026:** текущие `badge()`, `.badge`, `.cellink`, `.rl-chip` и размеры шрифтов соответствуют контракту; исходник не требовал новых CSS-изменений. Live-визуальная проверка длинных статусов/ссылок остаётся в пакете 5. `.st` не менялась. |
 | **4. Навигация и ритм страницы** | Только навигация, интервалы секций и scrollbar | **Source audit выполнен 15.12.2026:** active-nav выбирает последний раздел, верхняя граница которого прошла marker; CSS scrollbar оформлен в палитре сайта, интервалы секций 52–64 px сохранены. Не менялись карусель и размеры карточек. Live-проверка Windows/Vivaldi и визуальная оценка ритма остаются в пакете 5. |
-| **5. Полная регрессия и приёмка** | Автоматическая source QA + headless Chromium QA + live Pages acceptance | **CI checkout QA пройдена:** два source run по 17/17; headless Chromium run #5 — 17/17 source + 9/9 browser checks. Проверены RU/EN, обе коллекции, сортировка, геометрия матриц/рамки, mobile 390 px, wide CSS viewport, active-nav, отсутствие JS/Render errors. **Остаётся:** визуальная приёмка именно опубликованной GitHub Pages версии и реальный Vivaldi/Windows zoom 100%/67–70%. |
+| **5. Полная регрессия и приёмка** | Source QA + headless Chromium + live GitHub Pages | **CI/live smoke пройдена:** run #9 — 17/17 source, 16/16 browser/live checks на Ubuntu 24.04 / Node24. Проверены checkout и опубликованный URL: RU/EN, обе коллекции, sorting, 1440/1050, рамка и transparent side fill, карусель Next/Prev на checkout, mobile390 без page-level overflow на live Pages, active-nav и отсутствие runtime errors. **Остаётся:** реальный пользовательский Windows/Vivaldi zoom 100%/67–70% и финальная визуальная оценка шрифтов/длинных ячеек в браузере пользователя. |
 
 ## Реестр покрытия последнего списка замечаний владельца
 
@@ -191,7 +191,8 @@
 - [x] Headless Chromium: **9/9 checks passed** — initial RU; Commercial 1440/8; Personal 1050/3; sorting; EN + both collections; mobile 390 px local table scroll without page overflow; wide CSS viewport with aligned outer frame; active Skills/Contacts navigation; no pageerror/Render error.
 - [x] Исправлено ложное условие первого browser run: сайт намеренно держит скрытую подсказку внутри `#err`; проверяется видимость error box, а не пустота текста.
 - [x] Workflow закреплён на Ubuntu 24.04, actions v7 и Node24; paths для `push`/`pull_request` синхронизированы.
-- [ ] Live GitHub Pages acceptance остаётся открытой: публикация недоступна для прямого просмотра в этой среде, а headless test загружает checkout, не Pages URL.
+- [x] Live GitHub Pages smoke подтверждена run #9: опубликованный URL вернул HTTP 200 и прошёл RU/EN, таблицы Commercial/Personal и mobile390.
+- [ ] Пользовательская Windows/Vivaldi visual acceptance и реальный zoom 100%/67–70% остаются открытыми.
 
 
 ## Повторная browser QA с проверкой карусели — 16.12.2026
@@ -200,7 +201,8 @@
 - [x] Source QA: **17/17**.
 - [x] Headless Chromium: **10/10**; добавлен явный тест стрелок карусели: `#slNext` сдвигает `.pages`, `#slPrev` возвращает scrollLeft к исходному значению.
 - [x] Остальные проверки повторно прошли: RU/EN, обе коллекции, sorting, 1440/1050, outer frame, transparent side fill, 390 px local scroll, wide CSS viewport, active-nav и отсутствие JS/Render error.
-- [ ] Live Pages acceptance и Windows/Vivaldi реальный zoom остаются единственными крупными пунктами визуальной приёмки.
+- [x] Live Pages проверена run #9; опубликованная страница ответила HTTP 200 и прошла расширенные live assertions.
+- [ ] Windows/Vivaldi и реальный browser zoom 100%/67–70% остаются единственным крупным пунктом владельческой визуальной приёмки.
 
 
 ## Live GitHub Pages smoke — 16.12.2026
@@ -208,5 +210,14 @@
 - [x] [Run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775) достиг опубликованного сайта: HTTP 200, initial RU render; коммерческие результаты 1440 px; переключение на EN и отсутствие runtime errors. Это первая live Pages-проверка из GitHub Actions runner.
 - [x] Headless checkout suite в том же run: source 17/17 + browser 10/10.
 - [x] Расширен live test: дополнительно проверить Personal 1050 px / 3 колонки и mobile 390 px без page-level overflow для обеих коллекций.
-- [ ] Расширенный live Pages прогон #9 ожидает результата.
+- [x] Расширенный live Pages прогон #9: **16/16 browser/live checks passed**, включены Personal 1050 px / 3 колонки и mobile 390 px local scroll для обеих коллекций.
 - [ ] Windows/Vivaldi и реальный zoom 100%/67–70% пользователя остаются отдельным пунктом.
+
+
+## Расширенная live Pages QA — run #9 — 16.12.2026
+
+- [x] [Run #9](https://github.com/SarvasGD/CV/actions/runs/49844792209), commit `3a5b21fa1e39c44e9ab58404e2aef0eae84012b3`, Ubuntu 24.04 / Node24 — success.
+- [x] Source QA: 17/17.
+- [x] Checkout Chromium: 10/10 (включая карусель Next/Prev).
+- [x] Live published Pages: HTTP 200, RU render, Commercial 1440 px, EN localization, Personal 1050 px / 3 columns, mobile390 local scrolling for both collections, no page-level horizontal overflow and no runtime errors; browser total 16/16.
+- [ ] User-owned Windows/Vivaldi and actual zoom 100%/67–70% not executed in CI; retain as owner visual acceptance.
