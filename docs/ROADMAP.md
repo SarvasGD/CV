@@ -158,3 +158,12 @@
 - [x] Табличные сетки проверены: 8 колонок = 1440 px, 3 колонки = 1050 px; рамка `.wrap` общая, контентная ширина независимая.
 - [x] `updateActiveNav()` проверен на последовательных состояниях mock viewport.
 - [ ] Live Pages/browser QA остаётся открытой из-за недоступности сайта из среды выполнения.
+
+
+## Автоматическая QA — 16.12.2026
+
+- [x] Созданы `scripts/qa-check.cjs` и `.github/workflows/qa.yml`.
+- [x] Первый прогон GitHub Actions: [run #1](https://github.com/SarvasGD/CV/actions/runs/49840479449), `success`, 17/17.
+- [x] Проверки охватывают RU/EN, maps, covers existence, коллекции, уникальность, geometry, font faces and active-nav.
+- [x] Workflow обновлён на `actions/checkout@v7`, `actions/setup-node@v7`, Node24.
+- [ ] Browser acceptance GitHub Pages остаётся открытой.
