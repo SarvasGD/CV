@@ -317,3 +317,13 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] В том же run локальный checkout: source QA 17/17, browser QA 10/10.
 - [x] Live suite расширена для Personal 1050 px / 3 columns и mobile 390 px local scroll on both collections; новый run #9 ожидается.
 - [ ] Реальное отображение в пользовательском Windows/Vivaldi и zoom 100%/67–70% не проверено.
+
+
+## Расширенная live Pages приёмка — run #9 — 16.12.2026
+
+- [x] [GitHub Actions run #9](https://github.com/SarvasGD/CV/actions/runs/49844792209): Ubuntu 24.04 / Node 24.22.3, `success`.
+- [x] Source QA: **17/17**.
+- [x] Local checkout Chromium: 10/10 — render, gallery arrows, Commercial/Personal, sorting, RU/EN, table geometry, responsive overflow, active-nav, no runtime error.
+- [x] Published GitHub Pages Chromium: **6 live assertions** — HTTP 200 / RU, Commercial 1440 px, EN/no runtime errors, Personal 1050 px / 3 columns, Personal mobile390 local scroll/no page overflow, Commercial mobile390 local scroll/no page overflow.
+- [x] Overall browser log: **16/16 checks passed** (10 checkout + 6 live).
+- [ ] Owner environment check remains: Vivaldi/Windows, actual zoom 100% and 67–70%, visual assessment of line wrapping/badges/font weight and screenshots.
