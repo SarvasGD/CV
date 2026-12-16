@@ -271,3 +271,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Workflow обновлён после run #1: checkout v7, setup-node v7, Node 24, чтобы убрать предупреждение о Node 20 runtime.
 - [ ] Подтвердить повторный прогон на новых версиях actions.
 - [ ] Live browser acceptance сайта в Chromium/Vivaldi и RU/EN остаётся открытой; source QA её не подменяет.
+
+
+## Финальная source QA — 16.12.2026
+
+- [x] GitHub Actions run #1: [17/17 PASS](https://github.com/SarvasGD/CV/actions/runs/49840479449), Node 22.23.5.
+- [x] GitHub Actions run #2 после обновления workflow: [17/17 PASS](https://github.com/SarvasGD/CV/actions/runs/49840704404), Node 24.22.3.
+- [x] Workflow `actions/checkout@v7`, `actions/setup-node@v7`; предупреждение о Node20 runtime устранено.
+- [x] Скрипт проверил наличие всех локальных обложек в реальном GitHub checkout, оба языка, mappings, уникальность, колонки, pinned font versions, CSS contracts и active-nav mock scenarios.
+- [ ] Live browser acceptance опубликованного сайта не выполнена: URL недоступен в текущей среде. Остаётся проверить реальное отображение, responsive/zoom, сортировку, ссылки, статусы, навигацию и scroll.
