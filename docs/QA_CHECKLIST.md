@@ -289,3 +289,12 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] В workflow добавлены Playwright 1.66.0, установка Chromium и запуск browser script.
 - [ ] Headless browser run нового workflow ожидает результата.
 - [ ] Live Pages URL по-прежнему недоступен из текущего просмотра; опубликованная среда не принята.
+
+
+## Headless Chromium run #5 — 16.12.2026
+
+- [x] [GitHub Actions run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497) завершился success на Ubuntu 24.04 / Node 24.22.3.
+- [x] Source QA: 17/17.
+- [x] Browser QA: 9/9 — RU render; 1440 px Commercial / 8 columns; 1050 px Personal / 3 columns; aligned outer frame with Skills table; transparent side fill; sorting; EN localization; both collections; mobile390 local scrolling with no page overflow; wide CSS viewport; active Skills/Contacts nav; no pageerrors or visible Render error.
+- [x] Первый browser harness failure был в тестовом assertion: он требовал пустого текста `#err`, хотя сайт штатно заполняет скрытую подсказку. Проверка исправлена на `isVisible() === false`; сам UI не менялся по этому сигналу.
+- [ ] Не смешивать headless local-checkout acceptance с live GitHub Pages acceptance. Открыто проверить опубликованный URL, Windows/Vivaldi и фактический browser zoom.
