@@ -13,6 +13,8 @@ const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 
 const root = process.cwd();
+const artifactsDir = path.join(root, '.qa-artifacts');
+fs.mkdirSync(artifactsDir, { recursive: true });
 const mime = {
   '.html': 'text/html; charset=utf-8',
   '.md': 'text/markdown; charset=utf-8',
@@ -250,11 +252,13 @@ async function main() {
         assert.equal(liveResponse.status(), 200, 'Live Pages HTTP status');
         await livePage.waitForFunction(() => document.querySelectorAll('#nav a').length >= 5 && document.querySelectorAll('#pages .card').length > 0, undefined, { timeout: 20000 });
         assert.equal(await livePage.locator('#err').isVisible(), false, 'Live RU page shows error box');
+        await livePage.screenshot({ path: path.join(artifactsDir, 'live-gallery-ru-desktop.png') });
         pass('live GitHub Pages: HTTP 200 and initial RU render');
         await livePage.locator('#vTable').click();
         await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 15, { timeout: 15000 });
         const liveWidth = await livePage.locator('#projTable table').evaluate((element) => element.getBoundingClientRect().width);
         assert.equal(liveWidth, 1440, 'Live commercial table width');
+        await livePage.locator('#projTable').screenshot({ path: path.join(artifactsDir, 'live-commercial-results-desktop.png') });
         pass('live GitHub Pages: commercial results render at 1440px');
         await livePage.locator('#langBtn').click();
         await livePage.waitForFunction(() => document.documentElement.lang === 'en', undefined, { timeout: 15000 });
@@ -273,6 +277,7 @@ async function main() {
         }));
         assert.equal(livePersonal.width, 1050, 'Live personal table width');
         assert.equal(livePersonal.columns, 3, 'Live personal table column count');
+        await livePage.locator('#projTable').screenshot({ path: path.join(artifactsDir, 'live-personal-results-desktop.png') });
         pass('live GitHub Pages: Personal results render at 1050px / 3 columns');
 
         await livePage.setViewportSize({ width: 390, height: 844 });
@@ -287,6 +292,7 @@ async function main() {
           'Live Personal table causes page-level overflow: ' + JSON.stringify(liveMobilePersonal));
         assert.ok(liveMobilePersonal.content > liveMobilePersonal.client,
           'Live Personal table is not locally scrollable');
+        await livePage.locator('#projTable').screenshot({ path: path.join(artifactsDir, 'live-personal-results-mobile.png') });
         pass('live GitHub Pages: Personal results stay in local scroll on 390px viewport');
 
         await livePage.locator('#trackProfessional').click();
@@ -301,6 +307,7 @@ async function main() {
           'Live Commercial table causes page-level overflow: ' + JSON.stringify(liveMobileCommercial));
         assert.ok(liveMobileCommercial.content > liveMobileCommercial.client,
           'Live Commercial table is not locally scrollable');
+        await livePage.locator('#projTable').screenshot({ path: path.join(artifactsDir, 'live-commercial-results-mobile.png') });
         pass('live GitHub Pages: Commercial results stay in local scroll on 390px viewport');
       }
       await livePage.close();
