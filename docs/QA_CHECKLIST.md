@@ -261,3 +261,13 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Добавлены тестовые сценарии `updateActiveNav()` для Projects, промежутка между секциями, переходов Skills/Experience и нижнего Contacts.
 - [x] Исходник скрипта синтаксически проверен. Его выполнение из настоящего checkout ещё не сделано в этой среде: локальный репозиторий не смонтирован, а GitHub Pages/raw GitHub не разрешаются DNS.
 - [ ] Выполнить `node scripts/qa-check.cjs` после `git pull` на локальном checkout; его вывод — дополнительный источник, не live browser acceptance.
+
+
+## GitHub Actions source QA — 16.12.2026
+
+- [x] Workflow `CV source QA` создан; checkout репозитория выполняется в GitHub Actions, без локального checkout пользователя.
+- [x] Run [#1](https://github.com/SarvasGD/CV/actions/runs/49840479449), commit `6adf7363171a1f30498813840d1342c962f1bda8`: `success`, **17/17 checks passed**.
+- [x] Лог содержит PASS по 6 группам для RU и EN (23 проекта/результата/изображения, уникальные ID/имена, 15/8, mappings, local image existence) и 5 общим группам геометрии, font faces/versions, status/link layout, active-nav.
+- [x] Workflow обновлён после run #1: checkout v7, setup-node v7, Node 24, чтобы убрать предупреждение о Node 20 runtime.
+- [ ] Подтвердить повторный прогон на новых версиях actions.
+- [ ] Live browser acceptance сайта в Chromium/Vivaldi и RU/EN остаётся открытой; source QA её не подменяет.
