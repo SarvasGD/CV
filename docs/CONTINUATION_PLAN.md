@@ -40,7 +40,7 @@
 | **2. Геометрия таблиц E1.2** | Контейнер и адаптивная раскладка обеих таблиц | **Уточнено 15.12.2026:** совпадают боковые границы внешней рамки `.wrap`, но не ширина самих таблиц. Восстановлены собственные размеры 1440 px / 8 колонок Commercial и 1050 px / 3 колонки Personal; colgroup и индивидуальные ширины колонок сохранены. Фон пустых боковых участков прозрачен. Live-визуальная проверка — пакет 5. |
 | **3. Статусы, ссылки и типографика** | Внутренние элементы ячеек результатов | **Source audit выполнен 15.12.2026:** текущие `badge()`, `.badge`, `.cellink`, `.rl-chip` и размеры шрифтов соответствуют контракту; исходник не требовал новых CSS-изменений. Live-визуальная проверка длинных статусов/ссылок остаётся в пакете 5. `.st` не менялась. |
 | **4. Навигация и ритм страницы** | Только навигация, интервалы секций и scrollbar | **Source audit выполнен 15.12.2026:** active-nav выбирает последний раздел, верхняя граница которого прошла marker; CSS scrollbar оформлен в палитре сайта, интервалы секций 52–64 px сохранены. Не менялись карусель и размеры карточек. Live-проверка Windows/Vivaldi и визуальная оценка ритма остаются в пакете 5. |
-| **5. Полная регрессия и приёмка** | Автоматическая source QA + live browser QA | **Автоматическая source QA пройдена:** два успешных GitHub Actions run (17/17 каждый); второй на Node 24 с обновлёнными actions v7. **Остаётся:** browser/runtime acceptance опубликованной RU/EN страницы — desktop/mobile, обе коллекции/режима, сортировка, ссылки/статусы, active-nav, scrollbar, zoom 100% и 67–70%. Источник/fixture проверки не подменяют live acceptance. |
+| **5. Полная регрессия и приёмка** | Автоматическая source QA + headless Chromium QA + live Pages acceptance | **CI checkout QA пройдена:** два source run по 17/17; headless Chromium run #5 — 17/17 source + 9/9 browser checks. Проверены RU/EN, обе коллекции, сортировка, геометрия матриц/рамки, mobile 390 px, wide CSS viewport, active-nav, отсутствие JS/Render errors. **Остаётся:** визуальная приёмка именно опубликованной GitHub Pages версии и реальный Vivaldi/Windows zoom 100%/67–70%. |
 
 ## Реестр покрытия последнего списка замечаний владельца
 
@@ -182,3 +182,13 @@
 - [x] Workflow обновлён: устанавливает Playwright 1.66.0 + Chromium и исполняет browser smoke после source QA; не требует npm-зависимостей в самом проекте.
 - [ ] Первый headless browser run для commit `b2fb78f` ещё не получен; результаты проверять до объявления pass/fail.
 - [ ] Отдельная live GitHub Pages acceptance остаётся открытой до доступности опубликованного URL или эквивалентной CI-проверки опубликованной среды.
+
+
+## Результат headless Chromium QA — 16.12.2026
+
+- [x] [Run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497), commit `9131e154caac91bb99ca36c322ef08f537379f18`, runner Ubuntu 24.04, Node 24.22.3 — `success`.
+- [x] Source QA: **17/17 checks passed**.
+- [x] Headless Chromium: **9/9 checks passed** — initial RU; Commercial 1440/8; Personal 1050/3; sorting; EN + both collections; mobile 390 px local table scroll without page overflow; wide CSS viewport with aligned outer frame; active Skills/Contacts navigation; no pageerror/Render error.
+- [x] Исправлено ложное условие первого browser run: сайт намеренно держит скрытую подсказку внутри `#err`; проверяется видимость error box, а не пустота текста.
+- [x] Workflow закреплён на Ubuntu 24.04, actions v7 и Node24; paths для `push`/`pull_request` синхронизированы.
+- [ ] Live GitHub Pages acceptance остаётся открытой: публикация недоступна для прямого просмотра в этой среде, а headless test загружает checkout, не Pages URL.
