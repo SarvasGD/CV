@@ -42,4 +42,6 @@ jobs:
           echo "PLAYWRIGHT_MODULE=$RUNNER_TEMP/cv-qa/node_modules/playwright" >> "$GITHUB_ENV"
           "$RUNNER_TEMP/cv-qa/node_modules/.bin/playwright" install --with-deps chromium
       - name: Run headless browser smoke tests
+        env:
+          LIVE_CV_URL: https://sarvasgd.github.io/CV/
         run: node scripts/browser-qa.cjs
