@@ -195,7 +195,7 @@
 
 ## Пакет 2 — E1.2 — 15.12.2026
 
-Внешняя рамка результатов находится внутри того же `.wrap`, что и таблица «Навыки и кейсы», поэтому совпадают боковые границы рамок. Сами таблицы сохраняют отдельные размеры: Commercial 1440 px / 8 колонок и Personal 1050 px / 3 колонки; colgroup и суммы ширин 1440/1050 сохранены. Боковая заливка рамки прозрачная. Опубликованная страница пока не проверена визуально: GitHub Pages недоступен из текущей среды; live browser QA остаётся открытой задачей.
+Внешняя рамка результатов находится внутри того же `.wrap`, что и таблица «Навыки и кейсы», поэтому совпадают боковые границы рамок. Сами таблицы сохраняют отдельные размеры: Commercial 1440 px / 8 колонок и Personal 1050 px / 3 колонки; colgroup и суммы ширин 1440/1050 сохранены. Боковая заливка рамки прозрачная. Позже опубликованная страница была доступна из GitHub Actions runner: run #9 проверил HTTP200, RU/EN, Commercial/Personal 1440/1050 px и mobile390 local scroll. Это подтверждает live DOM/layout smoke; пользовательская Vivaldi/Windows visual QA и реальный zoom остаются открытыми.
 
 
 ## Пакет 4 — навигация и ритм — 15.12.2026
@@ -237,9 +237,14 @@ GitHub Actions [run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497)
 
 ## Повторная браузерная регрессия — 16.12.2026
 
-[GitHub Actions run #6](https://github.com/SarvasGD/CV/actions/runs/49843619246) прошёл на Ubuntu 24.04 / Node24: source QA 17/17, headless Chromium 10/10. Дополнительно к предыдущему прогону проверено реальное действие стрелок карусели Next/Prev: лента сдвигается на следующую страницу и возвращается к исходному scrollLeft. Повторно проверены RU/EN, Commercial/Personal, sorting, геометрия матриц/рамки, mobile390, wide CSS viewport, active nav и отсутствие Render error/pageerror. Live GitHub Pages и пользовательская среда Windows/Vivaldi с реальным zoom всё ещё не подтверждены.
+[GitHub Actions run #6](https://github.com/SarvasGD/CV/actions/runs/49843619246) прошёл на Ubuntu 24.04 / Node24: source QA 17/17, headless Chromium 10/10. Дополнительно к предыдущему прогону проверено реальное действие стрелок карусели Next/Prev: лента сдвигается на следующую страницу и возвращается к исходному scrollLeft. Повторно проверены RU/EN, Commercial/Personal, sorting, геометрия матриц/рамки, mobile390, wide CSS viewport, active nav и отсутствие Render error/pageerror. Live Pages теперь подтверждена run #9; пользовательская Windows/Vivaldi среда и реальный zoom 100%/67–70% ещё не проверены.
 
 
 ## Live GitHub Pages smoke — 16.12.2026
 
 GitHub Actions [run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775) успешно открыл опубликованный `https://sarvasgd.github.io/CV/` из runner: HTTP 200, initial RU, Commercial results width 1440 px, EN switch, без runtime errors. Тот же run подтвердил checkout QA 17/17 + Chromium 10/10. Live проверка расширена до Personal/mobile 390 px в run #9, результат ожидается. Это первая проверка опубликованной среды; пользовательский Windows/Vivaldi и физический zoom 100%/67–70% пока остаются отдельными.
+
+
+## Расширенная live Pages приёмка — 16.12.2026
+
+[GitHub Actions run #9](https://github.com/SarvasGD/CV/actions/runs/49844792209) прошёл: source 17/17, checkout Chromium 10/10, live published Pages 6/6 assertions (browser total 16/16). CI открыл `https://sarvasgd.github.io/CV/` с HTTP 200, подтвердил RU, Commercial 1440px/8 колонок, переключение EN, Personal 1050px/3 колонок, а также local scroll на 390px без page overflow у обеих таблиц. Это опубликованная версия, а не только локальный checkout. Пользовательская Windows/Vivaldi и реальный zoom 100%/67–70% остаются последним владельческим визуальным шагом.
