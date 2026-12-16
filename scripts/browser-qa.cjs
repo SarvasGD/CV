@@ -13,7 +13,7 @@ const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 
 const root = process.cwd();
-const artifactsDir = path.join(root, '.qa-artifacts');
+const artifactsDir = path.join(root, 'qa-artifacts');
 fs.mkdirSync(artifactsDir, { recursive: true });
 const mime = {
   '.html': 'text/html; charset=utf-8',
