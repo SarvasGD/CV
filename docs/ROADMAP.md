@@ -182,3 +182,11 @@
 - [x] Тест запускает сайт из полного checkout, а не isolated fixture; покрывает RU/EN, collections, sorting, dimensions, responsive overflow, active-nav и runtime error state.
 - [ ] Первый run нового шага ещё ожидается.
 - [ ] Live GitHub Pages acceptance остаётся открытой отдельно от checkout browser test.
+
+
+## Результат браузерной приёмки checkout — 16.12.2026
+
+- [x] GitHub Actions run #5: Ubuntu 24.04 / Node24, source 17/17, browser 9/9.
+- [x] Chromium проверил RU/EN, витрину/результаты, Commercial/Personal, sorting, таблицы 1440/1050, общие края рамки, локальный horizontal scroll на 390 px, wide viewport и active-nav.
+- [x] Render error и uncaught page errors отсутствуют.
+- [ ] Live GitHub Pages и пользовательская среда Windows/Vivaldi с реальным zoom 100% и 67–70% ещё не проверены.
