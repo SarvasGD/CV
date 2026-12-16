@@ -235,7 +235,40 @@ async function main() {
     assert.equal(await page.locator('#err').isVisible(), false, 'Render error box is visible');
     pass('no uncaught page errors or Render error');
 
-    process.stdout.write('\n' + checks + '/' + checks + ' browser checks passed\n');
+    const liveUrl = process.env.LIVE_CV_URL;
+    if (liveUrl) {
+      const livePage = await browser.newPage({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 1 });
+      const liveErrors = [];
+      livePage.on('pageerror', (error) => liveErrors.push(error.message));
+      let liveResponse = null;
+      try {
+        liveResponse = await livePage.goto(liveUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
+      } catch (error) {
+        process.stdout.write('SKIP  live Pages URL not reachable from this runner: ' + error.message + '\\n');
+      }
+      if (liveResponse) {
+        assert.equal(liveResponse.status(), 200, 'Live Pages HTTP status');
+        await livePage.waitForFunction(() => document.querySelectorAll('#nav a').length >= 5 && document.querySelectorAll('#pages .card').length > 0, undefined, { timeout: 20000 });
+        assert.equal(await livePage.locator('#err').isVisible(), false, 'Live RU page shows error box');
+        pass('live GitHub Pages: HTTP 200 and initial RU render');
+        await livePage.locator('#vTable').click();
+        await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 15, { timeout: 15000 });
+        const liveWidth = await livePage.locator('#projTable table').evaluate((element) => element.getBoundingClientRect().width);
+        assert.equal(liveWidth, 1440, 'Live commercial table width');
+        pass('live GitHub Pages: commercial results render at 1440px');
+        await livePage.locator('#langBtn').click();
+        await livePage.waitForFunction(() => document.documentElement.lang === 'en', undefined, { timeout: 15000 });
+        await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 15, { timeout: 15000 });
+        const liveEnglishHeader = await livePage.locator('#projTable thead th').first().textContent();
+        assert.match(liveEnglishHeader, /Project/i);
+        assert.deepEqual(liveErrors, [], 'Live page errors: ' + liveErrors.join('; '));
+        assert.equal(await livePage.locator('#err').isVisible(), false, 'Live EN page shows error box');
+        pass('live GitHub Pages: EN localization and no runtime errors');
+      }
+      await livePage.close();
+    }
+
+    process.stdout.write('\\n' + checks + '/' + checks + ' browser checks passed\\n');
   } finally {
     if (browser) await browser.close();
     await new Promise((resolve) => server.close(resolve));
