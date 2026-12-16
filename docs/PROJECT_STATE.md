@@ -228,3 +228,8 @@ Run #1 GitHub Actions `CV source QA` завершился успешно (17/17)
 ## Headless browser QA — 16.12.2026
 
 Добавлен `scripts/browser-qa.cjs` — browser smoke test для реального local checkout сайта с Chromium: RU/EN, Commercial/Personal, gallery/table modes, sorting, геометрия результатов, локальный горизонтальный scroll на узком экране, wide CSS viewport, active-nav и отсутствие Render error. GitHub Actions устанавливает Playwright 1.66.0 и Chromium; первый прогон нового browser job ещё ожидает результата. Live опубликованная GitHub Pages страница остаётся отдельной незавершённой проверкой.
+
+
+## Результат browser QA — 16.12.2026
+
+GitHub Actions [run #5](https://github.com/SarvasGD/CV/actions/runs/49842895497) успешно выполнил два слоя проверки на checkout из main: source QA 17/17 и Chromium browser QA 9/9. Реально отрисованы RU/EN, обе коллекции и режимы, сортировка; измерены матрицы Commercial 1440 px и Personal 1050 px, проверено совпадение внешней рамки с Skills, локальная горизонтальная прокрутка на 390 px, широкий CSS viewport, active nav и отсутствие JS/Render errors. Runner закреплён на Ubuntu 24.04 / Node24. Это browser QA локального checkout в CI, не опубликованной GitHub Pages; live Pages + Windows/Vivaldi real zoom остаются открытыми.
