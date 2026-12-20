@@ -253,3 +253,8 @@ GitHub Actions [run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775)
 ## Новая правка Personal table — 21.12.2026
 
 Скриншот опубликованной страницы показал фиксированную матрицу Personal 1050 px по центру более широкой рамки, что оставляло заметные пустые зоны слева и справа. По прямому замечанию владельца Personal теперь должна занимать всю доступную ширину рамки (`width:100%`, `min-width:1050px`, `max-width:none`) с тремя пропорциональными колонками (26.6667/20.9524/52.3809%). На узком экране остаётся local horizontal scrolling. Коммерческая сетка 1440 px / 8 колонок не затрагивается. Source QA и browser/live проверка после commit обязательны.
+
+
+## Personal side spacing — исправлено и проверено — 21.12.2026
+
+Владельческая жалоба была связана с фиксированной шириной 1050 px у личной таблицы внутри более широкой рамки. Исправление опубликовано: CSS `width:100%; min-width:1050px; max-width:none`, 3 колонки с пропорциями 26.6667/20.9524/52.3809%. Commercial не изменялась. GitHub Pages deployment run #291 успешен. CI [run #17 attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842) подтвердил source 17/17 и browser/live 16/16: personal desktop заполняет `#projTable.clientWidth` без бокового зазора; mobile390 сохраняет local scroll без page overflow. Новый скриншот опубликованной страницы визуально проверен: [CI artifact](https://github.com/SarvasGD/CV/actions/runs/50683755842/artifacts/17389840479).
