@@ -248,3 +248,8 @@ GitHub Actions [run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775)
 ## Расширенная live Pages приёмка — 16.12.2026
 
 [GitHub Actions run #9](https://github.com/SarvasGD/CV/actions/runs/49844792209) прошёл: source 17/17, checkout Chromium 10/10, live published Pages 6/6 assertions (browser total 16/16). CI открыл `https://sarvasgd.github.io/CV/` с HTTP 200, подтвердил RU, Commercial 1440px/8 колонок, переключение EN, Personal 1050px/3 колонок, а также local scroll на 390px без page overflow у обеих таблиц. Это опубликованная версия, а не только локальный checkout. Пользовательская Windows/Vivaldi и реальный zoom 100%/67–70% остаются последним владельческим визуальным шагом.
+
+
+## Новая правка Personal table — 21.12.2026
+
+Скриншот опубликованной страницы показал фиксированную матрицу Personal 1050 px по центру более широкой рамки, что оставляло заметные пустые зоны слева и справа. По прямому замечанию владельца Personal теперь должна занимать всю доступную ширину рамки (`width:100%`, `min-width:1050px`, `max-width:none`) с тремя пропорциональными колонками (26.6667/20.9524/52.3809%). На узком экране остаётся local horizontal scrolling. Коммерческая сетка 1440 px / 8 колонок не затрагивается. Source QA и browser/live проверка после commit обязательны.
