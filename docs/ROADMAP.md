@@ -220,4 +220,12 @@
 
 - [x] Реальный live screenshot подтвердил пустые боковые поля из-за fixed 1050 px Personal table.
 - [x] Правка: Personal width 100% of frame, min-width 1050px, proportional 3-column colgroup; Commercial 1440px unchanged.
-- [ ] Source QA + headless/live Chromium должны подтвердить полное заполнение desktop frame и local scroll на mobile390.
+- [x] Source QA 17/17 и browser/live 16/16 подтверждены [run #17 attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842); desktop fills frame, mobile390 local scroll без page overflow.
+
+
+## Персональная таблица — итог проверки 21.12.2026
+
+- [x] Personal занимает всю ширину внешней рамки на desktop, min-width 1050 px, три пропорциональные колонки.
+- [x] Mobile390 прокручивает таблицу локально, без переполнения документа.
+- [x] Live Pages и checkout browser QA прошли: source17/17 + browser/live16/16 в [run #17 attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842).
+- [x] Скриншот desktop Personal проверен; боковые поля устранены.
