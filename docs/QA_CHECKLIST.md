@@ -327,3 +327,10 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 - [x] Published GitHub Pages Chromium: **6 live assertions** — HTTP 200 / RU, Commercial 1440 px, EN/no runtime errors, Personal 1050 px / 3 columns, Personal mobile390 local scroll/no page overflow, Commercial mobile390 local scroll/no page overflow.
 - [x] Overall browser log: **16/16 checks passed** (10 checkout + 6 live).
 - [ ] Owner environment check remains: Vivaldi/Windows, actual zoom 100% and 67–70%, visual assessment of line wrapping/badges/font weight and screenshots.
+
+
+## Исправление боковых полей Personal — 21.12.2026
+
+- [x] Источник проблемы подтверждён скриншотами опубликованной страницы из run #14: фиксированная Personal таблица 1050 px оставляла пустые поля внутри широкой рамки.
+- [x] CSS изменён на `width:100%; min-width:1050px; max-width:none`; Personal colgroup переведён на пропорции, сумма 100%.
+- [ ] Проверить CI source assertions, live Pages table width = frame.clientWidth и mobile local scroll/no page overflow до закрытия.
