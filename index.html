@@ -192,12 +192,12 @@ h2 .idx{font-size:.55em;color:var(--red);letter-spacing:.1em}
 #projTable::-webkit-scrollbar-thumb:hover{background:var(--red2)}
 #projTable::-webkit-scrollbar-button{display:none;width:0;height:0}
 #projTable::-webkit-scrollbar-corner{background:var(--panel2)}
-/* Results wrapper aligns its side borders with Skills & Cases (.wrap).
-   The matrix retains its independent 1440/1050px geometry; empty side areas stay transparent. */
+/* Results frame aligns with Skills & Cases (.wrap). Commercial remains a fixed matrix;
+   Personal fills the available frame and keeps a 1050px minimum for local scrolling. */
 #projTable{background:transparent}
 table{width:100%;border-collapse:collapse;min-width:1080px;font-size:14px}
 table.wide{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto}
-table.wide.personal-results{width:1050px;min-width:1050px;max-width:1050px}
+table.wide.personal-results{width:100%;min-width:1050px;max-width:none}
 th{font-family:var(--disp);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--th);text-align:center;padding:14px 10px;border-bottom:1px solid var(--line2);background:var(--bg2);white-space:nowrap}
 #projTable th{white-space:normal;overflow-wrap:anywhere;line-height:1.2}
 td{padding:13px 10px;border-bottom:1px solid var(--line);color:var(--muted);vertical-align:middle;text-align:center}
@@ -597,9 +597,9 @@ var RES_COLS=[
   {key:'ux/ui-дизайн',label:'UX/UI-Дизайн'}
 ];
 
-/* Independent table geometry: Commercial 1440px / 8 columns; Personal 1050px / 3 columns. */
+/* Independent table geometry: Commercial fixed 1440px / 8 columns; Personal fills its frame, minimum 1050px / 3 columns. */
 var RESULT_TABLE_COLUMN_WIDTHS=['200px','165px','185px','190px','150px','145px','175px','230px'];
-var PERSONAL_RESULTS_COLUMN_WIDTHS=['280px','220px','550px'];
+var PERSONAL_RESULTS_COLUMN_WIDTHS=['26.6667%','20.9524%','52.3809%'];
 
 
 function resVal(r,c){ if(!r) return ''; return (r[c.key] || (c.alt? r[c.alt]:'') || '').trim(); }
