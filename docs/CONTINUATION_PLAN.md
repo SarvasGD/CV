@@ -37,7 +37,7 @@
 |---|---|---|
 | **0. Аудит и план** | Текущая порция: маршрут Meta-Docs, проверка Git, скриншота, данных и исходников; фиксация реестра | **Завершён.** Создан план и реестр покрытия; точка входа добавлена в README, Roadmap / Project State / Artifact Register / QA обновлены. Отдельная запись передана аудитору. Интерфейс в пакете аудита не менялся. |
 | **1. Контент и стаж** | `content.md`, `METRICS_AND_SKILL_SCALE.md` и связанные записи состояния | **Выполнен 15.12.2026.** AAC RU/EN обновлён на «дети с речевыми трудностями» / “children with speech difficulties”; раскрыты самостоятельное общение и выбор занятий. Подтверждён стаж 61 календарный месяц / 5 лет 1 месяц с точностью до месяца. SarvasGameLab/SarvasDesign оставлены как утверждённые подписи собственных проектов; Experience отдельно использует «Инди-разработка» / Indie Development. Zoo SWAT не включён без подтверждения непрерывной занятости. |
-| **2. Геометрия таблиц E1.2** | Контейнер и адаптивная раскладка обеих таблиц | **Уточнение 21.12.2026:** Commercial остаётся 1440 px / 8 колонок. Personal теперь заполняет всю доступную ширину внешней рамки, с `min-width:1050px`, 3 пропорциональными колонками и локальным scroll на узком экране. Удалены пустые боковые поля на desktop; браузерная проверка должна подтвердить table width = frame clientWidth и mobile local scroll. |
+| **2. Геометрия таблиц E1.2** | Контейнер и адаптивная раскладка обеих таблиц | **Проверено 21.12.2026:** Commercial — фиксированные 1440 px / 8 колонок; Personal — 100% доступной ширины рамки, min-width 1050 px, 3 пропорциональные колонки. Live screenshot больше не показывает пустые боковые поля; mobile390 local scroll сохраняется. |
 | **3. Статусы, ссылки и типографика** | Внутренние элементы ячеек результатов | **Source audit выполнен 15.12.2026:** текущие `badge()`, `.badge`, `.cellink`, `.rl-chip` и размеры шрифтов соответствуют контракту; исходник не требовал новых CSS-изменений. Live-визуальная проверка длинных статусов/ссылок остаётся в пакете 5. `.st` не менялась. |
 | **4. Навигация и ритм страницы** | Только навигация, интервалы секций и scrollbar | **Source audit выполнен 15.12.2026:** active-nav выбирает последний раздел, верхняя граница которого прошла marker; CSS scrollbar оформлен в палитре сайта, интервалы секций 52–64 px сохранены. Не менялись карусель и размеры карточек. Live-проверка Windows/Vivaldi и визуальная оценка ритма остаются в пакете 5. |
 | **5. Полная регрессия и приёмка** | Source QA + headless Chromium + live GitHub Pages | **CI/live smoke пройдена:** run #9 — 17/17 source, 16/16 browser/live checks на Ubuntu 24.04 / Node24. Проверены checkout и опубликованный URL: RU/EN, обе коллекции, sorting, 1440/1050, рамка и transparent side fill, карусель Next/Prev на checkout, mobile390 без page-level overflow на live Pages, active-nav и отсутствие runtime errors. **Остаётся:** реальный пользовательский Windows/Vivaldi zoom 100%/67–70% и финальная визуальная оценка шрифтов/длинных ячеек в браузере пользователя. |
@@ -225,4 +225,14 @@
 
 ## Исправление боковых полей Personal — 21.12.2026
 
-Скриншоты реального опубликованного сайта из run #14 показали пустые боковые полосы вокруг фиксированной таблицы Personal (1050 px). По новому замечанию владельца ширина исправляется: 100% доступного контейнера, минимум 1050 px, максимум не ограничен; колонки 26.6667% / 20.9524% / 52.3809%. Commercial не меняется. Требуемые проверки: desktop table fills `#projTable.clientWidth`; mobile viewport сохраняет локальный scroll без page-level overflow; live Pages screenshot показывает отсутствие боковых полос.
+Скриншоты реального опубликованного сайта из run #14 показали пустые боковые полосы вокруг фиксированной таблицы Personal (1050 px). По новому замечанию владельца ширина исправляется: 100% доступного контейнера, минимум 1050 px, максимум не ограничен; колонки 26.6667% / 20.9524% / 52.3809%. Commercial не меняется. Проверено: run #17 attempt 2 — source 17/17 и browser/live 16/16; live desktop personal table fills `#projTable.clientWidth`, mobile390 local scroll/no page overflow; screenshot артефакт опубликованной страницы сохранён.
+
+
+## Результат исправления Personal — 21.12.2026
+
+- [x] Live Pages deployment нового CSS завершился успешно (Pages build/deploy run #291).
+- [x] [CI run #17, attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842) — success: source **17/17**, browser/live **16/16**.
+- [x] Live desktop Personal: `width === #projTable.clientWidth`, `min-width:1050px`, 3 колонки, левый зазор 0 px.
+- [x] Live mobile 390 px: local horizontal scroll, без page-level overflow.
+- [x] Повторно проверены Commercial 1440 px, RU/EN, обе коллекции, sorting, карусель Next/Prev на checkout и отсутствие runtime errors.
+- [x] Свежие live screenshots загружены в [CI artifact](https://github.com/SarvasGD/CV/actions/runs/50683755842/artifacts/17389840479); desktop Personal screenshot визуально проверен.
