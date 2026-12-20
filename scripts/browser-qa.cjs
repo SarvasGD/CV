@@ -144,14 +144,23 @@ async function main() {
     dimensions = await page.evaluate(() => {
       const frame = document.querySelector('#projTable');
       const table = frame.querySelector('table');
+      const tableRect = table.getBoundingClientRect();
+      const frameRect = frame.getBoundingClientRect();
       return {
-        tableWidth: table.getBoundingClientRect().width,
+        tableWidth: tableRect.width,
+        frameClientWidth: frame.clientWidth,
+        tableLeft: tableRect.left,
+        frameContentLeft: frameRect.left + frame.clientLeft,
         columns: table.tHead.rows[0].cells.length
       };
     });
-    assert.equal(dimensions.tableWidth, 1050);
+    assert.ok(dimensions.tableWidth >= 1050, 'Personal results fell below 1050px minimum');
+    assert.ok(Math.abs(dimensions.tableWidth - dimensions.frameClientWidth) <= 1,
+      'Personal table does not fill the available frame: ' + JSON.stringify(dimensions));
+    assert.ok(Math.abs(dimensions.tableLeft - dimensions.frameContentLeft) <= 1,
+      'Personal table has an unexpected left side gap: ' + JSON.stringify(dimensions));
     assert.equal(dimensions.columns, 3);
-    pass('personal results: 1050px / 3 columns');
+    pass('personal results: fill available desktop frame, minimum 1050px / 3 columns');
 
     await page.locator('#trackProfessional').click();
     await waitForRows(page, 15);
@@ -271,14 +280,25 @@ async function main() {
 
         await livePage.locator('#trackIndependent').click();
         await livePage.waitForFunction((expected) => document.querySelectorAll('#projTable tbody tr').length === expected, 8, { timeout: 15000 });
-        const livePersonal = await livePage.locator('#projTable table').evaluate((element) => ({
-          width: element.getBoundingClientRect().width,
-          columns: element.tHead.rows[0].cells.length
-        }));
-        assert.equal(livePersonal.width, 1050, 'Live personal table width');
+        const livePersonal = await livePage.locator('#projTable table').evaluate((element) => {
+          const frame = document.querySelector('#projTable');
+          const tableRect = element.getBoundingClientRect();
+          const frameRect = frame.getBoundingClientRect();
+          return {
+            width: tableRect.width,
+            frameClientWidth: frame.clientWidth,
+            leftGap: tableRect.left - (frameRect.left + frame.clientLeft),
+            columns: element.tHead.rows[0].cells.length
+          };
+        });
+        assert.ok(livePersonal.width >= 1050, 'Live personal table fell below 1050px minimum');
+        assert.ok(Math.abs(livePersonal.width - livePersonal.frameClientWidth) <= 1,
+          'Live personal table leaves side space: ' + JSON.stringify(livePersonal));
+        assert.ok(Math.abs(livePersonal.leftGap) <= 1,
+          'Live personal table has a left side gap: ' + JSON.stringify(livePersonal));
         assert.equal(livePersonal.columns, 3, 'Live personal table column count');
         await livePage.locator('#projTable').screenshot({ path: path.join(artifactsDir, 'live-personal-results-desktop.png') });
-        pass('live GitHub Pages: Personal results render at 1050px / 3 columns');
+        pass('live GitHub Pages: Personal table fills its desktop frame, minimum 1050px / 3 columns');
 
         await livePage.setViewportSize({ width: 390, height: 844 });
         await livePage.waitForTimeout(120);
