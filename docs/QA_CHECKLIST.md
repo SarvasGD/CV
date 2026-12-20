@@ -333,4 +333,7 @@ See [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) for the mapping o
 
 - [x] Источник проблемы подтверждён скриншотами опубликованной страницы из run #14: фиксированная Personal таблица 1050 px оставляла пустые поля внутри широкой рамки.
 - [x] CSS изменён на `width:100%; min-width:1050px; max-width:none`; Personal colgroup переведён на пропорции, сумма 100%.
-- [ ] Проверить CI source assertions, live Pages table width = frame.clientWidth и mobile local scroll/no page overflow до закрытия.
+- [x] CI source assertions: 17/17; live Pages: Personal table width = `#projTable.clientWidth`, left side gap 0 px; mobile390 local scroll/no page-level overflow.
+- [x] Browser/live suite: 16/16; [run #17, attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842).
+- [x] Новый live screenshot проверен; артефакт: [Personal / Commercial screenshots](https://github.com/SarvasGD/CV/actions/runs/50683755842/artifacts/17389840479).
+
