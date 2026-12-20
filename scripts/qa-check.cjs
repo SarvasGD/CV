@@ -96,22 +96,23 @@ for (const lang of ['ru', 'en']) {
 check('results wrapper shares the outer .wrap, not the inner table width', () => {
   assert.match(html, /<div class="wrap">\s*<div id="projTable" class="tbl-wrap tbl-projects"><\/div>\s*<\/div>/);
   assert.match(html, /table\.wide\{width:1440px;min-width:1440px;max-width:1440px;table-layout:fixed;margin:0 auto\}/);
-  assert.match(html, /table\.wide\.personal-results\{width:1050px;min-width:1050px;max-width:1050px\}/);
+  assert.match(html, /table\.wide\.personal-results\{width:100%;min-width:1050px;max-width:none\}/);
   assert.match(html, /#projTable\{background:transparent\}/);
 });
 
-check('commercial and personal column widths sum to 1440 / 1050 px', () => {
-  const readWidths = (name) => {
+check('commercial 1440px grid and responsive personal 100% grid', () => {
+  const readWidths = (name, unit) => {
     const match = html.match(new RegExp('var ' + name + '=\\[([^\\]]+)\\]'));
     assert.ok(match, 'Missing ' + name);
-    return (match[1].match(/\d+px/g) || []).map((value) => Number.parseInt(value, 10));
+    const expression = unit === 'px' ? /(\d+(?:\.\d+)?)px/g : /(\d+(?:\.\d+)?)%/g;
+    return [...match[1].matchAll(expression)].map((value) => Number.parseFloat(value[1]));
   };
-  const commercial = readWidths('RESULT_TABLE_COLUMN_WIDTHS');
-  const personal = readWidths('PERSONAL_RESULTS_COLUMN_WIDTHS');
+  const commercial = readWidths('RESULT_TABLE_COLUMN_WIDTHS', 'px');
+  const personal = readWidths('PERSONAL_RESULTS_COLUMN_WIDTHS', '%');
   assert.equal(commercial.length, 8);
   assert.equal(commercial.reduce((a, b) => a + b, 0), 1440);
   assert.equal(personal.length, 3);
-  assert.equal(personal.reduce((a, b) => a + b, 0), 1050);
+  assert.ok(Math.abs(personal.reduce((a, b) => a + b, 0) - 100) < 0.001);
 });
 
 check('Manrope faces 400 / 600 / 700 / 800 and pinned font versions', () => {
