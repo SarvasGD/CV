@@ -214,3 +214,10 @@
 - [x] Live Pages HTTP 200; RU/EN; commercial 1440 px; personal 1050 px; mobile390 оба трека с локальной прокруткой без page-level overflow.
 - [x] Checkout Chromium: carousel Next/Prev, sorting, active nav, geometry, runtime error checks.
 - [ ] Пользовательская Vivaldi/Windows реальная visual acceptance при zoom 100%/67–70% остаётся открытой.
+
+
+## Personal table side spacing — 21.12.2026
+
+- [x] Реальный live screenshot подтвердил пустые боковые поля из-за fixed 1050 px Personal table.
+- [x] Правка: Personal width 100% of frame, min-width 1050px, proportional 3-column colgroup; Commercial 1440px unchanged.
+- [ ] Source QA + headless/live Chromium должны подтвердить полное заполнение desktop frame и local scroll на mobile390.
