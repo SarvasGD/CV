@@ -6,6 +6,8 @@
 
 ## Точка входа
 
+Общий маршрут ИИ-работы: [Meta-Docs/README](https://github.com/SarvasGD/Projects/blob/main/Meta-Docs/README.md) → [AI_WORKFLOW](https://github.com/SarvasGD/Projects/blob/main/Meta-Docs/AI_WORKFLOW.md) и [Token Economy Cycle](https://github.com/SarvasGD/Projects/blob/main/Meta-Docs/token_economy_cycle.md). При изменении пользовательского контента дополнительно применять [AI_CONTENT_EDITING_PROTOCOL](https://github.com/SarvasGD/Projects/blob/main/Meta-Docs/AI_CONTENT_EDITING_PROTOCOL.md). Общие правила здесь не дублировать.
+
 1. [README.md](../README.md) — устройство сайта, стабильные компоненты и шкала готовности.
 2. [content.md](../content.md) — единственный источник текстового контента RU/EN.
 3. [index.html](../index.html) — парсер, рендер, стили, навигация и карусель.
