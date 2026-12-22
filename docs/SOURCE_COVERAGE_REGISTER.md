@@ -111,6 +111,7 @@
 
 - Текущий публичный контент RU/EN: `SarvasGD/CV/content.md`.
 - Парсер, стили, рендер и поведение: `SarvasGD/CV/index.html`.
+- Отдельное резюме: `Resume and other/Резюме _Геймдизайнер_12.26.html` — самостоятельный HTML-артефакт, не источник портфолио-сайта.
 - Правила интерфейса и портфолио: `SarvasGD/CV/README.md`.
 - Факты/состояние: `docs/PROJECT_STATE.md`.
 - Очередь работ: `docs/ROADMAP.md` и `docs/CONTINUATION_PLAN.md`.
