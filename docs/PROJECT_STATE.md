@@ -13,7 +13,8 @@
 5. [ARTIFACT_REGISTER.md](ARTIFACT_REGISTER.md) — карта материалов.
 6. [RETROSPECTIVE.md](RETROSPECTIVE.md) — конкретные выводы из предыдущих итераций.
 7. [QA_CHECKLIST.md](QA_CHECKLIST.md) — выполненные автоматические проверки и незакрытая ручная приёмка.
-8. [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) — карта отражения ключевой информации и артефактов исходного диалога в Git.
+8. [SOURCE_COVERAGE_REGISTER.md](SOURCE_COVERAGE_REGISTER.md) — карта отражения ключевой информации и артефактов исходной работы в Git.
+9. [OWNER_FEEDBACK_REGISTER.md](OWNER_FEEDBACK_REGISTER.md) — требования владельца, решения, статусы и открытые задачи.
 
 ## Подтверждённое состояние контента
 
@@ -64,9 +65,13 @@
 
 ## Проверка и ограничения
 
-На уровне исходников GitHub подтверждены RU/EN-секции, записи проектов, локальные обложки и защитные комментарии карусели. Живая визуальная приёмка GitHub Pages не подтверждена. Не выдавать проверку исходников за проверку страницы в браузере.
+**Текущий подтверждённый результат (22.12.2026):** после исправления Personal опубликованный сайт и checkout проверены в GitHub Actions run #17 attempt 2: source 17/17, browser/live 16/16. Live suite проверила RU/EN, Commercial 1440 px, Personal fill-frame/minimum 1050 px, mobile390 local scroll для обеих таблиц без page-level overflow; checkout browser suite проверила карусель Next/Prev, sorting, active-nav и отсутствие runtime errors. Скриншоты Personal desktop/mobile проверены; [artifact](https://github.com/SarvasGD/CV/actions/runs/50683755842/artifacts/17389840479).
 
-**Точка продолжения:** выполнять задачи [ROADMAP.md](ROADMAP.md), не открывая замороженную задачу стрелок. Следующие направления — контентная/адаптивная приёмка без изменений карусели и безопасная миграция приватных исходников.
+**Остаток:** реальная пользовательская визуальная приёмка в Windows/Vivaldi при системном zoom 100% и 67–70%. Это нельзя объявить пройденным по CI/CSS viewport. Подробный пакет — в [QA_CHECKLIST.md](QA_CHECKLIST.md).
+
+**Другие открытые вопросы:** формальные критерии уровней навыков 1–5 и процентов компетенций/весов; подтверждение непрерывности раннего периода Zoo SWAT; SEO/crawler/social preview; доступность UI; приватная миграция HDMS и AI Expert Builder (заблокирована отсутствием необходимых GitHub Admin-операций). Актуальные статусы и правила до решения — в [OWNER_FEEDBACK_REGISTER.md](OWNER_FEEDBACK_REGISTER.md).
+
+Карусель и обложечные .st заморожены решением владельца. Не менять их без нового прямого запроса. Для выбора следующей работы использовать [ROADMAP.md](ROADMAP.md), не восстанавливать статус из старой истории чата.
 
 ## Последняя правка интерфейса — 10.12.2026
 
@@ -258,3 +263,8 @@ GitHub Actions [run #8](https://github.com/SarvasGD/CV/actions/runs/49844372775)
 ## Personal side spacing — исправлено и проверено — 21.12.2026
 
 Владельческая жалоба была связана с фиксированной шириной 1050 px у личной таблицы внутри более широкой рамки. Исправление опубликовано: CSS `width:100%; min-width:1050px; max-width:none`, 3 колонки с пропорциями 26.6667/20.9524/52.3809%. Commercial не изменялась. GitHub Pages deployment run #291 успешен. CI [run #17 attempt 2](https://github.com/SarvasGD/CV/actions/runs/50683755842) подтвердил source 17/17 и browser/live 16/16: personal desktop заполняет `#projTable.clientWidth` без бокового зазора; mobile390 сохраняет local scroll без page overflow. Новый скриншот опубликованной страницы визуально проверен: [CI artifact](https://github.com/SarvasGD/CV/actions/runs/50683755842/artifacts/17389840479).
+
+
+## Актуализация внешней памяти и следующая точка — 22.12.2026
+
+Последняя подтверждённая UI-итерация: Personal table fills its outer frame, minimum width 1050 px, 3 proportional columns; Commercial remains 1440 px / 8 columns. Run #17 attempt 2 — source 17/17, browser/live 16/16; screenshots inspected. Следующий владелец-зависимый шаг — Windows/Vivaldi zoom 100% и 67–70%. Остальные нерешённые пункты централизованы в OWNER_FEEDBACK_REGISTER.md.
